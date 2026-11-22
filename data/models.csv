@@ -20,7 +20,7 @@ aliclouddeepseekv4flash,0.14,0.28,True,2026-04-24,,,
 aliclouddeepseekv4pro,1.69,3.38,True,2026-04-24,,,
 alicloudglm51,0.84,3.38,True,2026-04-07,,,
 amazonnova2litev10,0.33,2.75,False,2025-12-02,,,
-amazonnovaexperimentalchat,,,,,Amazon,,amazon-nova-experimental-chat (26-02-10)
+amazonnovaexperimentalchat,,,,,Amazon,,amazon-nova-experimental-chat (26-01-10)
 amazonnovalite,0.3,2.5,False,2025-12-02,Amazon,API access,
 amazonnovalitev10,0.06,0.24,False,2024-12-03,,,
 amazonnovalitev10us,0.06,0.24,False,2024-12-03,,,
@@ -358,7 +358,7 @@ deepseekv32speciale,0.58,1.68,True,2025-12-01,DeepSeek,Open weights (unrestricte
 deepseekv32tee,1,1,True,2025-12-01,,,
 deepseekv32thinking,0.62,1.85,False,2025-12-01,,,
 deepseekv3v10,0.58,1.68,True,2025-08-21,,,
-deepseekv41flash,0.223,1.115,True,2026-09-10,DeepSeek,Open weights (unrestricted),DeepSeek V4.1 Flash
+deepseekv41flash,0.22,1.1,True,2026-09-10,DeepSeek,Open weights (unrestricted),DeepSeek V4.1 Flash
 deepseekv41flash0910uncensored,0.33,1.32,True,2026-10-27,,,
 deepseekv41flash0910uncensoredthinking,0.33,1.32,True,2026-10-27,,,
 deepseekv41flash1017,0.28,1.13,True,2026-10-17,DeepSeek,Open weights (unrestricted),DeepSeek V4.1 Flash 1017
@@ -737,7 +737,7 @@ glm46v,0.3,0.9,True,2025-12-08,Z.ai (Zhipu AI),,GLM-4.6V
 glm46vflash,0.3,0.9,True,2025-12-08,,,
 glm46vflashx,0.04,0.4,False,2025-12-08,,,
 glm46voriginal,0.3,0.9,True,2025-12-08,,,
-glm47,0.42,2.2,True,2025-12-22,Z.ai (Zhipu AI),Open weights (unrestricted),GLM-4.7
+glm47,0.6,2.2,True,2025-12-22,Z.ai (Zhipu AI),Open weights (unrestricted),GLM-4.7
 glm47flash,0.07,0.4,True,2026-01-19,,,
 glm47flashthinking,0.0605,0.4,True,2026-01-19,,,
 glm47flashx,0.07,0.4,True,2026-01-19,,,
@@ -1003,7 +1003,7 @@ gptoss120bcs,0.3535,0.7576,True,2025-08-05,,,
 gptoss120bhighthroughput,0.09,0.36,True,2025-08-05,,,
 gptoss120bmaas,0.09,0.36,True,2025-08-05,,,
 gptoss120bpeft131072,0.33,0.84,True,2025-08-05,,,
-gptoss20b,0.055,0.194,True,2025-08-05,OpenAI,Open weights (unrestricted),gpt-oss-20b
+gptoss20b,0.05,0.2,True,2025-08-05,OpenAI,Open weights (unrestricted),gpt-oss-20b
 gptoss20beu,0.018,0.09,True,2025-08-05,,,
 gptoss20bmaas,0.07,0.25,True,2025-08-05,,,
 gptosssafeguard120b,0.15,0.6,True,2025-10-29,,,
@@ -1034,7 +1034,7 @@ grok3mini,0.3,0.5,False,2024-06-01,xAI,API access,Grok-3 mini
 grok3minibeta,,,,,,,
 grok4,3,15,False,2024-07-09,xAI,API access,Grok 4
 grok40709,3,15,False,2025-07-09,xAI,,
-grok41,2,10,False,2025-11-18,xAI,API access,Grok 4.1 (Thinking)
+grok41,2,10,False,2025-11-18,xAI,API access,Grok 4.1
 grok41fast,0.2,0.5,False,2025-11-19,xAI,API access,Grok 4.1 Fast (Search)
 grok41fastnonreasoning,0.2,0.5,False,2025-06-27,,,
 grok41fastreasoning,0.2,0.5,False,2025-06-27,,,
@@ -1099,7 +1099,7 @@ inanthropicclaudeopus5,5.5,27.5,False,2026-07-24,,,
 inanthropicclaudesonnet5,2.2,11,False,2026-06-30,,,
 inkling,1,4.05,True,2026-07-15,Thinking Machines,Open weights (unrestricted),Inkling
 inkling256k,1.87,4.68,True,2026-07-15,,,
-inkling2mini,0.1,0.4,True,2026-11-21,,,
+inkling2mini,0.075,0.3,True,2026-11-21,,,
 inkling2small,0.3,1,True,2026-11-05,Thinking Machines,Open weights (unrestricted),Inkling 2 Small
 inklingnvfp4,1.2,5,True,2026-07-15,,,
 inklingpeft262144,1.87,4.68,True,2026-07-15,,,
@@ -1171,7 +1171,7 @@ kimik3fastapi,4.5,22.5,True,2026-07-16,,,
 kimik3p1pro,2,10,True,2026-10-23,,,
 kimik3spot,2.1,10.5,True,2026-07-16,,,
 kimik3tee,1.85,9.5,True,2026-07-16,,,
-kimilatest,0.1805,11.0055,False,2026-04-20,,,
+kimilatest,0.1824,11.0055,False,2026-04-20,,,
 kloker,0.23,1.16,False,2026-08-29,,,
 klokerintegrationarchitect,0.23,1.16,False,2026-08-29,,,
 klokerintegrationdeveloper,0.23,1.16,False,2026-08-29,,,
@@ -1358,7 +1358,7 @@ ministral14binstruct2512,0.2,0.2,True,2025-12-02,,,
 ministral314binstruct2512,0.37,0.5,True,2025-12-02,,,
 ministral314breasoning2512,2.5,1.7,True,2025-12-01,,,
 ministral33breasoning2512,1.039,0.54825,True,,,,
-ministral3b,0.1,0.1,True,2024-10-16,Mistral AI,API access,
+ministral3b,0.1,0.1,False,2024-10-16,Mistral AI,API access,
 ministral3b2410,,,,,,,
 ministral3b2512,0.1,0.1,True,2025-12-02,,,
 ministral3b2512eu,0.11,0.11,True,2025-12-02,,,
@@ -1491,7 +1491,7 @@ musesparkopen816ba42b,1.25,4.25,True,2026-10-15,,,
 musewonder,4,20,False,2026-10-12,Meta AI,API access,Muse Wonder
 musewonder10,4,20,False,2026-10-12,,,
 musewonderfull,,,,,Meta AI,,Muse Wonder Full (Max)
-mythomaxl213b,0.1003,0.1003,True,2023-08-10,,,
+mythomaxl213b,0.4,0.4,True,2023-08-10,,,
 namazu,0.95,4,False,2026-08-03,,,
 nanobanana,0.21,1.8,False,2025-08-26,,,
 nanobananapro,2.0202,12.1212,False,2025-11-20,,,
