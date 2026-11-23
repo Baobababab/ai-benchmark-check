@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-11-22. Do not edit by hand. Newest LMArena score: 2026-11-20. Newest Epoch result: 2026-11-19.
+Written by `fetch.py` on 2026-11-23. Do not edit by hand. Newest LMArena score: 2026-11-22. Newest Epoch result: 2026-11-19.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -31,10 +31,11 @@ How to read it:
 
 ## Newest models (released in the last 60 days, date from models.dev)
 
-24 models qualify, the 20 newest are shown.
+25 models qualify, the 20 newest are shown.
 
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
+| 2026-11-21 | Inkling 2 Mini | Thinking Machines | 0.13 | yes | no |  |
 | 2026-11-18 | Gemini 4 Neon (High) | Google DeepMind | 6.00 | yes | no |  |
 | 2026-11-17 | GPT-6.2 Sol (Max) | OpenAI | 4.00 | yes | no |  |
 | 2026-11-17 | GPT-6.2 Astra | OpenAI | 16.00 | yes | yes |  |
@@ -54,7 +55,6 @@ How to read it:
 | 2026-10-13 | Gemini 4 Argon | Google DeepMind | 4.00 | yes | yes |  |
 | 2026-10-12 | Muse Wonder | Meta AI | 8.00 | yes | yes |  |
 | 2026-10-07 | Claude Haiku 5.5 | Anthropic | 0.20 | yes | yes |  |
-| 2026-10-06 | Mistral Large 4 | Mistral AI | 1.05 | yes | yes |  |
 
 ## Best model of each lab (by ECI, top 12 labs)
 
@@ -81,17 +81,17 @@ How to read it:
 |---|---|---|---|---|---|
 | 1 | Gemini 4 Carbon (High) | 1527 Elo +/-10 | Google DeepMind | 4.00 |  |
 | 2 | Gemini 4 Argon (High) | 1520 Elo +/-5 | Google DeepMind | 4.00 |  |
-| 3 | Gemini 4 Neon (High) | 1513 Elo +/-9 | Google DeepMind | 6.00 |  |
-| 4 | Muse Wonder (Max) | 1511 Elo +/-6 | Meta AI | 8.00 |  |
-| 5 | Claude Opus 5.5 (High) | 1506 Elo +/-6 | Anthropic | 8.00 |  |
+| 3 | Gemini 4 Neon (High) | 1512 Elo +/-8 | Google DeepMind | 6.00 |  |
+| 4 | Muse Wonder (Max) | 1512 Elo +/-6 | Meta AI | 8.00 |  |
+| 5 | Claude Opus 5.5 (High) | 1507 Elo +/-6 | Anthropic | 8.00 |  |
 
 ### Coding (human preference): `text_style_control/coding`
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | Gemini 4 Carbon (High) | 1568 Elo +/-19 | Google DeepMind | 4.00 |  |
-| 2 | Gemini 4 Neon (High) | 1559 Elo +/-17 | Google DeepMind | 6.00 |  |
-| 3 | Gemini 4 Argon (High) | 1552 Elo +/-9 | Google DeepMind | 4.00 |  |
+| 1 | Gemini 4 Carbon (High) | 1567 Elo +/-19 | Google DeepMind | 4.00 |  |
+| 2 | Gemini 4 Neon (High) | 1558 Elo +/-17 | Google DeepMind | 6.00 |  |
+| 3 | Gemini 4 Argon (High) | 1554 Elo +/-8 | Google DeepMind | 4.00 |  |
 | 4 | Claude Fable 5 (High) | 1551 Elo +/-6 | Anthropic | 20.00 |  |
 | 5 | Claude Opus 4.7 (High) | 1551 Elo +/-6 | Anthropic | 10.00 |  |
 
@@ -100,30 +100,30 @@ How to read it:
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
 | 1 | Gemini 4 Carbon (High) | 1547 Elo +/-12 | Google DeepMind | 4.00 |  |
-| 2 | Gemini 4 Argon (High) | 1544 Elo +/-6 | Google DeepMind | 4.00 |  |
-| 3 | Gemini 4 Neon (High) | 1542 Elo +/-11 | Google DeepMind | 6.00 |  |
+| 2 | Gemini 4 Argon (High) | 1545 Elo +/-6 | Google DeepMind | 4.00 |  |
+| 3 | Gemini 4 Neon (High) | 1541 Elo +/-11 | Google DeepMind | 6.00 |  |
 | 4 | Muse Wonder (Max) | 1531 Elo +/-7 | Meta AI | 8.00 |  |
-| 5 | Claude Opus 4.6 (High) | 1530 Elo +/-4 | Anthropic | 10.00 |  |
+| 5 | Claude Opus 5.5 (High) | 1530 Elo +/-7 | Anthropic | 8.00 |  |
 
 ### Following instructions (human preference): `text_style_control/instruction_following`
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | Gemini 4 Argon (High) | 1526 Elo +/-7 | Google DeepMind | 4.00 |  |
+| 1 | Gemini 4 Argon (High) | 1528 Elo +/-7 | Google DeepMind | 4.00 |  |
 | 2 | Gemini 4 Carbon (High) | 1525 Elo +/-16 | Google DeepMind | 4.00 |  |
-| 3 | Gemini 4 Neon (High) | 1518 Elo +/-14 | Google DeepMind | 6.00 |  |
-| 4 | Claude Opus 5.5 (High) | 1516 Elo +/-9 | Anthropic | 8.00 |  |
+| 3 | Gemini 4 Neon (High) | 1517 Elo +/-14 | Google DeepMind | 6.00 |  |
+| 4 | Claude Opus 5.5 (High) | 1517 Elo +/-9 | Anthropic | 8.00 |  |
 | 5 | Claude Opus 4.6 (High) | 1511 Elo +/-5 | Anthropic | 10.00 |  |
 
 ### Web UI (human preference): `webdev/webdev-react`
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | Claude Fable 5.2 (xHigh) | 1885 Elo +/-21 | Anthropic | 16.00 |  |
-| 2 | Claude Opus 5.5 (Max) | 1871 Elo +/-14 | Anthropic | 8.00 |  |
+| 1 | Claude Fable 5.2 (xHigh) | 1883 Elo +/-21 | Anthropic | 16.00 |  |
+| 2 | Claude Opus 5.5 (Max) | 1873 Elo +/-14 | Anthropic | 8.00 |  |
 | 3 | Claude Sonnet 5.5 (xHigh) | 1819 Elo +/-11 | Anthropic | 4.00 |  |
 | 4 | Gemini 4 Carbon (High) | 1793 Elo +/-18 | Google DeepMind | 4.00 |  |
-| 5 | Claude Fable 5.1 (Max) | 1787 Elo +/-9 | Anthropic | 20.00 |  |
+| 5 | Gemini 4 Neon (High) | 1788 Elo +/-17 | Google DeepMind | 6.00 |  |
 
 ### Reading images (human preference): `vision_style_control/ocr`
 
