@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-11-24. Do not edit by hand. Newest LMArena score: 2026-11-23. Newest Epoch result: 2026-11-23.
+Written by `fetch.py` on 2026-11-25. Do not edit by hand. Newest LMArena score: 2026-11-23. Newest Epoch result: 2026-11-23.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -49,7 +49,7 @@ How to read it:
 | 2026-10-26 | GPT-6.1 Terra | OpenAI | 2.00 | yes | yes |  |
 | 2026-10-23 | Kimi K3.1 Pro | Moonshot | 4.00 | yes | yes |  |
 | 2026-10-19 | MiniMax-M3.1-Flash | MiniMax | 0.26 | yes | no |  |
-| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.52 | no | yes |  |
+| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.43 | no | yes |  |
 | 2026-10-15 | NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4) | Nvidia | 0.28 | yes | no |  |
 | 2026-10-15 | Muse Spark Open | Meta AI | 2.00 | yes | yes |  |
 | 2026-10-13 | Gemini 4 Argon | Google DeepMind | 4.00 | yes | yes |  |
@@ -65,13 +65,13 @@ How to read it:
 | Google DeepMind | Gemini 4 Carbon | 169.7 ECI +/-3.3 | 4.00 |
 | Meta AI | Muse Wonder | 161.7 ECI +/-2.5 | 8.00 |
 | Moonshot | Kimi K3.1 Pro | 161.2 ECI +/-2.4 | 4.00 |
-| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.4 ECI +/-2.4 | 0.52 |
+| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.4 ECI +/-2.4 | 0.43 |
 | xAI | Grok 4.6 | 157.8 ECI +/-2.0 | 3.00 |
 | Alibaba | Qwen 3.8 Max | 157.6 ECI +/-2.2 | 3.00 |
 | Z.ai (Zhipu AI) | GLM-5.3 | 157.1 ECI +/-2.2 | 2.15 |
 | Mistral AI | Mistral Large 4 | 154.6 ECI +/-2.8 | 1.05 |
 | Reflection | Beam 1.0 | 150.8 ECI +/-2.3 | 0.75 |
-| Thinking Machines | Inkling-Small | 150.8 ECI +/-1.8 | 0.68 |
+| Thinking Machines | Inkling-Small | 150.8 ECI +/-1.8 | 0.64 |
 
 ## Key benchmarks, top 5 each
 
