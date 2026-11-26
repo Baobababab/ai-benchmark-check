@@ -2990,890 +2990,890 @@ arena,text_style_control/spanish,Qwen3.5-Max-Preview,1454.2353486866627,10.82907
 arena,text_style_control/spanish,Qwen3.6-Max-Preview,1459.2725825827567,18.675992688249423,2026-11-22
 arena,text_style_control/spanish,Qwen3.7-Plus,1448.0947302853046,8.999910484472863,2026-11-22
 arena,text_style_control/spanish,Qwen3.8-Max,1478.618504866412,8.66606863042525,2026-11-22
-arena,vision_style_control/captioning,ChatGPT-4o Latest (20250326),1215.550211243453,18.260784570990747,2026-11-19
-arena,vision_style_control/captioning,GPT-4.1 (2025-04-14),1211.1401956356467,16.41854236240517,2026-11-19
-arena,vision_style_control/captioning,GPT-4.1 mini (2025-04-14),1191.6163084189245,17.473627786772255,2026-11-19
-arena,vision_style_control/captioning,GPT-5 (High),1196.3283164570005,18.66629947706736,2026-11-19
-arena,vision_style_control/captioning,GPT-5 Chat,1195.288117842252,16.454655984452533,2026-11-19
-arena,vision_style_control/captioning,GPT-5 mini (High),1173.5670331164822,21.907461348244244,2026-11-19
-arena,vision_style_control/captioning,GPT-5.1,1163.5598924905391,24.648617804760594,2026-11-19
-arena,vision_style_control/captioning,GPT-5.1 (High),1250.0408788101151,27.952678632224217,2026-11-19
-arena,vision_style_control/captioning,GPT-5.2,1164.2597077925818,28.418853407285905,2026-11-19
-arena,vision_style_control/captioning,GPT-5.2 (High),1259.7967814263636,29.755239394229445,2026-11-19
-arena,vision_style_control/captioning,Gemini 2.0 Flash (001),1150.0786132819478,30.857100566881265,2026-11-19
-arena,vision_style_control/captioning,Gemini 2.5 Flash,1209.9266283149198,13.242965829613066,2026-11-19
-arena,vision_style_control/captioning,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1182.6987697970583,16.87024897526386,2026-11-19
-arena,vision_style_control/captioning,Gemini 2.5 Pro,1249.0747589973414,11.998052367661787,2026-11-19
-arena,vision_style_control/captioning,Gemini 3 Flash,1238.413624658223,20.13898144293211,2026-11-19
-arena,vision_style_control/captioning,Gemini 3 Flash (Minimal),1211.2244713715795,22.047441689804955,2026-11-19
-arena,vision_style_control/captioning,Gemini 3 Pro,1277.1618547104952,18.964061696946853,2026-11-19
-arena,vision_style_control/captioning,Gemini 3.1 Flash-Lite Preview,1217.170674727222,32.7954944767519,2026-11-19
-arena,vision_style_control/captioning,Gemini 3.1 Pro Preview,1279.474038506206,24.488080785901293,2026-11-19
-arena,vision_style_control/captioning,Gemma 3 27B IT,1117.0123735967788,20.148799360474385,2026-11-19
-arena,vision_style_control/captioning,Gemma 4 26B A4B,1228.158360929688,37.20972983036679,2026-11-19
-arena,vision_style_control/captioning,Gemma 4 31B,1161.6589361375416,28.454593998719528,2026-11-19
-arena,vision_style_control/captioning,Grok 4 (0709),1170.2316044722072,18.95011125346878,2026-11-19
-arena,vision_style_control/captioning,Kimi K2.5 (Thinking),1195.8512599675055,24.9996524645766,2026-11-19
-arena,vision_style_control/captioning,Mistral Medium 3 (2505),1090.4164186325124,25.526246343025313,2026-11-19
-arena,vision_style_control/captioning,Mistral Medium 3.1 (2508),1128.8361077331333,15.815677662097103,2026-11-19
-arena,vision_style_control/captioning,Mistral Small 3.1 24B Instruct (2503),1132.9253680886895,19.900496191336092,2026-11-19
-arena,vision_style_control/captioning,Mistral Small 3.2 (2506),1050.8509895467105,25.737104486004935,2026-11-19
-arena,vision_style_control/captioning,Qwen3-VL-235B-A22B-Instruct,1210.8437056627404,23.26792087007297,2026-11-19
-arena,vision_style_control/captioning,Qwen3.5-27B,1088.33147419951,43.66631247451624,2026-11-19
-arena,vision_style_control/captioning,Qwen3.5-397B-A17B,1169.8718971734158,29.63036187571765,2026-11-19
-arena,vision_style_control/captioning,o3 (2025-04-16),1184.8635896407106,15.24360295015212,2026-11-19
-arena,vision_style_control/captioning,o4-mini (2025-04-16),1184.997200046555,16.113189829977973,2026-11-19
-arena,vision_style_control/chinese,ChatGPT-4o Latest (20250326),1248.5854255108466,8.771382277413698,2026-11-19
-arena,vision_style_control/chinese,Claude 3.7 Sonnet (20250219),1198.0339664179048,24.202194564309,2026-11-19
-arena,vision_style_control/chinese,Claude Fable 5 (High),1359.6214591388884,11.354583531147,2026-11-19
-arena,vision_style_control/chinese,Claude Fable 5.1 (Max),1354.9379356924276,15.296153575954174,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 4.6,1348.291574343725,8.718224588893017,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 4.6 (High),1349.2644622439686,9.012086556714335,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 4.7,1347.4237190181968,8.57506424515873,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 4.7 (High),1337.7922437311624,9.233515793078817,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 4.8,1333.3748250324545,10.016397990203965,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 4.8 (High),1329.721833509896,10.245262868807236,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 5 (High),1363.3944879805601,9.812778715301151,2026-11-19
-arena,vision_style_control/chinese,Claude Opus 5.5 (High),1348.1685557540839,17.46007451591689,2026-11-19
-arena,vision_style_control/chinese,Claude Sonnet 4.6,1304.4824733934358,8.48514796141363,2026-11-19
-arena,vision_style_control/chinese,Claude Sonnet 5 (High),1319.6079952901166,11.017305087557187,2026-11-19
-arena,vision_style_control/chinese,Claude Sonnet 5.5 (xHigh),1359.321248701429,17.04418146842792,2026-11-19
-arena,vision_style_control/chinese,DeepSeek-V4.1-Flash-20260910 (Max),1329.2648096580504,20.87611004459219,2026-11-19
-arena,vision_style_control/chinese,Dola Seed 2.0 Pro,1314.3941585723699,11.299759788354542,2026-11-19
-arena,vision_style_control/chinese,ERNIE-5.0-Preview (1220),1231.4113781337755,18.746783725602633,2026-11-19
-arena,vision_style_control/chinese,GLM-4.6V,1210.129652364405,21.162365590757187,2026-11-19
-arena,vision_style_control/chinese,GLM-5.3-Flash,1333.3096398618213,8.362524861221878,2026-11-19
-arena,vision_style_control/chinese,GPT-4.1 (2025-04-14),1233.1436810722023,8.734870906985284,2026-11-19
-arena,vision_style_control/chinese,GPT-4.1 mini (2025-04-14),1223.5409799105128,9.218704537180928,2026-11-19
-arena,vision_style_control/chinese,GPT-4.5 Preview (2025-02-27),1206.514520524876,30.92715874861723,2026-11-19
-arena,vision_style_control/chinese,GPT-5 (High),1228.0439673027913,9.148455139682005,2026-11-19
-arena,vision_style_control/chinese,GPT-5 Chat,1263.0343488203275,8.666708526551439,2026-11-19
-arena,vision_style_control/chinese,GPT-5 mini (High),1180.3202984057802,10.116374576831296,2026-11-19
-arena,vision_style_control/chinese,GPT-5.1,1269.225036300127,10.637521715383679,2026-11-19
-arena,vision_style_control/chinese,GPT-5.1 (High),1267.0855825724532,12.007218208105996,2026-11-19
-arena,vision_style_control/chinese,GPT-5.2,1263.9694250409364,8.849809905491059,2026-11-19
-arena,vision_style_control/chinese,GPT-5.2 (High),1300.4501046242447,9.110490232857865,2026-11-19
-arena,vision_style_control/chinese,GPT-5.2 Chat (20260210),1269.9434089727602,10.165881741369335,2026-11-19
-arena,vision_style_control/chinese,GPT-5.4,1296.4593533694335,9.56040748173224,2026-11-19
-arena,vision_style_control/chinese,GPT-5.4 (High),1319.0221548189554,8.164090113166367,2026-11-19
-arena,vision_style_control/chinese,GPT-5.4 mini (High),1285.086860231103,8.726662795186199,2026-11-19
-arena,vision_style_control/chinese,GPT-5.4 nano (High),1237.301473244074,8.57993011360338,2026-11-19
-arena,vision_style_control/chinese,GPT-5.5,1328.0718956086514,8.248131125484823,2026-11-19
-arena,vision_style_control/chinese,GPT-5.5 (High),1325.3652264483544,8.469447598431415,2026-11-19
-arena,vision_style_control/chinese,GPT-5.5 Instant,1295.5222019856794,14.89857136653703,2026-11-19
-arena,vision_style_control/chinese,GPT-5.6 Luna (xHigh),1285.4240500130784,12.659181616006942,2026-11-19
-arena,vision_style_control/chinese,GPT-5.6 Sol (xHigh),1302.5809234559154,11.92155398219138,2026-11-19
-arena,vision_style_control/chinese,GPT-5.6 Terra (xHigh),1301.8133873401518,11.507048358622605,2026-11-19
-arena,vision_style_control/chinese,GPT-6 Astra (Max),1333.6283759893665,16.104204225888335,2026-11-19
-arena,vision_style_control/chinese,GPT-6 Luna (Max),1305.1348592101076,15.578847776037072,2026-11-19
-arena,vision_style_control/chinese,GPT-6 Sol (Max),1309.176197961538,16.579307819473186,2026-11-19
-arena,vision_style_control/chinese,GPT-6.1 Sol (Max),1338.7345677959681,18.880682944479492,2026-11-19
-arena,vision_style_control/chinese,Gemini 1.5 Pro (002),1201.8247963683152,22.421601848641934,2026-11-19
-arena,vision_style_control/chinese,Gemini 2.5 Flash,1256.732401470525,6.702773379981632,2026-11-19
-arena,vision_style_control/chinese,Gemini 2.5 Flash Preview (09-2025),1247.7854609660194,13.78188251221342,2026-11-19
-arena,vision_style_control/chinese,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1204.0232127423835,13.049873972672964,2026-11-19
-arena,vision_style_control/chinese,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1197.6699475556627,9.724925729709383,2026-11-19
-arena,vision_style_control/chinese,Gemini 2.5 Pro,1276.0629507522806,6.608667028854723,2026-11-19
-arena,vision_style_control/chinese,Gemini 3 Flash,1315.322990588637,6.8975524828813635,2026-11-19
-arena,vision_style_control/chinese,Gemini 3 Flash (Minimal),1307.4908911371115,7.164508176602778,2026-11-19
-arena,vision_style_control/chinese,Gemini 3 Pro,1340.0146186083323,8.695733296303843,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.1 Flash-Lite Preview,1268.5817925656236,7.954816194484992,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.1 Pro Preview,1337.3114387721093,6.579865769079656,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.5 Flash (High),1342.4928634306998,10.71377904918713,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.5 Flash (Medium),1344.3107360081128,10.658574014487954,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.5 Flash-Lite,1302.391121373944,12.582185209272113,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.6 Flash (High),1330.3995797999391,12.546781254994881,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.7 Flash (High),1362.4510623388903,15.494583641006328,2026-11-19
-arena,vision_style_control/chinese,Gemini 3.8 Flash (High),1357.5352148490206,14.039680880000793,2026-11-19
-arena,vision_style_control/chinese,Gemma 4 26B A4B,1288.5795901470483,8.616109721033725,2026-11-19
-arena,vision_style_control/chinese,Gemma 4 31B,1306.876452320674,6.979529198899483,2026-11-19
-arena,vision_style_control/chinese,Grok 4 (0709),1209.999089462904,9.22933475268053,2026-11-19
-arena,vision_style_control/chinese,Grok 4.1 Fast (Reasoning),1223.995332751107,10.528992567741781,2026-11-19
-arena,vision_style_control/chinese,"Grok 4.20 Beta (Reasoning, 0309)",1298.1837432607163,8.277690600492726,2026-11-19
-arena,vision_style_control/chinese,Grok 4.20 Multi-Agent Beta (0309),1290.3941986094806,8.398022413901899,2026-11-19
-arena,vision_style_control/chinese,Grok 4.3,1276.6500354977936,8.492533308131904,2026-11-19
-arena,vision_style_control/chinese,Grok 4.5,1322.7082170770254,11.324569610092727,2026-11-19
-arena,vision_style_control/chinese,Grok 4.6 (High),1283.7885583235359,14.638206459203538,2026-11-19
-arena,vision_style_control/chinese,Grok 4.7 (xHigh),1295.1867353749074,15.38464707149196,2026-11-19
-arena,vision_style_control/chinese,Inkling-Small,1237.7535531750384,13.289122143770706,2026-11-19
-arena,vision_style_control/chinese,Kimi K2.5 (Instant),1307.2045482632282,17.660070621381255,2026-11-19
-arena,vision_style_control/chinese,Kimi K2.5 (Thinking),1305.6362358299596,8.150521520240241,2026-11-19
-arena,vision_style_control/chinese,Kimi K2.6,1327.0802203345195,10.483289047187917,2026-11-19
-arena,vision_style_control/chinese,MiMo-V2-Omni,1272.6742675406015,12.167773663413836,2026-11-19
-arena,vision_style_control/chinese,MiMo-V2.5,1308.6598585076806,8.577377945832154,2026-11-19
-arena,vision_style_control/chinese,MiMo-V2.6-Flash,1327.908613249529,14.617514016534278,2026-11-19
-arena,vision_style_control/chinese,MiniMax-M3,1283.1903498292845,10.031228063544567,2026-11-19
-arena,vision_style_control/chinese,Mistral Large 3,1220.033632903909,12.759305859191969,2026-11-19
-arena,vision_style_control/chinese,Mistral Large 4,1309.723599882285,22.916631082783134,2026-11-19
-arena,vision_style_control/chinese,Mistral Medium 3.5,1217.132000807928,19.85364013568106,2026-11-19
-arena,vision_style_control/chinese,Muse Spark,1332.8747548889019,14.380212182341761,2026-11-19
-arena,vision_style_control/chinese,Muse Spark 1.1,1335.4785210148416,11.226434054596762,2026-11-19
-arena,vision_style_control/chinese,Muse Spark 1.3 (Max),1349.4070649226321,13.913133144900508,2026-11-19
-arena,vision_style_control/chinese,Muse Spark 1.3 (xHigh),1356.5364283018844,13.53681040953185,2026-11-19
-arena,vision_style_control/chinese,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1231.6969864122148,16.372820672141614,2026-11-19
-arena,vision_style_control/chinese,Qwen3-VL-235B-A22B-Instruct,1241.6847792576677,9.918860215562207,2026-11-19
-arena,vision_style_control/chinese,Qwen3-VL-235B-A22B-Thinking,1182.9880563241381,22.269060633651147,2026-11-19
-arena,vision_style_control/chinese,Qwen3.5-122B-A10B,1274.0123654180104,10.395618616285839,2026-11-19
-arena,vision_style_control/chinese,Qwen3.5-27B,1270.967328433247,7.718008745302647,2026-11-19
-arena,vision_style_control/chinese,Qwen3.5-397B-A17B,1291.1174055422741,7.6149238445062375,2026-11-19
-arena,vision_style_control/chinese,Qwen3.7-Plus,1312.637887409513,11.331957438004078,2026-11-19
-arena,vision_style_control/chinese,Qwen3.8-27B,1292.9049012260077,12.731503415719784,2026-11-19
-arena,vision_style_control/chinese,Qwen3.8-Max,1345.3911622269352,12.71106016898471,2026-11-19
-arena,vision_style_control/chinese,Step 5 Preview,1295.3917735003113,19.322062571702748,2026-11-19
-arena,vision_style_control/chinese,o1 (2024-12-17),1263.8360191613797,28.940774907518264,2026-11-19
-arena,vision_style_control/chinese,o3 (2025-04-16),1232.6907579583394,8.491042147779309,2026-11-19
-arena,vision_style_control/chinese,o4-mini (2025-04-16),1228.0893032383285,9.01633752993399,2026-11-19
-arena,vision_style_control/creative_writing_vision,ChatGPT-4o Latest (20250326),1250.2548409695319,9.276039180970631,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Fable 5 (High),1323.0472315005275,9.173997308805703,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Fable 5.1 (Max),1286.095285116019,12.113979766343512,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 4.6,1298.9351268477687,7.749324192365043,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 4.6 (High),1310.5969917462962,8.623597073585353,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 4.7,1299.8665711317278,8.047034093990057,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 4.7 (High),1304.7382148819665,8.349007049966128,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 4.8,1281.4056706119925,8.633192368542996,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 4.8 (High),1288.3813320064885,8.642614071890229,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 5 (High),1269.1616660399498,7.83630544594001,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Opus 5.5 (High),1289.5900296608488,13.950854125118315,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Sonnet 4.6,1267.469930123398,7.880394962010098,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Sonnet 5 (High),1236.4116913946434,9.338919212037158,2026-11-19
-arena,vision_style_control/creative_writing_vision,Claude Sonnet 5.5 (xHigh),1252.4304366986444,14.137455389789707,2026-11-19
-arena,vision_style_control/creative_writing_vision,DeepSeek-V4.1-Flash-20260910 (Max),1262.362281208438,16.871526784819064,2026-11-19
-arena,vision_style_control/creative_writing_vision,Dola Seed 2.0 Pro,1235.1770940230508,13.86050401410867,2026-11-19
-arena,vision_style_control/creative_writing_vision,ERNIE-5.0-Preview (1220),1204.9705326802696,14.824316827707314,2026-11-19
-arena,vision_style_control/creative_writing_vision,GLM-5.3-Flash,1245.8788355635388,5.89640397515978,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-4.1 (2025-04-14),1216.853265840603,10.22136446911724,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-4.1 mini (2025-04-14),1206.7763548821292,10.858320215780804,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5 (High),1170.0845470554182,9.870109902379967,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5 Chat,1203.9316826358036,10.092821185284665,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5 mini (High),1150.941688271897,11.511155321403754,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.1,1260.0150586024392,11.125515901667592,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.1 (High),1234.255740438955,11.273113996444826,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.2,1221.0525927676404,9.004186877929875,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.2 (High),1205.8656318702397,8.833684064229798,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.2 Chat (20260210),1237.4954363968336,9.826179404587391,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.4,1258.248976216682,8.481437421796635,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.4 (High),1265.4955918709404,6.9854232796374465,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.4 mini (High),1226.1788459652144,8.053624509869326,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.4 nano (High),1159.2106267458507,8.589893950844859,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.5,1271.3313947252875,6.717163362074298,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.5 (High),1283.832615138715,6.98583213170069,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.5 Instant,1269.9920307272748,16.323664272443075,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.6 Luna (xHigh),1257.4836256432327,10.208023949148728,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.6 Sol (xHigh),1292.3663919409717,9.656761705674418,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-5.6 Terra (xHigh),1251.3570648095408,9.73552504528403,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-6 Astra (Max),1276.0903885036128,12.85645351636861,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-6 Luna (Max),1226.1879048394517,12.467457021932544,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-6 Sol (Max),1223.197220911154,14.428182246268413,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-6.1 Sol (Max),1308.5403199822408,14.709798790003234,2026-11-19
-arena,vision_style_control/creative_writing_vision,GPT-6.1 Terra (Max),1245.0259288623074,21.1261922342424,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 2.0 Flash (001),1180.1567996624717,20.06786490450527,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 2.5 Flash,1221.0962816173687,6.668384944306435,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 2.5 Flash Preview (09-2025),1247.5911018987072,16.85925971450229,2026-11-19
-arena,vision_style_control/creative_writing_vision,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1171.2925709053497,16.065351159635302,2026-11-19
-arena,vision_style_control/creative_writing_vision,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1181.204768001514,10.809285447544658,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 2.5 Pro,1251.6550098741775,6.518595055043344,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3 Flash,1296.6848464568557,6.204829254622733,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3 Flash (Minimal),1285.3945808268204,6.493917280482777,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3 Pro,1325.7487531046793,9.797564453103988,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.1 Flash-Lite Preview,1237.4516264412064,7.363596846625061,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.1 Pro Preview,1300.2302680056412,5.654546323367526,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.5 Flash (High),1272.5344662870687,9.102882218262993,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.5 Flash (Medium),1274.985806099669,9.087096412092857,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.5 Flash-Lite,1251.5417747927884,10.13213068641314,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.6 Flash (High),1252.91858529093,10.596549290823582,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.7 Flash (High),1298.8955655520463,12.737341906877969,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemini 3.8 Flash (High),1288.3231200482796,10.971007983587462,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemma 3 27B IT,1167.7361942438474,13.17620885358276,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemma 4 26B A4B,1231.5859802193422,8.21875107599313,2026-11-19
-arena,vision_style_control/creative_writing_vision,Gemma 4 31B,1266.109114011287,5.955114779851672,2026-11-19
-arena,vision_style_control/creative_writing_vision,Grok 4 (0709),1205.3868754263067,10.490906042570241,2026-11-19
-arena,vision_style_control/creative_writing_vision,Grok 4.1 Fast (Reasoning),1228.9931665749773,10.926702518255107,2026-11-19
-arena,vision_style_control/creative_writing_vision,"Grok 4.20 Beta (Reasoning, 0309)",1264.5708528192033,7.949944454443126,2026-11-19
-arena,vision_style_control/creative_writing_vision,Grok 4.20 Multi-Agent Beta (0309),1266.6086860125674,7.872559492296446,2026-11-19
-arena,vision_style_control/creative_writing_vision,Grok 4.3,1246.6551968958745,7.047777638788538,2026-11-19
-arena,vision_style_control/creative_writing_vision,Grok 4.5,1279.7679861548618,9.277875708338698,2026-11-19
-arena,vision_style_control/creative_writing_vision,Grok 4.6 (High),1258.4493657988182,11.090927783339557,2026-11-19
-arena,vision_style_control/creative_writing_vision,Grok 4.7 (xHigh),1218.7619792380387,11.92411661757007,2026-11-19
-arena,vision_style_control/creative_writing_vision,Inkling-Small,1160.649681103117,11.577420833188745,2026-11-19
-arena,vision_style_control/creative_writing_vision,Kimi K2.5 (Instant),1223.524764004589,17.630306234122788,2026-11-19
-arena,vision_style_control/creative_writing_vision,Kimi K2.5 (Thinking),1248.4411432474503,7.492354010396086,2026-11-19
-arena,vision_style_control/creative_writing_vision,Kimi K2.6,1254.1369831115214,10.342011951186517,2026-11-19
-arena,vision_style_control/creative_writing_vision,MiMo-V2-Omni,1174.1725397120904,12.271902766181308,2026-11-19
-arena,vision_style_control/creative_writing_vision,MiMo-V2.5,1215.1452543735559,7.4109646826370845,2026-11-19
-arena,vision_style_control/creative_writing_vision,MiMo-V2.6-Flash,1223.5686372303876,11.433072873691048,2026-11-19
-arena,vision_style_control/creative_writing_vision,MiniMax-M3,1209.5359035045176,8.443207789221036,2026-11-19
-arena,vision_style_control/creative_writing_vision,Mistral Large 3,1198.2746963082682,10.672394266888038,2026-11-19
-arena,vision_style_control/creative_writing_vision,Mistral Large 4,1206.9807601032248,17.43114828662036,2026-11-19
-arena,vision_style_control/creative_writing_vision,Mistral Medium 3.1 (2508),1182.8039360706775,9.079982624237807,2026-11-19
-arena,vision_style_control/creative_writing_vision,Mistral Medium 3.5,1196.174393241809,17.195698504461834,2026-11-19
-arena,vision_style_control/creative_writing_vision,Mistral Small 3.2 (2506),1181.218468935295,15.110493426714106,2026-11-19
-arena,vision_style_control/creative_writing_vision,Muse Spark,1299.8151843186529,16.92491251250569,2026-11-19
-arena,vision_style_control/creative_writing_vision,Muse Spark 1.1,1241.6461726817452,9.428941916801145,2026-11-19
-arena,vision_style_control/creative_writing_vision,Muse Spark 1.3 (Max),1282.4254864452269,11.2076062280869,2026-11-19
-arena,vision_style_control/creative_writing_vision,Muse Spark 1.3 (xHigh),1268.116445871091,10.694823262176739,2026-11-19
-arena,vision_style_control/creative_writing_vision,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1192.9833455051014,13.273569184084572,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3-VL-235B-A22B-Instruct,1191.5748054089286,10.340098310389376,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3-VL-235B-A22B-Thinking,1187.7390967268313,22.36105993965567,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3.5-122B-A10B,1199.0376465165955,10.675686453469655,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3.5-27B,1196.0836295849283,6.855579567795074,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3.5-397B-A17B,1246.0486745412254,6.495470488192955,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3.7-Plus,1245.4272264898357,9.15149283424521,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3.8-27B,1197.677433317289,10.303807902006117,2026-11-19
-arena,vision_style_control/creative_writing_vision,Qwen3.8-Max,1277.1637212096098,10.806589198919097,2026-11-19
-arena,vision_style_control/creative_writing_vision,Step 5 Preview,1226.3207215898874,16.045662391574776,2026-11-19
-arena,vision_style_control/creative_writing_vision,o3 (2025-04-16),1194.7039745428444,9.501350690058937,2026-11-19
-arena,vision_style_control/creative_writing_vision,o4-mini (2025-04-16),1167.165448957699,10.39973046311589,2026-11-19
-arena,vision_style_control/diagram,ChatGPT-4o Latest (20250326),1259.2777784009318,5.429128295772538,2026-11-19
-arena,vision_style_control/diagram,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1212.9271625608208,16.952326305050168,2026-11-19
-arena,vision_style_control/diagram,Claude Fable 5 (High),1350.1062513695983,5.170059346877382,2026-11-19
-arena,vision_style_control/diagram,Claude Fable 5.1 (Max),1325.7300634997077,7.7452393851843935,2026-11-19
-arena,vision_style_control/diagram,Claude Fable 5.2 (Max),1325.429787932001,20.312829214989904,2026-11-19
-arena,vision_style_control/diagram,"Claude Opus 4 (Thinking 16K, 20250514)",1207.6037605273555,17.788062279708807,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 4.6,1330.4079405325606,4.498449029479996,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 4.6 (High),1323.800789279292,4.703348121458419,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 4.7,1329.3075178296417,4.4845296016920395,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 4.7 (High),1333.6354617825336,4.663719444318777,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 4.8,1304.986349070737,4.863077528886713,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 4.8 (High),1317.234935523908,4.877308649374337,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 5 (High),1325.2491531148858,4.8442718304261,2026-11-19
-arena,vision_style_control/diagram,Claude Opus 5.5 (High),1336.3391047217792,8.568327762309519,2026-11-19
-arena,vision_style_control/diagram,"Claude Sonnet 4 (Thinking 32K, 20250514)",1227.6059433491864,19.069006161364182,2026-11-19
-arena,vision_style_control/diagram,Claude Sonnet 4.6,1305.2480230172027,4.332549328665775,2026-11-19
-arena,vision_style_control/diagram,Claude Sonnet 5 (High),1293.3714464500513,5.221501017942735,2026-11-19
-arena,vision_style_control/diagram,Claude Sonnet 5.5 (xHigh),1309.0599789977132,8.87191940653338,2026-11-19
-arena,vision_style_control/diagram,DeepSeek-V4.1-Flash-20260910 (Max),1292.821981306311,9.426756347512908,2026-11-19
-arena,vision_style_control/diagram,Dola Seed 2.0 Pro,1287.158990181593,6.03998712670868,2026-11-19
-arena,vision_style_control/diagram,ERNIE-5.0-Preview (1220),1221.9020693502132,11.007458027384935,2026-11-19
-arena,vision_style_control/diagram,GLM-5.3-Flash,1310.0468691946344,3.8766645872543424,2026-11-19
-arena,vision_style_control/diagram,GPT-4.1 (2025-04-14),1231.2378515459554,6.7424474728229065,2026-11-19
-arena,vision_style_control/diagram,GPT-4.1 mini (2025-04-14),1207.1338593919395,7.129883605186098,2026-11-19
-arena,vision_style_control/diagram,GPT-5 (High),1250.9483497135775,6.549755166095598,2026-11-19
-arena,vision_style_control/diagram,GPT-5 Chat,1258.4261246725214,6.869097653065454,2026-11-19
-arena,vision_style_control/diagram,GPT-5 mini (High),1213.478360167354,7.835315608109602,2026-11-19
-arena,vision_style_control/diagram,GPT-5.1,1261.8273637882144,6.300464655077857,2026-11-19
-arena,vision_style_control/diagram,GPT-5.1 (High),1277.4810584258903,6.468263498925817,2026-11-19
-arena,vision_style_control/diagram,GPT-5.2,1256.619331584883,4.729074926858143,2026-11-19
-arena,vision_style_control/diagram,GPT-5.2 (High),1275.9591071350974,4.876574727285694,2026-11-19
-arena,vision_style_control/diagram,GPT-5.2 Chat (20260210),1306.636988544828,5.2061243379897375,2026-11-19
-arena,vision_style_control/diagram,GPT-5.4,1312.5812043774513,4.722379251672942,2026-11-19
-arena,vision_style_control/diagram,GPT-5.4 (High),1319.0656951732003,4.099311635184686,2026-11-19
-arena,vision_style_control/diagram,GPT-5.4 mini (High),1282.5945752257064,4.4633322701194365,2026-11-19
-arena,vision_style_control/diagram,GPT-5.4 nano (High),1226.067201710925,4.576289783127712,2026-11-19
-arena,vision_style_control/diagram,GPT-5.5,1320.7829125315998,4.102047134108605,2026-11-19
-arena,vision_style_control/diagram,GPT-5.5 (High),1315.1196044588373,4.187889942702395,2026-11-19
-arena,vision_style_control/diagram,GPT-5.5 Instant,1310.8709587694916,7.161929560467394,2026-11-19
-arena,vision_style_control/diagram,GPT-5.6 Luna (xHigh),1279.4868902501307,6.017779078756784,2026-11-19
-arena,vision_style_control/diagram,GPT-5.6 Sol (xHigh),1319.3037139370667,5.80267381218542,2026-11-19
-arena,vision_style_control/diagram,GPT-5.6 Terra (xHigh),1296.2508583185877,5.548447113294143,2026-11-19
-arena,vision_style_control/diagram,GPT-6 Astra (Max),1315.416989530474,8.14466642979675,2026-11-19
-arena,vision_style_control/diagram,GPT-6 Luna (Max),1269.6382680038726,7.468171280250814,2026-11-19
-arena,vision_style_control/diagram,GPT-6 Sol (Max),1297.525083636553,8.196939061512545,2026-11-19
-arena,vision_style_control/diagram,GPT-6.1 Sol (Max),1330.215186913642,9.300411848146942,2026-11-19
-arena,vision_style_control/diagram,GPT-6.1 Terra (Max),1282.1908358916653,12.366749519886973,2026-11-19
-arena,vision_style_control/diagram,Gemini 2.5 Flash,1233.600124907959,3.812001548628385,2026-11-19
-arena,vision_style_control/diagram,Gemini 2.5 Flash Preview (09-2025),1239.1564995798897,9.568806317961924,2026-11-19
-arena,vision_style_control/diagram,Gemini 2.5 Pro,1267.3625695573269,3.6725576069712513,2026-11-19
-arena,vision_style_control/diagram,Gemini 3 Flash,1292.6335570995507,3.609916636032513,2026-11-19
-arena,vision_style_control/diagram,Gemini 3 Flash (Minimal),1285.0581582462814,3.724135005531227,2026-11-19
-arena,vision_style_control/diagram,Gemini 3 Pro,1301.6824609000269,6.001418961919134,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.1 Flash-Lite Preview,1251.8431092317053,4.302932998514767,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.1 Pro Preview,1309.4364735977906,3.487029726496456,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.5 Flash (High),1308.3250142707566,5.247591991477822,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.5 Flash (Medium),1311.2051220037351,5.238047206484694,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.5 Flash-Lite,1287.5385356761415,6.227905406847394,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.6 Flash (High),1312.7015357427267,6.268728746249972,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.7 Flash (High),1320.5066119512267,7.839102946968408,2026-11-19
-arena,vision_style_control/diagram,Gemini 3.8 Flash (High),1336.1407712408409,6.693599083176043,2026-11-19
-arena,vision_style_control/diagram,Gemma 4 26B A4B,1261.568230470445,4.492401736213162,2026-11-19
-arena,vision_style_control/diagram,Gemma 4 31B,1287.1426984428113,3.7973449005053275,2026-11-19
-arena,vision_style_control/diagram,Grok 4.1 Fast (Reasoning),1218.5594245939703,5.625708691026635,2026-11-19
-arena,vision_style_control/diagram,"Grok 4.20 Beta (Reasoning, 0309)",1275.012286849655,4.366919160603878,2026-11-19
-arena,vision_style_control/diagram,Grok 4.20 Multi-Agent Beta (0309),1267.4743015896615,4.4259630205651055,2026-11-19
-arena,vision_style_control/diagram,Grok 4.3,1266.9844258735711,4.14355865955525,2026-11-19
-arena,vision_style_control/diagram,Grok 4.5,1307.2001838194974,5.419693596745534,2026-11-19
-arena,vision_style_control/diagram,Grok 4.6 (High),1296.6316868649978,6.792571515421045,2026-11-19
-arena,vision_style_control/diagram,Grok 4.7 (xHigh),1284.1157137959726,7.475658664752735,2026-11-19
-arena,vision_style_control/diagram,Inkling-Small,1241.059676376827,6.573964134059906,2026-11-19
-arena,vision_style_control/diagram,Kimi K2.5 (Instant),1249.6486359899914,9.658534252129849,2026-11-19
-arena,vision_style_control/diagram,Kimi K2.5 (Thinking),1280.3769377442773,4.0487285058387625,2026-11-19
-arena,vision_style_control/diagram,Kimi K2.6,1293.3774178129338,5.22530740990941,2026-11-19
-arena,vision_style_control/diagram,MiMo-V2-Omni,1255.3288701506026,6.205826977316935,2026-11-19
-arena,vision_style_control/diagram,MiMo-V2.5,1266.3027285389883,4.192397569626017,2026-11-19
-arena,vision_style_control/diagram,MiMo-V2.6-Flash,1267.9406705702486,6.7899447585896455,2026-11-19
-arena,vision_style_control/diagram,MiMo-V2.6-Pro,1275.3845434172617,14.033932645828218,2026-11-19
-arena,vision_style_control/diagram,MiniMax-M3,1259.7794329471244,4.621058135604374,2026-11-19
-arena,vision_style_control/diagram,Mistral Large 3,1231.8329342935876,6.426896303424326,2026-11-19
-arena,vision_style_control/diagram,Mistral Large 4,1270.4165670812904,10.765589557612708,2026-11-19
-arena,vision_style_control/diagram,Mistral Medium 3.5,1242.9957755062362,8.249955924725153,2026-11-19
-arena,vision_style_control/diagram,Muse Spark,1312.27514507955,7.798787266002174,2026-11-19
-arena,vision_style_control/diagram,Muse Spark 1.1,1305.5114543649115,5.454631480883832,2026-11-19
-arena,vision_style_control/diagram,Muse Spark 1.2 (xHigh),1314.3176131963469,13.409974412918555,2026-11-19
-arena,vision_style_control/diagram,Muse Spark 1.3 (Max),1329.1508061274017,6.825250972416811,2026-11-19
-arena,vision_style_control/diagram,Muse Spark 1.3 (xHigh),1313.9710115180114,6.688319762997476,2026-11-19
-arena,vision_style_control/diagram,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1234.1327949602903,7.786876305246148,2026-11-19
-arena,vision_style_control/diagram,Qwen-VL-Max (2025-08-13),1246.8299315606741,15.878553983173145,2026-11-19
-arena,vision_style_control/diagram,Qwen3-VL-235B-A22B-Instruct,1237.9417744236391,5.932761029363489,2026-11-19
-arena,vision_style_control/diagram,Qwen3-VL-235B-A22B-Thinking,1207.7534914183018,13.719897673580451,2026-11-19
-arena,vision_style_control/diagram,Qwen3.5-122B-A10B,1243.7485274045275,5.523885411926525,2026-11-19
-arena,vision_style_control/diagram,Qwen3.5-27B,1240.3293285717034,3.897678792473086,2026-11-19
-arena,vision_style_control/diagram,Qwen3.5-397B-A17B,1273.2533500758886,3.7214740046330954,2026-11-19
-arena,vision_style_control/diagram,Qwen3.7-Plus,1288.1010501131152,5.0894406974784525,2026-11-19
-arena,vision_style_control/diagram,Qwen3.8-27B,1266.2806426107381,6.218149179589745,2026-11-19
-arena,vision_style_control/diagram,Qwen3.8-Max,1320.7625516522903,6.048844146258902,2026-11-19
-arena,vision_style_control/diagram,Step 5 Preview,1293.30593875353,9.646318439305727,2026-11-19
-arena,vision_style_control/diagram,o3 (2025-04-16),1233.1741447605114,6.28502095044424,2026-11-19
-arena,vision_style_control/diagram,o4-mini (2025-04-16),1218.8677432583663,6.634027697865994,2026-11-19
-arena,vision_style_control/english,ChatGPT-4o Latest (20250326),1234.7563461392022,3.863662451824752,2026-11-19
-arena,vision_style_control/english,Claude Fable 5 (High),1305.5216998635444,4.839865459271258,2026-11-19
-arena,vision_style_control/english,Claude Fable 5.1 (Max),1285.034641498731,6.661052752013914,2026-11-19
-arena,vision_style_control/english,Claude Fable 5.2 (Max),1303.7381800377323,16.92349374001753,2026-11-19
-arena,vision_style_control/english,Claude Opus 4 (20250514),1195.4645873761067,9.486426270758232,2026-11-19
-arena,vision_style_control/english,"Claude Opus 4 (Thinking 16K, 20250514)",1193.740118845366,12.659477803328931,2026-11-19
-arena,vision_style_control/english,Claude Opus 4.6,1294.857882747736,4.24995668178406,2026-11-19
-arena,vision_style_control/english,Claude Opus 4.6 (High),1301.3309202718947,4.436248292540651,2026-11-19
-arena,vision_style_control/english,Claude Opus 4.7,1301.1071479587256,4.293252996349018,2026-11-19
-arena,vision_style_control/english,Claude Opus 4.7 (High),1301.3827856919047,4.405645567747131,2026-11-19
-arena,vision_style_control/english,Claude Opus 4.8,1281.5638146449821,4.646311379484273,2026-11-19
-arena,vision_style_control/english,Claude Opus 4.8 (High),1279.1643297633348,4.616749658451074,2026-11-19
-arena,vision_style_control/english,Claude Opus 5 (High),1276.8014609424274,4.654906304712051,2026-11-19
-arena,vision_style_control/english,Claude Opus 5.5 (High),1293.0861664222753,7.850328032527231,2026-11-19
-arena,vision_style_control/english,"Claude Sonnet 4 (Thinking 32K, 20250514)",1197.4151586271473,12.812623810041387,2026-11-19
-arena,vision_style_control/english,Claude Sonnet 4.6,1282.169803402046,4.2102458844193995,2026-11-19
-arena,vision_style_control/english,Claude Sonnet 5 (High),1261.2935347411126,4.846429539329782,2026-11-19
-arena,vision_style_control/english,Claude Sonnet 5.5 (xHigh),1256.5249732453622,7.938487803954612,2026-11-19
-arena,vision_style_control/english,DeepSeek-V4.1-Flash-20260910 (Max),1271.5751658711672,8.829610706847959,2026-11-19
-arena,vision_style_control/english,Dola Seed 2.0 Pro,1277.8983773625089,5.462000020886001,2026-11-19
-arena,vision_style_control/english,ERNIE-5.0-Preview (1220),1215.6766890277631,9.138681071802504,2026-11-19
-arena,vision_style_control/english,GLM-5.3-Flash,1274.9885816247793,3.952729789571779,2026-11-19
-arena,vision_style_control/english,GPT-4.1 (2025-04-14),1206.8351359103,4.652188833131741,2026-11-19
-arena,vision_style_control/english,GPT-4.1 mini (2025-04-14),1207.5169976767108,4.9041539696139695,2026-11-19
-arena,vision_style_control/english,GPT-4.5 Preview (2025-02-27),1218.5266693684962,8.30961156714772,2026-11-19
-arena,vision_style_control/english,GPT-5 (High),1215.8661179834005,4.919142051480556,2026-11-19
-arena,vision_style_control/english,GPT-5 Chat,1220.6082020455844,5.017158838841378,2026-11-19
-arena,vision_style_control/english,GPT-5 mini (High),1194.8240484386708,5.568718161177518,2026-11-19
-arena,vision_style_control/english,GPT-5.1,1233.4489590506832,5.567683994831199,2026-11-19
-arena,vision_style_control/english,GPT-5.1 (High),1250.5810148800438,5.773732683875741,2026-11-19
-arena,vision_style_control/english,GPT-5.2,1228.9581153983813,4.428568627861412,2026-11-19
-arena,vision_style_control/english,GPT-5.2 (High),1238.3924115591656,4.447846234765217,2026-11-19
-arena,vision_style_control/english,GPT-5.2 Chat (20260210),1280.4033340451053,4.695598822424626,2026-11-19
-arena,vision_style_control/english,GPT-5.4,1276.1566694795754,4.46515475375853,2026-11-19
-arena,vision_style_control/english,GPT-5.4 (High),1278.2415260577468,3.996965734111884,2026-11-19
-arena,vision_style_control/english,GPT-5.4 mini (High),1247.4194566722015,4.240849750282142,2026-11-19
-arena,vision_style_control/english,GPT-5.4 nano (High),1203.2723077439637,4.329871606182562,2026-11-19
-arena,vision_style_control/english,GPT-5.5,1280.3747738412812,4.022960250802623,2026-11-19
-arena,vision_style_control/english,GPT-5.5 (High),1282.4498658577982,4.053979070776703,2026-11-19
-arena,vision_style_control/english,GPT-5.5 Instant,1279.8726392551691,6.1979518766251855,2026-11-19
-arena,vision_style_control/english,GPT-5.6 Luna (xHigh),1259.8222648951723,5.571913153591609,2026-11-19
-arena,vision_style_control/english,GPT-5.6 Sol (xHigh),1288.229109760711,5.377509162533315,2026-11-19
-arena,vision_style_control/english,GPT-5.6 Terra (xHigh),1266.2775622770253,5.26439709587941,2026-11-19
-arena,vision_style_control/english,GPT-6 Astra (Max),1286.8510821835762,7.176025542584893,2026-11-19
-arena,vision_style_control/english,GPT-6 Luna (Max),1231.2823902199584,6.812776874726564,2026-11-19
-arena,vision_style_control/english,GPT-6 Sol (Max),1251.106147783241,7.569783061106772,2026-11-19
-arena,vision_style_control/english,GPT-6.1 Sol (Max),1283.3952384355716,8.121036478386328,2026-11-19
-arena,vision_style_control/english,GPT-6.1 Terra (Max),1273.4982205973126,10.965353592949699,2026-11-19
-arena,vision_style_control/english,Gemini 2.5 Flash,1217.0063871030993,3.2495142698238926,2026-11-19
-arena,vision_style_control/english,Gemini 2.5 Flash Preview (09-2025),1238.3507068783022,7.220734330105782,2026-11-19
-arena,vision_style_control/english,Gemini 2.5 Pro,1243.6644776204612,3.1854906453765013,2026-11-19
-arena,vision_style_control/english,Gemini 3 Flash,1260.9441740083778,3.578163112274814,2026-11-19
-arena,vision_style_control/english,Gemini 3 Flash (Minimal),1251.4843342936877,3.6562867579041662,2026-11-19
-arena,vision_style_control/english,Gemini 3 Pro,1274.7883776778722,5.2925275003817704,2026-11-19
-arena,vision_style_control/english,Gemini 3.1 Flash-Lite Preview,1226.7963058117305,4.143934965513522,2026-11-19
-arena,vision_style_control/english,Gemini 3.1 Pro Preview,1271.7306164876882,3.5089768149979204,2026-11-19
-arena,vision_style_control/english,Gemini 3.5 Flash (High),1276.8876761850413,4.92166760802705,2026-11-19
-arena,vision_style_control/english,Gemini 3.5 Flash (Medium),1273.5342009840545,4.900325061962819,2026-11-19
-arena,vision_style_control/english,Gemini 3.5 Flash-Lite,1266.3202081107759,5.67690583365619,2026-11-19
-arena,vision_style_control/english,Gemini 3.6 Flash (High),1269.2770180639911,5.726956957131588,2026-11-19
-arena,vision_style_control/english,Gemini 3.7 Flash (High),1287.5602749654388,6.922678617624804,2026-11-19
-arena,vision_style_control/english,Gemini 3.8 Flash (High),1292.0459858855215,6.1595638567209745,2026-11-19
-arena,vision_style_control/english,Gemma 4 26B A4B,1237.365823038068,4.3221999177317185,2026-11-19
-arena,vision_style_control/english,Gemma 4 31B,1258.3345774324646,3.8217938066204207,2026-11-19
-arena,vision_style_control/english,Grok 4.1 Fast (Reasoning),1212.214735173628,5.025375659050492,2026-11-19
-arena,vision_style_control/english,"Grok 4.20 Beta (Reasoning, 0309)",1255.3009870572364,4.219544265447033,2026-11-19
-arena,vision_style_control/english,Grok 4.20 Multi-Agent Beta (0309),1250.6099648110285,4.241646715969317,2026-11-19
-arena,vision_style_control/english,Grok 4.3,1246.9475903219097,4.062535283639639,2026-11-19
-arena,vision_style_control/english,Grok 4.5,1274.5270214787895,5.190510074604281,2026-11-19
-arena,vision_style_control/english,Grok 4.6 (High),1266.1148463129553,6.155363924409411,2026-11-19
-arena,vision_style_control/english,Grok 4.7 (xHigh),1245.6513313635357,6.685734957858764,2026-11-19
-arena,vision_style_control/english,Inkling-Small,1215.4658105446451,5.984230869589749,2026-11-19
-arena,vision_style_control/english,Kimi K2.5 (Instant),1237.962922929539,8.354457081156562,2026-11-19
-arena,vision_style_control/english,Kimi K2.5 (Thinking),1255.4482290648448,3.930584735070571,2026-11-19
-arena,vision_style_control/english,Kimi K2.6,1267.4415076080465,4.791164137589253,2026-11-19
-arena,vision_style_control/english,MiMo-V2-Omni,1227.289168526963,5.511133436469519,2026-11-19
-arena,vision_style_control/english,MiMo-V2.5,1241.1089883639777,4.081399064180074,2026-11-19
-arena,vision_style_control/english,MiMo-V2.6-Flash,1259.2835324554203,6.352866793392831,2026-11-19
-arena,vision_style_control/english,MiMo-V2.6-Pro,1248.2218422384176,12.574903495329886,2026-11-19
-arena,vision_style_control/english,MiniMax-M3,1240.2033435476778,4.5023529455448275,2026-11-19
-arena,vision_style_control/english,Mistral Large 3,1207.4691698496874,5.845540007727863,2026-11-19
-arena,vision_style_control/english,Mistral Large 4,1242.6537408073818,9.810656253518413,2026-11-19
-arena,vision_style_control/english,Mistral Medium 3.5,1217.4841668034767,7.043498059838512,2026-11-19
-arena,vision_style_control/english,Muse Spark,1290.4094459802043,6.727396881307395,2026-11-19
-arena,vision_style_control/english,Muse Spark 1.1,1275.033230907169,5.209236573503343,2026-11-19
-arena,vision_style_control/english,Muse Spark 1.2 (xHigh),1276.7957848718265,12.05924653196949,2026-11-19
-arena,vision_style_control/english,Muse Spark 1.3 (Max),1279.9541811872718,6.099485083165041,2026-11-19
-arena,vision_style_control/english,Muse Spark 1.3 (xHigh),1280.2326087635718,6.147283241998605,2026-11-19
-arena,vision_style_control/english,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1236.4309826628746,6.960400470605501,2026-11-19
-arena,vision_style_control/english,Qwen-VL-Max (2025-08-13),1196.5012421607582,8.449880045993687,2026-11-19
-arena,vision_style_control/english,Qwen3-VL-235B-A22B-Instruct,1220.8906462388338,5.0603186759470224,2026-11-19
-arena,vision_style_control/english,Qwen3.5-122B-A10B,1229.215092383044,4.934548402413305,2026-11-19
-arena,vision_style_control/english,Qwen3.5-27B,1221.223778101442,3.838198824588714,2026-11-19
-arena,vision_style_control/english,Qwen3.5-397B-A17B,1250.2073693579457,3.7294223787269205,2026-11-19
-arena,vision_style_control/english,Qwen3.7-Plus,1262.476710065674,4.894994533134654,2026-11-19
-arena,vision_style_control/english,Qwen3.8-27B,1244.63135888583,5.79806375852961,2026-11-19
-arena,vision_style_control/english,Qwen3.8-Max,1289.5304729211189,5.612418571238392,2026-11-19
-arena,vision_style_control/english,Step 5 Preview,1255.8601394534016,8.83295291268562,2026-11-19
-arena,vision_style_control/english,o3 (2025-04-16),1218.6220669750053,4.4420628441802785,2026-11-19
-arena,vision_style_control/english,o4-mini (2025-04-16),1200.3136289326108,4.765067486560579,2026-11-19
-arena,vision_style_control/entity_recognition,ChatGPT-4o Latest (20250326),1218.4786424377692,16.22290267417821,2026-11-19
-arena,vision_style_control/entity_recognition,Claude Opus 4.6,1235.5587922231614,20.172179284889804,2026-11-19
-arena,vision_style_control/entity_recognition,Claude Opus 4.6 (High),1234.6184673343748,23.84462939208163,2026-11-19
-arena,vision_style_control/entity_recognition,Claude Opus 4.7,1181.9673427637706,22.175851948653982,2026-11-19
-arena,vision_style_control/entity_recognition,Claude Opus 4.7 (High),1242.9777156289406,20.93543173034841,2026-11-19
-arena,vision_style_control/entity_recognition,Claude Sonnet 4.6,1166.5393492448723,23.16485421637671,2026-11-19
-arena,vision_style_control/entity_recognition,GLM-5.3-Flash,1231.9989146949438,38.84252358153843,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-4.1 (2025-04-14),1184.7054632171564,16.555387141698407,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-4.1 mini (2025-04-14),1196.773592853514,17.23850325281007,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5 (High),1261.2858968071043,17.074797003389293,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5 Chat,1188.4686763635139,16.926320717216267,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5 mini (High),1212.1053073874714,20.65990276139212,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.1,1187.6198230023604,22.175617244004847,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.1 (High),1228.1241247527964,25.257874406029504,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.2,1175.4057660170793,21.1198420310236,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.2 (High),1200.9369012398442,21.49451272134968,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.2 Chat (20260210),1239.0569489494235,24.871699898004614,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.4,1210.6356363356188,24.20329091835791,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.4 (High),1191.4820873110223,23.205484962943558,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.4 mini (High),1203.7232413983115,20.793010199112967,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.4 nano (High),1115.9606296427537,21.421029982173373,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.5,1215.079449095683,25.588084355921502,2026-11-19
-arena,vision_style_control/entity_recognition,GPT-5.5 (High),1222.0205573201824,23.97701956015278,2026-11-19
-arena,vision_style_control/entity_recognition,Gemini 2.5 Flash,1221.9313822614138,12.373071312373904,2026-11-19
-arena,vision_style_control/entity_recognition,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1183.1779350163113,16.65021920459717,2026-11-19
-arena,vision_style_control/entity_recognition,Gemini 2.5 Pro,1250.2227295211255,11.487336706670124,2026-11-19
-arena,vision_style_control/entity_recognition,Gemini 3 Flash,1289.5539790991777,15.15843273823857,2026-11-19
-arena,vision_style_control/entity_recognition,Gemini 3 Flash (Minimal),1273.7278462623674,15.61042547516675,2026-11-19
-arena,vision_style_control/entity_recognition,Gemini 3 Pro,1290.5619971669362,18.540238640006944,2026-11-19
-arena,vision_style_control/entity_recognition,Gemini 3.1 Flash-Lite Preview,1269.6024702379257,17.2585167263686,2026-11-19
-arena,vision_style_control/entity_recognition,Gemini 3.1 Pro Preview,1281.778691938811,14.69760443213291,2026-11-19
-arena,vision_style_control/entity_recognition,Gemma 3 27B IT,1170.8574033631003,17.798131151752496,2026-11-19
-arena,vision_style_control/entity_recognition,Gemma 4 26B A4B,1155.847003448209,18.19842124090868,2026-11-19
-arena,vision_style_control/entity_recognition,Gemma 4 31B,1197.7851969791852,14.60902838855853,2026-11-19
-arena,vision_style_control/entity_recognition,Grok 4 (0709),1236.59754777487,18.44246475973111,2026-11-19
-arena,vision_style_control/entity_recognition,Grok 4.1 Fast (Reasoning),1218.9921962366639,25.913677937332096,2026-11-19
-arena,vision_style_control/entity_recognition,"Grok 4.20 Beta (Reasoning, 0309)",1238.711279958813,21.142039011729242,2026-11-19
-arena,vision_style_control/entity_recognition,Grok 4.20 Multi-Agent Beta (0309),1224.7739551172253,21.942936287456114,2026-11-19
-arena,vision_style_control/entity_recognition,Grok 4.3,1212.3430425518995,22.461591405840235,2026-11-19
-arena,vision_style_control/entity_recognition,Kimi K2.5 (Thinking),1233.661680837638,16.66479884988629,2026-11-19
-arena,vision_style_control/entity_recognition,MiMo-V2.5,1168.0144610883185,20.353210168291277,2026-11-19
-arena,vision_style_control/entity_recognition,MiniMax-M3,1158.126412802393,25.7973588412766,2026-11-19
-arena,vision_style_control/entity_recognition,Mistral Medium 3 (2505),1125.4509317292159,20.904847375428645,2026-11-19
-arena,vision_style_control/entity_recognition,Mistral Medium 3.1 (2508),1129.2845412405002,16.403871104024134,2026-11-19
-arena,vision_style_control/entity_recognition,Mistral Small 3.1 24B Instruct (2503),1130.7806223420057,20.923264423356496,2026-11-19
-arena,vision_style_control/entity_recognition,Mistral Small 3.2 (2506),1134.5870298886089,21.3204683038799,2026-11-19
-arena,vision_style_control/entity_recognition,Qwen3-VL-235B-A22B-Instruct,1181.6657419183005,22.042547785063526,2026-11-19
-arena,vision_style_control/entity_recognition,Qwen3.5-27B,1150.6147483669824,20.987211241376027,2026-11-19
-arena,vision_style_control/entity_recognition,Qwen3.5-397B-A17B,1216.0309563859062,18.899245075535223,2026-11-19
-arena,vision_style_control/entity_recognition,o3 (2025-04-16),1231.7299141922308,16.17980465983229,2026-11-19
-arena,vision_style_control/entity_recognition,o4-mini (2025-04-16),1221.2501622531245,17.218575388958655,2026-11-19
-arena,vision_style_control/homework,ChatGPT-4o Latest (20250326),1245.3755826642137,6.805228310838514,2026-11-19
-arena,vision_style_control/homework,Claude 3.7 Sonnet (20250219),1228.9916263314624,19.012487170190543,2026-11-19
-arena,vision_style_control/homework,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1213.616592414898,21.388955228337693,2026-11-19
-arena,vision_style_control/homework,Claude Fable 5 (High),1352.310879429858,7.311062967538507,2026-11-19
-arena,vision_style_control/homework,Claude Fable 5.1 (Max),1328.108492608156,9.23587175364467,2026-11-19
-arena,vision_style_control/homework,Claude Fable 5.2 (Max),1356.230269385766,22.792572841420363,2026-11-19
-arena,vision_style_control/homework,Claude Opus 4 (20250514),1242.1497273317568,17.00372488802852,2026-11-19
-arena,vision_style_control/homework,"Claude Opus 4 (Thinking 16K, 20250514)",1212.5170632980112,23.063620607786223,2026-11-19
-arena,vision_style_control/homework,Claude Opus 4.6,1312.2239326685644,5.590006557761566,2026-11-19
-arena,vision_style_control/homework,Claude Opus 4.6 (High),1323.8198995242506,6.12693380298757,2026-11-19
-arena,vision_style_control/homework,Claude Opus 4.7,1325.6284156579322,5.624714978175202,2026-11-19
-arena,vision_style_control/homework,Claude Opus 4.7 (High),1330.7734894418177,5.937817541414589,2026-11-19
-arena,vision_style_control/homework,Claude Opus 4.8,1321.269755475243,6.655137162897749,2026-11-19
-arena,vision_style_control/homework,Claude Opus 4.8 (High),1330.4829953508367,6.925457788726564,2026-11-19
-arena,vision_style_control/homework,Claude Opus 5 (High),1322.194865284828,6.823266564520495,2026-11-19
-arena,vision_style_control/homework,Claude Opus 5.5 (High),1350.904130328906,10.940952349260941,2026-11-19
-arena,vision_style_control/homework,Claude Sonnet 4 (20250514),1225.5517092421796,18.413994155501683,2026-11-19
-arena,vision_style_control/homework,Claude Sonnet 4.6,1301.8605131410068,5.5007638058293535,2026-11-19
-arena,vision_style_control/homework,Claude Sonnet 5 (High),1303.5362508721182,7.768091991188297,2026-11-19
-arena,vision_style_control/homework,Claude Sonnet 5.5 (xHigh),1319.4032543143187,10.778743846360356,2026-11-19
-arena,vision_style_control/homework,DeepSeek-V4.1-Flash-20260910 (Max),1307.5473342922915,12.880222842230182,2026-11-19
-arena,vision_style_control/homework,Dola Seed 2.0 Pro,1276.5199925797526,7.330952668933939,2026-11-19
-arena,vision_style_control/homework,ERNIE-5.0-Preview (1220),1242.9812192457348,14.99986882240232,2026-11-19
-arena,vision_style_control/homework,GLM-5.3-Flash,1314.161991862464,4.651434737182714,2026-11-19
-arena,vision_style_control/homework,GPT-4.1 (2025-04-14),1251.951663863629,8.500472088360485,2026-11-19
-arena,vision_style_control/homework,GPT-4.1 mini (2025-04-14),1220.1530264140379,8.835677806737747,2026-11-19
-arena,vision_style_control/homework,GPT-5 (High),1257.504784788788,8.471502298994215,2026-11-19
-arena,vision_style_control/homework,GPT-5 Chat,1274.5910473819572,8.649781112749585,2026-11-19
-arena,vision_style_control/homework,GPT-5 mini (High),1237.9947990033318,10.099546317982394,2026-11-19
-arena,vision_style_control/homework,GPT-5.1,1256.5295465639394,7.963058724778029,2026-11-19
-arena,vision_style_control/homework,GPT-5.1 (High),1284.6315765764664,8.553948877008922,2026-11-19
-arena,vision_style_control/homework,GPT-5.2,1263.193809522275,5.857508255902229,2026-11-19
-arena,vision_style_control/homework,GPT-5.2 (High),1281.3636708661797,5.952018323313385,2026-11-19
-arena,vision_style_control/homework,GPT-5.2 Chat (20260210),1292.5003902395997,6.365083161018697,2026-11-19
-arena,vision_style_control/homework,GPT-5.4,1303.0189727478198,5.9729600023864435,2026-11-19
-arena,vision_style_control/homework,GPT-5.4 (High),1329.3022792153015,5.16751354770586,2026-11-19
-arena,vision_style_control/homework,GPT-5.4 mini (High),1290.058363573939,5.646967812138449,2026-11-19
-arena,vision_style_control/homework,GPT-5.4 nano (High),1233.1059686899855,5.762572923849083,2026-11-19
-arena,vision_style_control/homework,GPT-5.5,1329.478488108389,5.35555775354467,2026-11-19
-arena,vision_style_control/homework,GPT-5.5 (High),1334.9376884226485,5.372229652253361,2026-11-19
-arena,vision_style_control/homework,GPT-5.5 Instant,1277.3301967689588,9.467745766282025,2026-11-19
-arena,vision_style_control/homework,GPT-5.6 Luna (xHigh),1290.2889995882044,9.205220039365955,2026-11-19
-arena,vision_style_control/homework,GPT-5.6 Sol (xHigh),1317.873025621316,8.366129247703764,2026-11-19
-arena,vision_style_control/homework,GPT-5.6 Terra (xHigh),1317.0296082330246,7.882924231090184,2026-11-19
-arena,vision_style_control/homework,GPT-6 Astra (Max),1335.9651649799218,10.054941193631844,2026-11-19
-arena,vision_style_control/homework,GPT-6 Luna (Max),1275.8195230884594,9.233054889489674,2026-11-19
-arena,vision_style_control/homework,GPT-6 Sol (Max),1309.0004356524894,9.709245302671222,2026-11-19
-arena,vision_style_control/homework,GPT-6.1 Sol (Max),1344.3100451085443,11.16436473520618,2026-11-19
-arena,vision_style_control/homework,GPT-6.1 Terra (Max),1319.4362418971025,15.048373676396592,2026-11-19
-arena,vision_style_control/homework,Gemini 2.5 Flash,1239.3483369301061,4.801106124436121,2026-11-19
-arena,vision_style_control/homework,Gemini 2.5 Flash Preview (09-2025),1270.2575921236748,11.938977350503334,2026-11-19
-arena,vision_style_control/homework,Gemini 2.5 Pro,1272.9917658624138,4.62441596952331,2026-11-19
-arena,vision_style_control/homework,Gemini 3 Flash,1308.6315752794671,4.514536124497739,2026-11-19
-arena,vision_style_control/homework,Gemini 3 Flash (Minimal),1296.6101205903328,4.641978678815328,2026-11-19
-arena,vision_style_control/homework,Gemini 3 Pro,1308.1222792279546,7.365161587489527,2026-11-19
-arena,vision_style_control/homework,Gemini 3.1 Flash-Lite Preview,1270.9007571746977,5.199317940439797,2026-11-19
-arena,vision_style_control/homework,Gemini 3.1 Pro Preview,1311.5187949272843,4.259117013837415,2026-11-19
-arena,vision_style_control/homework,Gemini 3.5 Flash (High),1307.5168913315874,7.220794527768887,2026-11-19
-arena,vision_style_control/homework,Gemini 3.5 Flash (Medium),1314.0137931776915,7.3965873818420915,2026-11-19
-arena,vision_style_control/homework,Gemini 3.5 Flash-Lite,1287.9570256305897,8.707100497285435,2026-11-19
-arena,vision_style_control/homework,Gemini 3.6 Flash (High),1307.3699154980227,8.790867696072558,2026-11-19
-arena,vision_style_control/homework,Gemini 3.7 Flash (High),1314.55097176329,10.043986861747303,2026-11-19
-arena,vision_style_control/homework,Gemini 3.8 Flash (High),1339.828900266058,8.265610144746567,2026-11-19
-arena,vision_style_control/homework,Gemma 4 26B A4B,1284.2659592449886,5.371456656006887,2026-11-19
-arena,vision_style_control/homework,Gemma 4 31B,1304.1249996139534,4.338524170050243,2026-11-19
-arena,vision_style_control/homework,"Grok 4.20 Beta (Reasoning, 0309)",1265.472239110396,5.4557192386564495,2026-11-19
-arena,vision_style_control/homework,Grok 4.20 Multi-Agent Beta (0309),1273.6162426766464,5.680890502325109,2026-11-19
-arena,vision_style_control/homework,Grok 4.3,1254.0754294915046,5.3231033396904035,2026-11-19
-arena,vision_style_control/homework,Grok 4.5,1305.635430205703,8.041084389687665,2026-11-19
-arena,vision_style_control/homework,Grok 4.6 (High),1287.66440969863,9.152612581935584,2026-11-19
-arena,vision_style_control/homework,Grok 4.7 (xHigh),1301.2122932634284,9.078852760914014,2026-11-19
-arena,vision_style_control/homework,Hunyuan Vision 1.5 Thinking,1225.6427212755837,16.92060414296081,2026-11-19
-arena,vision_style_control/homework,Inkling-Small,1238.4760372030626,9.6601459766756,2026-11-19
-arena,vision_style_control/homework,Kimi K2.5 (Instant),1247.85787234139,12.052411472148481,2026-11-19
-arena,vision_style_control/homework,Kimi K2.5 (Thinking),1288.9480144967667,5.28788712137904,2026-11-19
-arena,vision_style_control/homework,Kimi K2.6,1302.7977384383032,6.666337395458184,2026-11-19
-arena,vision_style_control/homework,MiMo-V2-Omni,1247.0600586884082,7.899713878470792,2026-11-19
-arena,vision_style_control/homework,MiMo-V2.5,1253.5206863124085,5.129099705160447,2026-11-19
-arena,vision_style_control/homework,MiMo-V2.6-Flash,1276.8067479305175,8.393165748621783,2026-11-19
-arena,vision_style_control/homework,MiMo-V2.6-Pro,1256.2224224150575,19.912874974846716,2026-11-19
-arena,vision_style_control/homework,MiniMax-M3,1258.0682355202453,6.217563525896244,2026-11-19
-arena,vision_style_control/homework,Mistral Large 3,1203.0341500277987,9.400830863899857,2026-11-19
-arena,vision_style_control/homework,Mistral Large 4,1259.0267272633712,13.139167867008295,2026-11-19
-arena,vision_style_control/homework,Mistral Medium 3.5,1216.2492132889276,11.322691385105465,2026-11-19
-arena,vision_style_control/homework,Muse Spark,1298.1936636056978,9.928148159335775,2026-11-19
-arena,vision_style_control/homework,Muse Spark 1.1,1285.596686388783,8.021916194105318,2026-11-19
-arena,vision_style_control/homework,Muse Spark 1.3 (Max),1305.9894344578483,8.320353464328106,2026-11-19
-arena,vision_style_control/homework,Muse Spark 1.3 (xHigh),1306.24724836605,8.34265036507673,2026-11-19
-arena,vision_style_control/homework,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1235.1187151449865,9.750819643974229,2026-11-19
-arena,vision_style_control/homework,Qwen3-VL-235B-A22B-Instruct,1258.809492568588,7.49641940572947,2026-11-19
-arena,vision_style_control/homework,Qwen3-VL-235B-A22B-Thinking,1227.0165399428818,16.512479380320638,2026-11-19
-arena,vision_style_control/homework,Qwen3.5-122B-A10B,1253.3462064830985,7.077444403040719,2026-11-19
-arena,vision_style_control/homework,Qwen3.5-27B,1241.2390936013292,5.033747189309554,2026-11-19
-arena,vision_style_control/homework,Qwen3.5-397B-A17B,1287.4242716205795,4.873476018300137,2026-11-19
-arena,vision_style_control/homework,Qwen3.7-Plus,1289.894122406572,7.241432871045947,2026-11-19
-arena,vision_style_control/homework,Qwen3.8-27B,1278.8949588667722,8.143141287388463,2026-11-19
-arena,vision_style_control/homework,Qwen3.8-Max,1331.740335052936,9.296740376784413,2026-11-19
-arena,vision_style_control/homework,Step 5 Preview,1271.6489415482858,12.089429948200493,2026-11-19
-arena,vision_style_control/homework,o3 (2025-04-16),1249.0303153139814,7.694358120688045,2026-11-19
-arena,vision_style_control/homework,o4-mini (2025-04-16),1253.4680046480419,8.310796101361529,2026-11-19
-arena,vision_style_control/humor,ChatGPT-4o Latest (20250326),1224.2386568059126,11.57414647598912,2026-11-19
-arena,vision_style_control/humor,Claude Fable 5 (High),1331.2634953201296,12.598198160459356,2026-11-19
-arena,vision_style_control/humor,Claude Fable 5.1 (Max),1297.184909103054,17.42892635214527,2026-11-19
-arena,vision_style_control/humor,Claude Opus 4.6,1295.6727388608037,10.008478131865557,2026-11-19
-arena,vision_style_control/humor,Claude Opus 4.6 (High),1296.3927861117218,10.84046611145615,2026-11-19
-arena,vision_style_control/humor,Claude Opus 4.7,1292.907820805764,10.023706668700566,2026-11-19
-arena,vision_style_control/humor,Claude Opus 4.7 (High),1294.690980828379,10.71196669324334,2026-11-19
-arena,vision_style_control/humor,Claude Opus 4.8,1269.2819840080265,11.219184333453207,2026-11-19
-arena,vision_style_control/humor,Claude Opus 4.8 (High),1269.3325989101222,11.40359295034623,2026-11-19
-arena,vision_style_control/humor,Claude Opus 5 (High),1264.0096119060984,10.011459181953574,2026-11-19
-arena,vision_style_control/humor,Claude Opus 5.5 (High),1269.6684937993825,18.71061585967795,2026-11-19
-arena,vision_style_control/humor,Claude Sonnet 4.6,1243.7365708287286,9.879268093492769,2026-11-19
-arena,vision_style_control/humor,Claude Sonnet 5 (High),1243.3787754267275,12.118265369831859,2026-11-19
-arena,vision_style_control/humor,Claude Sonnet 5.5 (xHigh),1252.0340131548094,19.189662006387877,2026-11-19
-arena,vision_style_control/humor,DeepSeek-V4.1-Flash-20260910 (Max),1256.2608142126464,22.316979699453718,2026-11-19
-arena,vision_style_control/humor,Dola Seed 2.0 Pro,1257.1112248422698,15.491524999558063,2026-11-19
-arena,vision_style_control/humor,ERNIE-5.0-Preview (1220),1153.7182247750395,22.26600375594611,2026-11-19
-arena,vision_style_control/humor,GLM-5.3-Flash,1268.797875986273,8.326277610513626,2026-11-19
-arena,vision_style_control/humor,GPT-4.1 (2025-04-14),1181.6787068891294,10.908715827222887,2026-11-19
-arena,vision_style_control/humor,GPT-4.1 mini (2025-04-14),1196.642142478479,11.014886019888438,2026-11-19
-arena,vision_style_control/humor,GPT-5 (High),1201.8334821900912,11.372140662057383,2026-11-19
-arena,vision_style_control/humor,GPT-5 Chat,1198.4600335543355,10.669577631502571,2026-11-19
-arena,vision_style_control/humor,GPT-5 mini (High),1181.9107867367304,12.360789471835968,2026-11-19
-arena,vision_style_control/humor,GPT-5.1,1264.41013663023,16.40371906325349,2026-11-19
-arena,vision_style_control/humor,GPT-5.1 (High),1221.2829391292562,16.0253097801156,2026-11-19
-arena,vision_style_control/humor,GPT-5.2,1191.8407334796639,12.259893964945647,2026-11-19
-arena,vision_style_control/humor,GPT-5.2 (High),1217.7224499094468,12.229221236789238,2026-11-19
-arena,vision_style_control/humor,GPT-5.2 Chat (20260210),1237.2835097183538,13.371125228145235,2026-11-19
-arena,vision_style_control/humor,GPT-5.4,1247.0415080871257,10.8265824993206,2026-11-19
-arena,vision_style_control/humor,GPT-5.4 (High),1264.648213563999,9.189394828727087,2026-11-19
-arena,vision_style_control/humor,GPT-5.4 mini (High),1239.0723409117534,10.974091544586623,2026-11-19
-arena,vision_style_control/humor,GPT-5.4 nano (High),1156.2151105969997,10.843039065261046,2026-11-19
-arena,vision_style_control/humor,GPT-5.5,1266.16985189433,8.929162166333874,2026-11-19
-arena,vision_style_control/humor,GPT-5.5 (High),1286.2565310841105,9.18976744735214,2026-11-19
-arena,vision_style_control/humor,GPT-5.5 Instant,1294.3089293432329,20.441217693957885,2026-11-19
-arena,vision_style_control/humor,GPT-5.6 Luna (xHigh),1197.6091015091847,13.840444195838064,2026-11-19
-arena,vision_style_control/humor,GPT-5.6 Sol (xHigh),1256.5172524793536,12.323661112337941,2026-11-19
-arena,vision_style_control/humor,GPT-5.6 Terra (xHigh),1245.251709558352,12.794267991363,2026-11-19
-arena,vision_style_control/humor,GPT-6 Astra (Max),1281.7301502868481,18.792453670741395,2026-11-19
-arena,vision_style_control/humor,GPT-6 Luna (Max),1192.7804556564809,17.580914176433197,2026-11-19
-arena,vision_style_control/humor,GPT-6 Sol (Max),1202.8208406122312,20.123245211455387,2026-11-19
-arena,vision_style_control/humor,GPT-6.1 Sol (Max),1281.3491355341039,20.05741068010411,2026-11-19
-arena,vision_style_control/humor,Gemini 2.0 Flash (001),1172.275275588204,21.328820822899864,2026-11-19
-arena,vision_style_control/humor,Gemini 2.5 Flash,1206.3955135183355,8.150702569056177,2026-11-19
-arena,vision_style_control/humor,Gemini 2.5 Flash Preview (09-2025),1215.1325062706487,19.094627805550456,2026-11-19
-arena,vision_style_control/humor,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1132.3642676372556,19.63651051611617,2026-11-19
-arena,vision_style_control/humor,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1188.7871061994608,10.808063000799256,2026-11-19
-arena,vision_style_control/humor,Gemini 2.5 Pro,1246.4723657513264,7.903793088802656,2026-11-19
-arena,vision_style_control/humor,Gemini 3 Flash,1269.9621175260297,8.208369461806283,2026-11-19
-arena,vision_style_control/humor,Gemini 3 Flash (Minimal),1262.6632724931253,8.377420645709728,2026-11-19
-arena,vision_style_control/humor,Gemini 3 Pro,1315.7024167370498,12.725777609355992,2026-11-19
-arena,vision_style_control/humor,Gemini 3.1 Flash-Lite Preview,1251.1402587345988,9.961820727450142,2026-11-19
-arena,vision_style_control/humor,Gemini 3.1 Pro Preview,1301.3438535926239,7.151628687406385,2026-11-19
-arena,vision_style_control/humor,Gemini 3.5 Flash (High),1290.1279161259008,12.266442146893631,2026-11-19
-arena,vision_style_control/humor,Gemini 3.5 Flash (Medium),1294.8484454652373,12.698129872158713,2026-11-19
-arena,vision_style_control/humor,Gemini 3.5 Flash-Lite,1265.910732126884,13.956003927300307,2026-11-19
-arena,vision_style_control/humor,Gemini 3.6 Flash (High),1265.5894952740377,14.011181223751539,2026-11-19
-arena,vision_style_control/humor,Gemini 3.7 Flash (High),1280.2060830901064,18.367261570023405,2026-11-19
-arena,vision_style_control/humor,Gemini 3.8 Flash (High),1284.274933462088,15.654056384734622,2026-11-19
-arena,vision_style_control/humor,Gemma 3 27B IT,1152.7456532599356,12.719472595452372,2026-11-19
-arena,vision_style_control/humor,Gemma 4 26B A4B,1248.356093541115,9.949052536497078,2026-11-19
-arena,vision_style_control/humor,Gemma 4 31B,1259.3672402463815,7.393290862872138,2026-11-19
-arena,vision_style_control/humor,Grok 4 (0709),1172.8803544292334,11.406675671073618,2026-11-19
-arena,vision_style_control/humor,Grok 4.1 Fast (Reasoning),1229.6704113857127,14.425765609362072,2026-11-19
-arena,vision_style_control/humor,"Grok 4.20 Beta (Reasoning, 0309)",1262.9778654479999,10.01997537343677,2026-11-19
-arena,vision_style_control/humor,Grok 4.20 Multi-Agent Beta (0309),1265.445451568354,10.397026759121603,2026-11-19
-arena,vision_style_control/humor,Grok 4.3,1230.0746265098423,9.360024655904386,2026-11-19
-arena,vision_style_control/humor,Grok 4.5,1261.9737049173827,12.228270762288064,2026-11-19
-arena,vision_style_control/humor,Grok 4.6 (High),1269.268964002963,15.414450171267873,2026-11-19
-arena,vision_style_control/humor,Grok 4.7 (xHigh),1229.2287048543042,17.462590257517903,2026-11-19
-arena,vision_style_control/humor,Inkling-Small,1162.6532532974466,14.337481970289321,2026-11-19
-arena,vision_style_control/humor,Kimi K2.5 (Instant),1208.9888705189658,23.28015710374758,2026-11-19
-arena,vision_style_control/humor,Kimi K2.5 (Thinking),1263.4730062831732,9.342691362991276,2026-11-19
-arena,vision_style_control/humor,Kimi K2.6,1260.2706383390382,12.711401434703488,2026-11-19
-arena,vision_style_control/humor,Llama 4 Scout 17B 16E Instruct,1101.6527265032967,22.976222404948352,2026-11-19
-arena,vision_style_control/humor,MiMo-V2-Omni,1171.9559300008386,16.3734418083743,2026-11-19
-arena,vision_style_control/humor,MiMo-V2.5,1212.9481953565526,9.224061358608074,2026-11-19
-arena,vision_style_control/humor,MiMo-V2.6-Flash,1237.9092498072796,15.964923043104163,2026-11-19
-arena,vision_style_control/humor,MiniMax-M3,1212.514952091787,10.84051438842156,2026-11-19
-arena,vision_style_control/humor,Mistral Large 3,1187.5337186066445,13.960909886426453,2026-11-19
-arena,vision_style_control/humor,Mistral Medium 3 (2505),1127.9184973891463,15.60343229022619,2026-11-19
-arena,vision_style_control/humor,Mistral Medium 3.1 (2508),1141.1923942450765,10.085243707204736,2026-11-19
-arena,vision_style_control/humor,Mistral Medium 3.5,1196.8482225512828,20.526295135640197,2026-11-19
-arena,vision_style_control/humor,Mistral Small 3.1 24B Instruct (2503),1119.1349296545743,12.15691249390327,2026-11-19
-arena,vision_style_control/humor,Mistral Small 3.2 (2506),1126.2990514740602,15.273078748726288,2026-11-19
-arena,vision_style_control/humor,Muse Spark,1322.6877585362338,20.413734764758654,2026-11-19
-arena,vision_style_control/humor,Muse Spark 1.1,1282.5540318780422,12.453828462940745,2026-11-19
-arena,vision_style_control/humor,Muse Spark 1.3 (Max),1260.1019542034737,15.283284003624091,2026-11-19
-arena,vision_style_control/humor,Muse Spark 1.3 (xHigh),1253.2313683227644,15.07497526287554,2026-11-19
-arena,vision_style_control/humor,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1183.926400841002,18.15544442659236,2026-11-19
-arena,vision_style_control/humor,Qwen3-VL-235B-A22B-Instruct,1160.8172002998913,13.690512054220294,2026-11-19
-arena,vision_style_control/humor,Qwen3.5-122B-A10B,1220.191968358526,14.159651260873066,2026-11-19
-arena,vision_style_control/humor,Qwen3.5-27B,1196.0846288414596,8.788473794395696,2026-11-19
-arena,vision_style_control/humor,Qwen3.5-397B-A17B,1244.369919845851,8.645834458874901,2026-11-19
-arena,vision_style_control/humor,Qwen3.7-Plus,1243.8433525023058,12.089435613935557,2026-11-19
-arena,vision_style_control/humor,Qwen3.8-27B,1214.6147213420454,13.504196485717722,2026-11-19
-arena,vision_style_control/humor,Qwen3.8-Max,1290.9333304134109,14.251519954707327,2026-11-19
-arena,vision_style_control/humor,Step 5 Preview,1195.365547276521,23.04274331428557,2026-11-19
-arena,vision_style_control/humor,o3 (2025-04-16),1211.237334527769,10.435123667176653,2026-11-19
-arena,vision_style_control/humor,o4-mini (2025-04-16),1193.208033314584,10.73652981364624,2026-11-19
-arena,vision_style_control/ocr,ChatGPT-4o Latest (20250326),1245.94266731828,3.6581441415795646,2026-11-19
-arena,vision_style_control/ocr,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1210.455705305816,10.05061872083452,2026-11-19
-arena,vision_style_control/ocr,Claude Fable 5 (High),1325.9320875827027,3.645021194298973,2026-11-19
-arena,vision_style_control/ocr,Claude Fable 5.1 (Max),1305.5660043251423,4.642664735353768,2026-11-19
-arena,vision_style_control/ocr,Claude Fable 5.2 (Max),1326.5556571508582,11.100849772073653,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 4 (20250514),1198.632948334541,8.331857089320595,2026-11-19
-arena,vision_style_control/ocr,"Claude Opus 4 (Thinking 16K, 20250514)",1218.9858665262989,10.335051561236126,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 4.6,1311.5235250557516,3.2246810299119026,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 4.6 (High),1312.6986920385827,3.3474312114572524,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 4.7,1314.3339813018288,3.2861062087916633,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 4.7 (High),1310.7957648897307,3.3762889656901276,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 4.8,1292.1670240005699,3.414381542841497,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 4.8 (High),1299.395949733503,3.4014407652177527,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 5 (High),1300.1009442687664,3.4369679817487797,2026-11-19
-arena,vision_style_control/ocr,Claude Opus 5.5 (High),1310.1376165476693,5.289260334684188,2026-11-19
-arena,vision_style_control/ocr,"Claude Sonnet 4 (Thinking 32K, 20250514)",1216.3082458073827,11.033806145474568,2026-11-19
-arena,vision_style_control/ocr,Claude Sonnet 4.6,1290.4460106755553,3.1527998287001493,2026-11-19
-arena,vision_style_control/ocr,Claude Sonnet 5 (High),1279.099841204072,3.563197750326873,2026-11-19
-arena,vision_style_control/ocr,Claude Sonnet 5.5 (xHigh),1284.7728357868293,5.38579861628453,2026-11-19
-arena,vision_style_control/ocr,DeepSeek-V4.1-Flash-20260910 (Max),1273.709666131969,5.979460403924473,2026-11-19
-arena,vision_style_control/ocr,Dola Seed 2.0 Pro,1270.1661312177603,4.082880511162084,2026-11-19
-arena,vision_style_control/ocr,ERNIE-5.0-Preview (1220),1229.6327866956794,7.262325598130747,2026-11-19
-arena,vision_style_control/ocr,GLM-5.3-Flash,1288.8162696746142,2.6797002266468266,2026-11-19
-arena,vision_style_control/ocr,GPT-4.1 (2025-04-14),1226.7929883366176,4.614564326629351,2026-11-19
-arena,vision_style_control/ocr,GPT-4.1 mini (2025-04-14),1206.8013036472903,4.898142653068383,2026-11-19
-arena,vision_style_control/ocr,GPT-5 (High),1232.6457664649483,4.5639464548811155,2026-11-19
-arena,vision_style_control/ocr,GPT-5 Chat,1245.2784638322144,4.6608835314214865,2026-11-19
-arena,vision_style_control/ocr,GPT-5 mini (High),1200.3364872956674,5.406344841485847,2026-11-19
-arena,vision_style_control/ocr,GPT-5.1,1252.5084215585637,4.389931305359877,2026-11-19
-arena,vision_style_control/ocr,GPT-5.1 (High),1261.4373551348317,4.529397959090451,2026-11-19
-arena,vision_style_control/ocr,GPT-5.2,1237.447783384428,3.2074157931560876,2026-11-19
-arena,vision_style_control/ocr,GPT-5.2 (High),1259.9348048038169,3.2816338769940065,2026-11-19
-arena,vision_style_control/ocr,GPT-5.2 Chat (20260210),1287.5747592676805,3.483896341353965,2026-11-19
-arena,vision_style_control/ocr,GPT-5.4,1289.309826745422,3.3916122039141436,2026-11-19
-arena,vision_style_control/ocr,GPT-5.4 (High),1296.6905500843434,2.8741079492384505,2026-11-19
-arena,vision_style_control/ocr,GPT-5.4 mini (High),1262.5929012849167,3.2104949604447532,2026-11-19
-arena,vision_style_control/ocr,GPT-5.4 nano (High),1212.3082962787596,3.272217762454479,2026-11-19
-arena,vision_style_control/ocr,GPT-5.5,1296.430025449056,2.90328763784234,2026-11-19
-arena,vision_style_control/ocr,GPT-5.5 (High),1298.3611995668446,2.9321926009576567,2026-11-19
-arena,vision_style_control/ocr,GPT-5.5 Instant,1287.4630915289595,4.797835267853589,2026-11-19
-arena,vision_style_control/ocr,GPT-5.6 Luna (xHigh),1265.5943984524188,4.036975143699284,2026-11-19
-arena,vision_style_control/ocr,GPT-5.6 Sol (xHigh),1298.6251019827562,3.8825395023630045,2026-11-19
-arena,vision_style_control/ocr,GPT-5.6 Terra (xHigh),1278.2929047918867,3.7831254639866305,2026-11-19
-arena,vision_style_control/ocr,GPT-6 Astra (Max),1296.199371729405,4.983537495103037,2026-11-19
-arena,vision_style_control/ocr,GPT-6 Luna (Max),1246.5301321313505,4.701913612504949,2026-11-19
-arena,vision_style_control/ocr,GPT-6 Sol (Max),1277.9053196670964,5.070625583090595,2026-11-19
-arena,vision_style_control/ocr,GPT-6.1 Sol (Max),1296.239173766028,5.5712781955051875,2026-11-19
-arena,vision_style_control/ocr,GPT-6.1 Terra (Max),1278.0539997834333,7.584396358256573,2026-11-19
-arena,vision_style_control/ocr,Gemini 2.5 Flash,1223.1593668082894,2.577312235754381,2026-11-19
-arena,vision_style_control/ocr,Gemini 2.5 Flash Preview (09-2025),1238.1217210356392,6.080818867868618,2026-11-19
-arena,vision_style_control/ocr,Gemini 2.5 Pro,1258.91885110063,2.510465193052204,2026-11-19
-arena,vision_style_control/ocr,Gemini 3 Flash,1284.6706943238,2.6158371142148042,2026-11-19
-arena,vision_style_control/ocr,Gemini 3 Flash (Minimal),1271.8407648041266,2.68243691962598,2026-11-19
-arena,vision_style_control/ocr,Gemini 3 Pro,1302.2794693013766,4.258180779463229,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.1 Flash-Lite Preview,1246.9523970162163,2.9860841652399426,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.1 Pro Preview,1295.4669377778769,2.5039726185506384,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.5 Flash (High),1290.6328320460232,3.5278365592153698,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.5 Flash (Medium),1298.1184716674213,3.5235124860040585,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.5 Flash-Lite,1280.335075383166,4.068290062497632,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.6 Flash (High),1298.556570436929,4.109672859006977,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.7 Flash (High),1307.3151114990555,4.835787133674495,2026-11-19
-arena,vision_style_control/ocr,Gemini 3.8 Flash (High),1314.8446590133094,4.256558200389679,2026-11-19
-arena,vision_style_control/ocr,Gemma 4 26B A4B,1256.7930911225442,3.33700603539751,2026-11-19
-arena,vision_style_control/ocr,Gemma 4 31B,1276.7865992684613,2.798312720081387,2026-11-19
-arena,vision_style_control/ocr,"Grok 4.20 Beta (Reasoning, 0309)",1266.1452417016776,3.1395825824856103,2026-11-19
-arena,vision_style_control/ocr,Grok 4.20 Multi-Agent Beta (0309),1260.2560914000492,3.166145563657918,2026-11-19
-arena,vision_style_control/ocr,Grok 4.3,1250.9672446472243,2.9388020291513475,2026-11-19
-arena,vision_style_control/ocr,Grok 4.5,1289.8311295844653,3.7075445275341243,2026-11-19
-arena,vision_style_control/ocr,Grok 4.6 (High),1275.94100889019,4.406114739783289,2026-11-19
-arena,vision_style_control/ocr,Grok 4.7 (xHigh),1264.7838661215978,4.682037346577946,2026-11-19
-arena,vision_style_control/ocr,Inkling-Small,1222.229266452861,4.261310973226166,2026-11-19
-arena,vision_style_control/ocr,Kimi K2.5 (Instant),1243.5449827842288,6.25566528170312,2026-11-19
-arena,vision_style_control/ocr,Kimi K2.5 (Thinking),1266.3747746023676,2.9156026417699743,2026-11-19
-arena,vision_style_control/ocr,Kimi K2.6,1279.7239726260134,3.645268169603935,2026-11-19
-arena,vision_style_control/ocr,MiMo-V2-Omni,1230.618218746617,4.06122034936626,2026-11-19
-arena,vision_style_control/ocr,MiMo-V2.5,1247.5107548022474,2.938065885199108,2026-11-19
-arena,vision_style_control/ocr,MiMo-V2.6-Flash,1262.449958529803,4.346926967445298,2026-11-19
-arena,vision_style_control/ocr,MiMo-V2.6-Pro,1259.3105323770735,8.833193111242371,2026-11-19
-arena,vision_style_control/ocr,MiniMax-M3,1243.098244404369,3.2418368466442864,2026-11-19
-arena,vision_style_control/ocr,Mistral Large 3,1213.9867596443137,4.1867198688873595,2026-11-19
-arena,vision_style_control/ocr,Mistral Large 4,1252.1607190193597,6.719443066967069,2026-11-19
-arena,vision_style_control/ocr,Mistral Medium 3.5,1214.079050197347,5.3911239024413895,2026-11-19
-arena,vision_style_control/ocr,Muse Spark,1302.7802004656144,5.081748180406213,2026-11-19
-arena,vision_style_control/ocr,Muse Spark 1.1,1293.395851132554,3.6992365361596415,2026-11-19
-arena,vision_style_control/ocr,Muse Spark 1.2 (xHigh),1306.2603241161396,8.673520211385432,2026-11-19
-arena,vision_style_control/ocr,Muse Spark 1.3 (Max),1307.9534528409365,4.250076532677635,2026-11-19
-arena,vision_style_control/ocr,Muse Spark 1.3 (xHigh),1300.3752356564632,4.208138464576905,2026-11-19
-arena,vision_style_control/ocr,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1224.6636117058863,4.921560253031815,2026-11-19
-arena,vision_style_control/ocr,Qwen-VL-Max (2025-08-13),1213.1313337549016,9.176773448603328,2026-11-19
-arena,vision_style_control/ocr,Qwen3-VL-235B-A22B-Instruct,1226.9453997225435,4.068080989653001,2026-11-19
-arena,vision_style_control/ocr,Qwen3-VL-235B-A22B-Thinking,1199.8651009476212,8.237311255405595,2026-11-19
-arena,vision_style_control/ocr,Qwen3.5-122B-A10B,1238.456277100975,3.6723407738667895,2026-11-19
-arena,vision_style_control/ocr,Qwen3.5-27B,1226.8955563491331,2.7238562471405214,2026-11-19
-arena,vision_style_control/ocr,Qwen3.5-397B-A17B,1260.0503604890714,2.61239882506308,2026-11-19
-arena,vision_style_control/ocr,Qwen3.7-Plus,1280.1945707371133,3.4739883871367865,2026-11-19
-arena,vision_style_control/ocr,Qwen3.8-27B,1260.137495591632,3.951942626972201,2026-11-19
-arena,vision_style_control/ocr,Qwen3.8-Max,1312.7035261547346,3.9404980572255357,2026-11-19
-arena,vision_style_control/ocr,Step 5 Preview,1267.0238336728755,5.882560853525976,2026-11-19
-arena,vision_style_control/ocr,o3 (2025-04-16),1226.0056425039043,4.28206591555528,2026-11-19
-arena,vision_style_control/ocr,o4-mini (2025-04-16),1211.2112521948325,4.6489332707376345,2026-11-19
-arena,vision_style_control/overall,ChatGPT-4o Latest (20250326),1238.1478889641737,2.813142270276054,2026-11-19
-arena,vision_style_control/overall,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1193.1118407845315,7.927853141392559,2026-11-19
-arena,vision_style_control/overall,Claude Fable 5 (High),1308.7527613745826,3.5054403205858113,2026-11-19
-arena,vision_style_control/overall,Claude Fable 5.1 (Max),1289.814980209543,4.1768638151910755,2026-11-19
-arena,vision_style_control/overall,Claude Fable 5.2 (Max),1305.2808771900086,9.28789517709787,2026-11-19
-arena,vision_style_control/overall,Claude Opus 4 (20250514),1189.2148295390564,6.596870638844911,2026-11-19
-arena,vision_style_control/overall,"Claude Opus 4 (Thinking 16K, 20250514)",1207.899045926577,8.202434966765638,2026-11-19
-arena,vision_style_control/overall,Claude Opus 4.6,1292.9778619193548,3.1751038440662036,2026-11-19
-arena,vision_style_control/overall,Claude Opus 4.6 (High),1298.2214043143672,3.238725088037916,2026-11-19
-arena,vision_style_control/overall,Claude Opus 4.7,1298.6750165383853,3.2306183928228065,2026-11-19
-arena,vision_style_control/overall,Claude Opus 4.7 (High),1298.0207786367703,3.3187511631522817,2026-11-19
-arena,vision_style_control/overall,Claude Opus 4.8,1278.0758287160172,3.2888562894012168,2026-11-19
-arena,vision_style_control/overall,Claude Opus 4.8 (High),1285.4594066212035,3.2709781749299998,2026-11-19
-arena,vision_style_control/overall,Claude Opus 5 (High),1285.2538915816478,3.297986812682891,2026-11-19
-arena,vision_style_control/overall,Claude Opus 5.5 (High),1293.223743271959,4.699609367988482,2026-11-19
-arena,vision_style_control/overall,"Claude Sonnet 4 (Thinking 32K, 20250514)",1206.7715919616458,8.654001054745615,2026-11-19
-arena,vision_style_control/overall,Claude Sonnet 4.6,1274.7255886593796,3.0909179592913807,2026-11-19
-arena,vision_style_control/overall,Claude Sonnet 5 (High),1260.773733107797,3.4115970880482482,2026-11-19
-arena,vision_style_control/overall,Claude Sonnet 5.5 (xHigh),1264.2323807735902,4.793780498918659,2026-11-19
-arena,vision_style_control/overall,DeepSeek-V4.1-Flash-20260910 (Max),1262.2121708794746,5.1919564800391065,2026-11-19
-arena,vision_style_control/overall,Dola Seed 2.0 Pro,1256.3935840161378,3.6793041387286443,2026-11-19
-arena,vision_style_control/overall,ERNIE-5.0-Preview (1220),1218.7224574171341,5.706043042124636,2026-11-19
-arena,vision_style_control/overall,GLM-5.3-Flash,1273.8203495573594,2.7415347127906533,2026-11-19
-arena,vision_style_control/overall,GPT-4.1 (2025-04-14),1213.8884816327663,3.425483077893548,2026-11-19
-arena,vision_style_control/overall,GPT-4.1 mini (2025-04-14),1201.0436004056196,3.8447840921327967,2026-11-19
-arena,vision_style_control/overall,GPT-4.5 Preview (2025-02-27),1225.440851851588,5.981972637748327,2026-11-19
-arena,vision_style_control/overall,GPT-5 (High),1211.4891480944561,3.5958419259622345,2026-11-19
-arena,vision_style_control/overall,GPT-5 Chat,1225.504668165366,3.6044105254918626,2026-11-19
-arena,vision_style_control/overall,GPT-5.1,1240.2595610403266,3.839737752490383,2026-11-19
-arena,vision_style_control/overall,GPT-5.1 (High),1250.9290600916595,3.983292676024905,2026-11-19
-arena,vision_style_control/overall,GPT-5.2,1227.7468633735277,3.0184807718794047,2026-11-19
-arena,vision_style_control/overall,GPT-5.2 (High),1242.6757683528144,3.0693356245652765,2026-11-19
-arena,vision_style_control/overall,GPT-5.2 Chat (20260210),1277.5131623083223,3.290146147465094,2026-11-19
-arena,vision_style_control/overall,GPT-5.4,1277.3147400631942,3.282780312118211,2026-11-19
-arena,vision_style_control/overall,GPT-5.4 (High),1281.9894401525669,2.864519886196488,2026-11-19
-arena,vision_style_control/overall,GPT-5.4 mini (High),1249.7945270521302,3.1332222813571717,2026-11-19
-arena,vision_style_control/overall,GPT-5.4 nano (High),1198.5554521573988,3.1997261398641643,2026-11-19
-arena,vision_style_control/overall,GPT-5.5,1284.7664623682435,2.868616875516625,2026-11-19
-arena,vision_style_control/overall,GPT-5.5 (High),1283.925223691,2.902323409078662,2026-11-19
-arena,vision_style_control/overall,GPT-5.5 Instant,1277.7156400976182,4.42673360682753,2026-11-19
-arena,vision_style_control/overall,GPT-5.6 Luna (xHigh),1255.7102575391145,3.752286032440981,2026-11-19
-arena,vision_style_control/overall,GPT-5.6 Sol (xHigh),1288.1214832976284,3.646104282438152,2026-11-19
-arena,vision_style_control/overall,GPT-5.6 Terra (xHigh),1267.1192848510786,3.5679333511852493,2026-11-19
-arena,vision_style_control/overall,GPT-6 Astra (Max),1280.9966257186254,4.427529579103862,2026-11-19
-arena,vision_style_control/overall,GPT-6 Luna (Max),1234.1422452099018,4.257761356955004,2026-11-19
-arena,vision_style_control/overall,GPT-6 Sol (Max),1257.5425018360877,4.574227825024683,2026-11-19
-arena,vision_style_control/overall,GPT-6.1 Sol (Max),1289.9168890365484,4.94755510483568,2026-11-19
-arena,vision_style_control/overall,GPT-6.1 Terra (Max),1263.0104500036882,6.608681925763217,2026-11-19
-arena,vision_style_control/overall,Gemini 2.5 Flash,1215.5473531181028,2.3161784360096895,2026-11-19
-arena,vision_style_control/overall,Gemini 2.5 Flash Preview (09-2025),1229.1801769694546,5.023034941999883,2026-11-19
-arena,vision_style_control/overall,Gemini 2.5 Pro,1247.4731290933041,2.2989338778245383,2026-11-19
-arena,vision_style_control/overall,Gemini 3 Flash,1272.2156421937777,2.61715886758393,2026-11-19
-arena,vision_style_control/overall,Gemini 3 Flash (Minimal),1259.8378140116831,2.672318556719175,2026-11-19
-arena,vision_style_control/overall,Gemini 3 Pro,1289.1084629669263,3.7651755864444847,2026-11-19
-arena,vision_style_control/overall,Gemini 3.1 Flash-Lite Preview,1234.3751544061226,2.894641809595381,2026-11-19
-arena,vision_style_control/overall,Gemini 3.1 Pro Preview,1280.4024613262307,2.544452823421779,2026-11-19
-arena,vision_style_control/overall,Gemini 3.5 Flash (High),1281.1252794846287,3.3788094638796387,2026-11-19
-arena,vision_style_control/overall,Gemini 3.5 Flash (Medium),1282.1172344727545,3.3598897095502327,2026-11-19
-arena,vision_style_control/overall,Gemini 3.5 Flash-Lite,1265.9131727163463,3.807963171337002,2026-11-19
-arena,vision_style_control/overall,Gemini 3.6 Flash (High),1280.0238600878408,3.838336258102187,2026-11-19
-arena,vision_style_control/overall,Gemini 3.7 Flash (High),1294.1986775605221,4.351517180629116,2026-11-19
-arena,vision_style_control/overall,Gemini 3.8 Flash (High),1292.8055519554823,3.860233819207328,2026-11-19
-arena,vision_style_control/overall,Gemma 4 26B A4B,1241.1581729501208,3.259428955114551,2026-11-19
-arena,vision_style_control/overall,Gemma 4 31B,1264.657149640522,2.7854827172601473,2026-11-19
-arena,vision_style_control/overall,Grok 4.1 Fast (Reasoning),1196.5666256509837,3.49681708012236,2026-11-19
-arena,vision_style_control/overall,"Grok 4.20 Beta (Reasoning, 0309)",1255.3661038399644,3.0672194874686705,2026-11-19
-arena,vision_style_control/overall,Grok 4.20 Multi-Agent Beta (0309),1250.7137462129488,3.081171644139988,2026-11-19
-arena,vision_style_control/overall,Grok 4.3,1241.1259817390699,2.894937952188909,2026-11-19
-arena,vision_style_control/overall,Grok 4.5,1280.2829825564086,3.487000794908055,2026-11-19
-arena,vision_style_control/overall,Grok 4.6 (High),1264.34437697576,4.027758658732848,2026-11-19
-arena,vision_style_control/overall,Grok 4.7 (xHigh),1250.0367545935603,4.183640214026473,2026-11-19
-arena,vision_style_control/overall,Inkling-Small,1208.0644547728725,4.003626737896263,2026-11-19
-arena,vision_style_control/overall,Kimi K2.5 (Instant),1235.475149970667,5.461911986442107,2026-11-19
-arena,vision_style_control/overall,Kimi K2.5 (Thinking),1252.603832253999,2.861460231902152,2026-11-19
-arena,vision_style_control/overall,Kimi K2.6,1264.662240693346,3.441329354951178,2026-11-19
-arena,vision_style_control/overall,MiMo-V2-Omni,1216.0585324931094,3.7301504850131204,2026-11-19
-arena,vision_style_control/overall,MiMo-V2.5,1233.7747727893918,2.9377960348681986,2026-11-19
-arena,vision_style_control/overall,MiMo-V2.6-Flash,1245.8492949516333,3.976471235817624,2026-11-19
-arena,vision_style_control/overall,MiMo-V2.6-Pro,1247.4777893105697,7.48068169173723,2026-11-19
-arena,vision_style_control/overall,MiniMax-M3,1230.9285297282634,3.1737178875577072,2026-11-19
-arena,vision_style_control/overall,Mistral Large 3,1200.4026304845752,3.864240123362481,2026-11-19
-arena,vision_style_control/overall,Mistral Large 4,1233.198123618914,5.779324319979128,2026-11-19
-arena,vision_style_control/overall,Mistral Medium 3.5,1198.8769915850094,4.875219936094969,2026-11-19
-arena,vision_style_control/overall,Muse Spark,1294.0391351897138,4.616434808253024,2026-11-19
-arena,vision_style_control/overall,Muse Spark 1.1,1278.907079760346,3.4819129120329975,2026-11-19
-arena,vision_style_control/overall,Muse Spark 1.2 (xHigh),1292.982498891293,7.338372746815248,2026-11-19
-arena,vision_style_control/overall,Muse Spark 1.3 (Max),1288.241652975196,3.8615820080966103,2026-11-19
-arena,vision_style_control/overall,Muse Spark 1.3 (xHigh),1287.8472501878632,3.830970737922538,2026-11-19
-arena,vision_style_control/overall,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1211.1427318483848,4.404816874738959,2026-11-19
-arena,vision_style_control/overall,Qwen3-VL-235B-A22B-Instruct,1214.2625841461966,3.5610912044412126,2026-11-19
-arena,vision_style_control/overall,Qwen3.5-122B-A10B,1225.6018209457172,3.419922312432518,2026-11-19
-arena,vision_style_control/overall,Qwen3.5-27B,1215.2631909238978,2.742539105814704,2026-11-19
-arena,vision_style_control/overall,Qwen3.5-397B-A17B,1245.4297975242318,2.6346110899854183,2026-11-19
-arena,vision_style_control/overall,Qwen3.7-Plus,1262.3819206449664,3.3229695029528643,2026-11-19
-arena,vision_style_control/overall,Qwen3.8-27B,1244.35393416062,3.644759871748095,2026-11-19
-arena,vision_style_control/overall,Qwen3.8-Max,1293.7331047143302,3.7229832687361344,2026-11-19
-arena,vision_style_control/overall,Step 5 Preview,1246.5218840827258,5.1591427060701305,2026-11-19
-arena,vision_style_control/overall,o1 (2024-12-17),1193.0373385432529,5.513998268997444,2026-11-19
-arena,vision_style_control/overall,o3 (2025-04-16),1216.0539829561342,3.35972676016557,2026-11-19
-arena,vision_style_control/overall,o4-mini (2025-04-16),1201.325450874956,3.645783302147265,2026-11-19
+arena,vision_style_control/captioning,ChatGPT-4o Latest (20250326),1215.5511576414715,18.260781409241172,2026-11-25
+arena,vision_style_control/captioning,GPT-4.1 (2025-04-14),1211.1284029131803,16.44359614179449,2026-11-25
+arena,vision_style_control/captioning,GPT-4.1 mini (2025-04-14),1191.6203372248422,17.4751706225715,2026-11-25
+arena,vision_style_control/captioning,GPT-5 (High),1196.3304658065101,18.666619013097947,2026-11-25
+arena,vision_style_control/captioning,GPT-5 Chat,1195.288379080467,16.454667759346393,2026-11-25
+arena,vision_style_control/captioning,GPT-5 mini (High),1173.5681128699166,21.907554960033078,2026-11-25
+arena,vision_style_control/captioning,GPT-5.1,1163.562244400015,24.648973091563377,2026-11-25
+arena,vision_style_control/captioning,GPT-5.1 (High),1250.04334343885,27.953007701292428,2026-11-25
+arena,vision_style_control/captioning,GPT-5.2,1164.2607077093107,28.418912588626092,2026-11-25
+arena,vision_style_control/captioning,GPT-5.2 (High),1259.7981185669455,29.755310061124053,2026-11-25
+arena,vision_style_control/captioning,Gemini 2.0 Flash (001),1150.0804012260078,30.857282079806545,2026-11-25
+arena,vision_style_control/captioning,Gemini 2.5 Flash,1209.9251012608627,13.24372722448294,2026-11-25
+arena,vision_style_control/captioning,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1182.700570671433,16.870453568793025,2026-11-25
+arena,vision_style_control/captioning,Gemini 2.5 Pro,1249.0740292199116,11.998329905645965,2026-11-25
+arena,vision_style_control/captioning,Gemini 3 Flash,1238.4122527234215,20.13950078739285,2026-11-25
+arena,vision_style_control/captioning,Gemini 3 Flash (Minimal),1211.2242038225704,22.047577920036694,2026-11-25
+arena,vision_style_control/captioning,Gemini 3 Pro,1277.1595383951576,18.96525012169907,2026-11-25
+arena,vision_style_control/captioning,Gemini 3.1 Flash-Lite Preview,1217.1702615626214,32.79556802766755,2026-11-25
+arena,vision_style_control/captioning,Gemini 3.1 Pro Preview,1279.4721473606478,24.488654186678346,2026-11-25
+arena,vision_style_control/captioning,Gemma 3 27B IT,1117.0106845189757,20.149412815399497,2026-11-25
+arena,vision_style_control/captioning,Gemma 4 26B A4B,1228.156663394944,37.21010829323067,2026-11-25
+arena,vision_style_control/captioning,Gemma 4 31B,1161.6577506910319,28.454980737916514,2026-11-25
+arena,vision_style_control/captioning,Grok 4 (0709),1170.2309717408732,18.950434001083046,2026-11-25
+arena,vision_style_control/captioning,Kimi K2.5 (Thinking),1195.8506561243628,24.999808826808184,2026-11-25
+arena,vision_style_control/captioning,Mistral Medium 3 (2505),1090.419480283742,25.526975828882904,2026-11-25
+arena,vision_style_control/captioning,Mistral Medium 3.1 (2508),1128.8364148753794,15.815719275183639,2026-11-25
+arena,vision_style_control/captioning,Mistral Small 3.1 24B Instruct (2503),1132.9492870619931,19.973077179286566,2026-11-25
+arena,vision_style_control/captioning,Mistral Small 3.2 (2506),1050.8533649480871,25.73752337275918,2026-11-25
+arena,vision_style_control/captioning,Qwen3-VL-235B-A22B-Instruct,1210.8419999196792,23.26842891699986,2026-11-25
+arena,vision_style_control/captioning,Qwen3.5-27B,1088.3288090998776,43.66700903783816,2026-11-25
+arena,vision_style_control/captioning,Qwen3.5-397B-A17B,1169.8692703147417,29.631302776650564,2026-11-25
+arena,vision_style_control/captioning,o3 (2025-04-16),1184.8669373181322,15.244846408774675,2026-11-25
+arena,vision_style_control/captioning,o4-mini (2025-04-16),1184.999354512826,16.113692631350492,2026-11-25
+arena,vision_style_control/chinese,ChatGPT-4o Latest (20250326),1248.994253142737,8.777697466200665,2026-11-25
+arena,vision_style_control/chinese,Claude 3.7 Sonnet (20250219),1198.314376948597,24.205784556864515,2026-11-25
+arena,vision_style_control/chinese,Claude Fable 5 (High),1360.5347222971955,11.337863635989835,2026-11-25
+arena,vision_style_control/chinese,Claude Fable 5.1 (Max),1350.2903504749693,14.813760028736645,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 4.6,1348.7320363755568,8.703373298321392,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 4.6 (High),1349.346989081355,9.005209073294404,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 4.7,1346.0649318268386,8.489594128150609,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 4.7 (High),1337.103319189424,9.233624361227982,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 4.8,1333.8866988715342,9.976478693025404,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 4.8 (High),1330.4980387667958,10.22974216054248,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 5 (High),1364.358558720972,9.790535438612922,2026-11-25
+arena,vision_style_control/chinese,Claude Opus 5.5 (High),1343.9240379390787,16.963142817972972,2026-11-25
+arena,vision_style_control/chinese,Claude Sonnet 4.6,1305.0934032611574,8.466382875575194,2026-11-25
+arena,vision_style_control/chinese,Claude Sonnet 5 (High),1319.6320091211935,10.994891085221244,2026-11-25
+arena,vision_style_control/chinese,Claude Sonnet 5.5 (xHigh),1354.643144005258,16.419260786980075,2026-11-25
+arena,vision_style_control/chinese,DeepSeek-V4.1-Flash-20260910 (Max),1329.9852663896772,20.863942936025165,2026-11-25
+arena,vision_style_control/chinese,Dola Seed 2.0 Pro,1315.137065270819,11.292207682441523,2026-11-25
+arena,vision_style_control/chinese,ERNIE-5.0-Preview (1220),1231.9032299981604,18.743010787308524,2026-11-25
+arena,vision_style_control/chinese,GLM-4.6V,1210.6777233315638,21.16333939498259,2026-11-25
+arena,vision_style_control/chinese,GLM-5.3-Flash,1330.8102686095144,8.193507074035809,2026-11-25
+arena,vision_style_control/chinese,GPT-4.1 (2025-04-14),1233.6932452128153,8.739099450814226,2026-11-25
+arena,vision_style_control/chinese,GPT-4.1 mini (2025-04-14),1223.546916488598,9.2196573136118,2026-11-25
+arena,vision_style_control/chinese,GPT-4.5 Preview (2025-02-27),1206.931123133235,30.930078043423073,2026-11-25
+arena,vision_style_control/chinese,GPT-5 (High),1228.9900998606495,9.140068679026193,2026-11-25
+arena,vision_style_control/chinese,GPT-5 Chat,1262.9056851455837,8.666015161773718,2026-11-25
+arena,vision_style_control/chinese,GPT-5.1,1270.3059786021392,10.649213344616234,2026-11-25
+arena,vision_style_control/chinese,GPT-5.1 (High),1267.538063001132,12.004502308998582,2026-11-25
+arena,vision_style_control/chinese,GPT-5.2,1263.8975679711207,8.835345567979692,2026-11-25
+arena,vision_style_control/chinese,GPT-5.2 (High),1300.7236535141146,9.095124508768995,2026-11-25
+arena,vision_style_control/chinese,GPT-5.2 Chat (20260210),1270.8736392987432,10.159467256731864,2026-11-25
+arena,vision_style_control/chinese,GPT-5.4,1297.360852026661,9.547219588626907,2026-11-25
+arena,vision_style_control/chinese,GPT-5.4 (High),1318.7923597836761,8.144052603804933,2026-11-25
+arena,vision_style_control/chinese,GPT-5.4 mini (High),1285.7777768585302,8.721709976437847,2026-11-25
+arena,vision_style_control/chinese,GPT-5.4 nano (High),1237.8899366850592,8.570900360800005,2026-11-25
+arena,vision_style_control/chinese,GPT-5.5,1328.7823430205199,8.23650607203258,2026-11-25
+arena,vision_style_control/chinese,GPT-5.5 (High),1326.4796364178358,8.44066605169398,2026-11-25
+arena,vision_style_control/chinese,GPT-5.5 Instant,1295.133805333385,14.825394883679767,2026-11-25
+arena,vision_style_control/chinese,GPT-5.6 Luna (xHigh),1286.5449195370002,12.635737705546855,2026-11-25
+arena,vision_style_control/chinese,GPT-5.6 Sol (xHigh),1304.4462251586392,11.89121829786136,2026-11-25
+arena,vision_style_control/chinese,GPT-5.6 Terra (xHigh),1302.2238759701545,11.488010944263198,2026-11-25
+arena,vision_style_control/chinese,GPT-6 Astra (Max),1331.7172734280603,15.656843493602201,2026-11-25
+arena,vision_style_control/chinese,GPT-6 Luna (Max),1297.7983272485656,15.016535697486457,2026-11-25
+arena,vision_style_control/chinese,GPT-6 Sol (Max),1304.0111546281012,16.004726930406477,2026-11-25
+arena,vision_style_control/chinese,GPT-6.1 Sol (Max),1336.9886910503706,17.967986133040696,2026-11-25
+arena,vision_style_control/chinese,GPT-6.1 Terra (Max),1296.6669968413185,22.56488896201919,2026-11-25
+arena,vision_style_control/chinese,Gemini 1.5 Pro (002),1202.1025429366553,22.429972576659964,2026-11-25
+arena,vision_style_control/chinese,Gemini 2.5 Flash,1256.9450611082657,6.696595086195571,2026-11-25
+arena,vision_style_control/chinese,Gemini 2.5 Flash Preview (09-2025),1248.7828794218015,13.793284231829146,2026-11-25
+arena,vision_style_control/chinese,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1202.810170069466,13.04801984130323,2026-11-25
+arena,vision_style_control/chinese,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1197.8253280628203,9.726651704090727,2026-11-25
+arena,vision_style_control/chinese,Gemini 2.5 Pro,1276.2591865625807,6.609160313970842,2026-11-25
+arena,vision_style_control/chinese,Gemini 3 Flash,1315.4767911544418,6.883471051835839,2026-11-25
+arena,vision_style_control/chinese,Gemini 3 Flash (Minimal),1307.4844208647528,7.149218176362338,2026-11-25
+arena,vision_style_control/chinese,Gemini 3 Pro,1340.7269734630402,8.692018925216813,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.1 Flash-Lite Preview,1268.9620137068157,7.934669299319228,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.1 Pro Preview,1336.7019591512078,6.5660566760408186,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.5 Flash (High),1343.039257002673,10.705887005035121,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.5 Flash (Medium),1345.0910458277037,10.648421722504857,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.5 Flash-Lite,1302.5723136620888,12.544446061996767,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.6 Flash (High),1332.6347117318119,12.546118746946627,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.7 Flash (High),1361.56409573983,15.490796374744166,2026-11-25
+arena,vision_style_control/chinese,Gemini 3.8 Flash (High),1361.0874792098664,13.390793337750416,2026-11-25
+arena,vision_style_control/chinese,Gemma 4 26B A4B,1289.0099558328407,8.602125592323706,2026-11-25
+arena,vision_style_control/chinese,Gemma 4 31B,1306.881898709467,6.955429945169179,2026-11-25
+arena,vision_style_control/chinese,Grok 4 (0709),1209.615163984596,9.222760195113867,2026-11-25
+arena,vision_style_control/chinese,Grok 4.1 Fast (Reasoning),1223.868904436056,10.527800189159255,2026-11-25
+arena,vision_style_control/chinese,"Grok 4.20 Beta (Reasoning, 0309)",1297.7072888388993,8.268185635235024,2026-11-25
+arena,vision_style_control/chinese,Grok 4.20 Multi-Agent Beta (0309),1290.3787565773257,8.382467000125398,2026-11-25
+arena,vision_style_control/chinese,Grok 4.3,1277.4883943013142,8.47614383142149,2026-11-25
+arena,vision_style_control/chinese,Grok 4.5,1324.633805791953,11.297423836060775,2026-11-25
+arena,vision_style_control/chinese,Grok 4.6 (High),1284.1905616587992,14.519373615507149,2026-11-25
+arena,vision_style_control/chinese,Grok 4.7 (xHigh),1299.698526585191,14.939987328867407,2026-11-25
+arena,vision_style_control/chinese,Inkling-Small,1238.0290128494717,13.257586916258951,2026-11-25
+arena,vision_style_control/chinese,Kimi K2.5 (Instant),1308.9603513719787,17.658153855866516,2026-11-25
+arena,vision_style_control/chinese,Kimi K2.5 (Thinking),1305.2500220198135,8.133233209244336,2026-11-25
+arena,vision_style_control/chinese,Kimi K2.6,1327.259946550807,10.484082217374295,2026-11-25
+arena,vision_style_control/chinese,MiMo-V2-Omni,1271.8735408246962,12.154891630997582,2026-11-25
+arena,vision_style_control/chinese,MiMo-V2.5,1309.2369312960911,8.566657899563074,2026-11-25
+arena,vision_style_control/chinese,MiMo-V2.6-Flash,1327.8323720606238,13.900251838421637,2026-11-25
+arena,vision_style_control/chinese,MiniMax-M3,1282.5619901460811,10.009412321714214,2026-11-25
+arena,vision_style_control/chinese,Mistral Large 3,1219.33640781266,12.721569084346893,2026-11-25
+arena,vision_style_control/chinese,Mistral Large 4,1318.215387588824,21.06372293300409,2026-11-25
+arena,vision_style_control/chinese,Mistral Medium 3.5,1217.2667370374259,19.84941859627046,2026-11-25
+arena,vision_style_control/chinese,Muse Spark,1334.2326275226071,14.386790006427438,2026-11-25
+arena,vision_style_control/chinese,Muse Spark 1.1,1338.6591203240466,11.18336919704154,2026-11-25
+arena,vision_style_control/chinese,Muse Spark 1.3 (Max),1348.6420843612404,13.551270409871158,2026-11-25
+arena,vision_style_control/chinese,Muse Spark 1.3 (xHigh),1364.079418834014,12.97616566392559,2026-11-25
+arena,vision_style_control/chinese,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1233.0993774459264,15.679769136139972,2026-11-25
+arena,vision_style_control/chinese,Qwen3-VL-235B-A22B-Instruct,1241.941747506899,9.91647559019616,2026-11-25
+arena,vision_style_control/chinese,Qwen3-VL-235B-A22B-Thinking,1182.9445098586393,22.269689092781523,2026-11-25
+arena,vision_style_control/chinese,Qwen3.5-122B-A10B,1273.2083177739248,10.390841449364297,2026-11-25
+arena,vision_style_control/chinese,Qwen3.5-27B,1270.8488558825795,7.705458214945851,2026-11-25
+arena,vision_style_control/chinese,Qwen3.5-397B-A17B,1290.605393101476,7.597790581152012,2026-11-25
+arena,vision_style_control/chinese,Qwen3.7-Plus,1312.6289306656506,11.33585083077966,2026-11-25
+arena,vision_style_control/chinese,Qwen3.8-27B,1292.6165420683524,12.479252531205029,2026-11-25
+arena,vision_style_control/chinese,Qwen3.8-Max,1350.7458251412793,12.404429757235073,2026-11-25
+arena,vision_style_control/chinese,Step 5 Preview,1300.222961816622,19.11995901144554,2026-11-25
+arena,vision_style_control/chinese,o1 (2024-12-17),1264.2120940551724,28.943361130112358,2026-11-25
+arena,vision_style_control/chinese,o3 (2025-04-16),1233.0181062489864,8.495375836492673,2026-11-25
+arena,vision_style_control/chinese,o4-mini (2025-04-16),1228.3927355379035,9.016207807414274,2026-11-25
+arena,vision_style_control/creative_writing_vision,ChatGPT-4o Latest (20250326),1249.7391088713648,9.286007127555802,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Fable 5 (High),1323.6605610621211,9.180879225330823,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Fable 5.1 (Max),1281.6519514532072,11.851085342193029,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 4.6,1299.036989469075,7.755002129419135,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 4.6 (High),1309.1779462974298,8.629767959783523,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 4.7,1300.8479164966564,7.978204167355098,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 4.7 (High),1303.6108733210274,8.358636272208336,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 4.8,1281.904133015777,8.639756560324477,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 4.8 (High),1288.1658686852588,8.640202973162491,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 5 (High),1269.3052895468998,7.842788596385316,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Opus 5.5 (High),1283.924048079317,13.43716594046353,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Sonnet 4.6,1267.7322641515032,7.889598907328948,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Sonnet 5 (High),1238.07581534778,9.340111161969439,2026-11-25
+arena,vision_style_control/creative_writing_vision,Claude Sonnet 5.5 (xHigh),1251.4212112631612,13.664398715867458,2026-11-25
+arena,vision_style_control/creative_writing_vision,DeepSeek-V4.1-Flash-20260910 (Max),1262.5034159750398,16.824100066755634,2026-11-25
+arena,vision_style_control/creative_writing_vision,Dola Seed 2.0 Pro,1234.143678033979,13.85458612442908,2026-11-25
+arena,vision_style_control/creative_writing_vision,ERNIE-5.0-Preview (1220),1205.4057889817755,14.840845136833991,2026-11-25
+arena,vision_style_control/creative_writing_vision,GLM-5.3-Flash,1246.5207372334326,5.730724901203576,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-4.1 (2025-04-14),1216.6990321042229,10.230870589224285,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-4.1 mini (2025-04-14),1207.141179674349,10.879218222153991,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5 (High),1170.0219859583312,9.87799983182733,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5 Chat,1203.7598045020013,10.102570064235556,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5 mini (High),1151.102553705218,11.51515306367143,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.1,1259.951586269185,11.132187508082218,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.1 (High),1234.1802784755082,11.293221455961271,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.2,1220.6405263912366,9.011979851883279,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.2 (High),1205.688434689703,8.838523214845802,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.2 Chat (20260210),1237.5814052788617,9.833646548874851,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.4,1257.5938807905004,8.496113454723817,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.4 (High),1265.0537209272127,6.9841618234223155,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.4 mini (High),1226.2968824547957,8.055013310491766,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.4 nano (High),1159.420605290678,8.594184465365156,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.5,1271.7275390499403,6.7171354430670664,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.5 (High),1283.6590426633188,6.9862561215385846,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.5 Instant,1270.2665536416314,16.352972847553467,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.6 Luna (xHigh),1257.647894215377,10.197834883393737,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.6 Sol (xHigh),1292.3722457549734,9.650363831063222,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-5.6 Terra (xHigh),1250.576117667859,9.728949135781974,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-6 Astra (Max),1273.8984973184588,12.463682567251317,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-6 Luna (Max),1223.4099785408532,11.93676749815191,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-6 Sol (Max),1224.1906583136047,13.831807247998357,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-6.1 Sol (Max),1308.6051142471824,14.248447879110039,2026-11-25
+arena,vision_style_control/creative_writing_vision,GPT-6.1 Terra (Max),1261.5948633809867,19.002027503635087,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 2.0 Flash (001),1180.2495950791892,20.07507282578891,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 2.5 Flash,1221.0337713842655,6.677365015448103,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 2.5 Flash Preview (09-2025),1247.1795788268826,16.921315690965468,2026-11-25
+arena,vision_style_control/creative_writing_vision,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1170.1694996319652,16.096598410787436,2026-11-25
+arena,vision_style_control/creative_writing_vision,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1181.1588767128615,10.82068686127777,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 2.5 Pro,1251.3191814533518,6.530848312300115,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3 Flash,1296.369925233069,6.211297877024958,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3 Flash (Minimal),1285.2040958371101,6.498737017538091,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3 Pro,1325.5525919866764,9.8053536084447,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.1 Flash-Lite Preview,1237.352307905526,7.366763581356569,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.1 Pro Preview,1300.0867034534908,5.655558516544757,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.5 Flash (High),1272.7799596827845,9.10672177981988,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.5 Flash (Medium),1275.2037800694711,9.078194383082124,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.5 Flash-Lite,1252.4760431423208,10.120903144501524,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.6 Flash (High),1251.8956589598367,10.594173133437188,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.7 Flash (High),1299.8686925928669,12.72707994996128,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemini 3.8 Flash (High),1287.4603257344786,10.548490924286316,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemma 3 27B IT,1167.749242669825,13.183101740775948,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemma 4 26B A4B,1230.6824105158505,8.224598606721937,2026-11-25
+arena,vision_style_control/creative_writing_vision,Gemma 4 31B,1266.775785672833,5.949519438950967,2026-11-25
+arena,vision_style_control/creative_writing_vision,Grok 4 (0709),1205.099301469271,10.500564071217026,2026-11-25
+arena,vision_style_control/creative_writing_vision,Grok 4.1 Fast (Reasoning),1228.7894007378327,10.929848154909433,2026-11-25
+arena,vision_style_control/creative_writing_vision,"Grok 4.20 Beta (Reasoning, 0309)",1263.9895514983298,7.955912906853063,2026-11-25
+arena,vision_style_control/creative_writing_vision,Grok 4.20 Multi-Agent Beta (0309),1266.9391858593792,7.879372707891922,2026-11-25
+arena,vision_style_control/creative_writing_vision,Grok 4.3,1247.1483173067818,7.04913448813886,2026-11-25
+arena,vision_style_control/creative_writing_vision,Grok 4.5,1279.1450834067994,9.269615734457224,2026-11-25
+arena,vision_style_control/creative_writing_vision,Grok 4.6 (High),1258.7947930807063,11.079852376953838,2026-11-25
+arena,vision_style_control/creative_writing_vision,Grok 4.7 (xHigh),1216.6769446489818,11.5170831344352,2026-11-25
+arena,vision_style_control/creative_writing_vision,Inkling-Small,1160.8160107581984,11.57426399937317,2026-11-25
+arena,vision_style_control/creative_writing_vision,Kimi K2.5 (Instant),1223.276050522728,17.632076758452943,2026-11-25
+arena,vision_style_control/creative_writing_vision,Kimi K2.5 (Thinking),1247.9155760827746,7.4955273151170925,2026-11-25
+arena,vision_style_control/creative_writing_vision,Kimi K2.6,1254.2504321369686,10.345734927503722,2026-11-25
+arena,vision_style_control/creative_writing_vision,MiMo-V2-Omni,1174.5154007691174,12.277761377923033,2026-11-25
+arena,vision_style_control/creative_writing_vision,MiMo-V2.5,1214.8705273591672,7.418556782346692,2026-11-25
+arena,vision_style_control/creative_writing_vision,MiMo-V2.6-Flash,1225.0777803362841,11.000254224213434,2026-11-25
+arena,vision_style_control/creative_writing_vision,MiniMax-M3,1209.6275144305175,8.446115740433674,2026-11-25
+arena,vision_style_control/creative_writing_vision,Mistral Large 3,1199.0384432431858,10.658004610524518,2026-11-25
+arena,vision_style_control/creative_writing_vision,Mistral Large 4,1201.80835775874,16.134997188002,2026-11-25
+arena,vision_style_control/creative_writing_vision,Mistral Medium 3.1 (2508),1182.4421805368347,9.091852307219087,2026-11-25
+arena,vision_style_control/creative_writing_vision,Mistral Medium 3.5,1196.0985347308058,17.200058780406323,2026-11-25
+arena,vision_style_control/creative_writing_vision,Mistral Small 3.2 (2506),1181.1395661974814,15.117869257211652,2026-11-25
+arena,vision_style_control/creative_writing_vision,Muse Spark,1299.7337024132162,16.926020744052163,2026-11-25
+arena,vision_style_control/creative_writing_vision,Muse Spark 1.1,1240.4285219406472,9.436450609769809,2026-11-25
+arena,vision_style_control/creative_writing_vision,Muse Spark 1.3 (Max),1288.69238685976,10.892971904452596,2026-11-25
+arena,vision_style_control/creative_writing_vision,Muse Spark 1.3 (xHigh),1273.1118925454764,10.295841451800916,2026-11-25
+arena,vision_style_control/creative_writing_vision,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1187.4788932688093,12.812996093848087,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3-VL-235B-A22B-Instruct,1191.2883129014274,10.357574738115224,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3-VL-235B-A22B-Thinking,1187.5227292684897,22.36675512149606,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3.5-122B-A10B,1198.8570700039447,10.678207261039043,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3.5-27B,1195.702054377954,6.852786026780562,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3.5-397B-A17B,1246.0408899740887,6.499438350303132,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3.7-Plus,1244.6024500787455,9.158245102868447,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3.8-27B,1199.4424276793186,10.038632762649861,2026-11-25
+arena,vision_style_control/creative_writing_vision,Qwen3.8-Max,1277.6614018782832,10.591248603026605,2026-11-25
+arena,vision_style_control/creative_writing_vision,Step 5 Preview,1224.7708998442213,15.90243652979608,2026-11-25
+arena,vision_style_control/creative_writing_vision,o3 (2025-04-16),1194.5596502963797,9.510827315191259,2026-11-25
+arena,vision_style_control/creative_writing_vision,o4-mini (2025-04-16),1167.1335250924583,10.408527729824337,2026-11-25
+arena,vision_style_control/diagram,ChatGPT-4o Latest (20250326),1259.2060736297544,5.454543566704314,2026-11-25
+arena,vision_style_control/diagram,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1213.4237468602669,16.95740681522394,2026-11-25
+arena,vision_style_control/diagram,Claude Fable 5 (High),1351.2431572562136,5.172625874726983,2026-11-25
+arena,vision_style_control/diagram,Claude Fable 5.1 (Max),1324.1064007202372,7.594154519991181,2026-11-25
+arena,vision_style_control/diagram,Claude Fable 5.2 (Max),1313.7737629890066,15.627738659085242,2026-11-25
+arena,vision_style_control/diagram,"Claude Opus 4 (Thinking 16K, 20250514)",1207.9913344326492,17.793875756025876,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 4.6,1330.2458899439364,4.4980151119452625,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 4.6 (High),1324.0757644943421,4.705610932195523,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 4.7,1329.54605123813,4.431424123575949,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 4.7 (High),1333.577481307508,4.662726988204977,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 4.8,1304.308829248586,4.858466284294342,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 4.8 (High),1316.7874354605785,4.872907882160541,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 5 (High),1325.2794441248168,4.836976762514057,2026-11-25
+arena,vision_style_control/diagram,Claude Opus 5.5 (High),1331.6079378235518,8.20489413063509,2026-11-25
+arena,vision_style_control/diagram,"Claude Sonnet 4 (Thinking 32K, 20250514)",1227.9492553631617,19.07461880991345,2026-11-25
+arena,vision_style_control/diagram,Claude Sonnet 4.6,1305.418006112382,4.332549944151002,2026-11-25
+arena,vision_style_control/diagram,Claude Sonnet 5 (High),1293.5546904662442,5.2178813952866445,2026-11-25
+arena,vision_style_control/diagram,Claude Sonnet 5.5 (xHigh),1302.0435878367164,8.453112711129167,2026-11-25
+arena,vision_style_control/diagram,DeepSeek-V4.1-Flash-20260910 (Max),1293.8028368705684,9.418247540284423,2026-11-25
+arena,vision_style_control/diagram,Dola Seed 2.0 Pro,1287.0011502883622,6.044146814192097,2026-11-25
+arena,vision_style_control/diagram,ERNIE-5.0-Preview (1220),1221.914190302832,11.075954102206863,2026-11-25
+arena,vision_style_control/diagram,GLM-5.3-Flash,1309.6960794987478,3.7807908451875556,2026-11-25
+arena,vision_style_control/diagram,GPT-4.1 (2025-04-14),1231.304377739783,6.756441252475226,2026-11-25
+arena,vision_style_control/diagram,GPT-5 (High),1251.6004699336356,6.562787707998688,2026-11-25
+arena,vision_style_control/diagram,GPT-5 Chat,1258.5670338125278,6.8829163700299585,2026-11-25
+arena,vision_style_control/diagram,GPT-5 mini (High),1214.0747055122574,7.8459898659816085,2026-11-25
+arena,vision_style_control/diagram,GPT-5.1,1261.702258097875,6.3143844356401315,2026-11-25
+arena,vision_style_control/diagram,GPT-5.1 (High),1277.7344780342946,6.486680216583951,2026-11-25
+arena,vision_style_control/diagram,GPT-5.2,1256.5480155338762,4.739384520475808,2026-11-25
+arena,vision_style_control/diagram,GPT-5.2 (High),1276.3430037765672,4.879001622968496,2026-11-25
+arena,vision_style_control/diagram,GPT-5.2 Chat (20260210),1307.1409556174503,5.20997273885742,2026-11-25
+arena,vision_style_control/diagram,GPT-5.4,1312.5126861696042,4.720010884887425,2026-11-25
+arena,vision_style_control/diagram,GPT-5.4 (High),1318.649428331531,4.0964901073075035,2026-11-25
+arena,vision_style_control/diagram,GPT-5.4 mini (High),1282.6016535166293,4.462079109810229,2026-11-25
+arena,vision_style_control/diagram,GPT-5.4 nano (High),1226.153976908622,4.5767537501626405,2026-11-25
+arena,vision_style_control/diagram,GPT-5.5,1320.611696403473,4.09958989673199,2026-11-25
+arena,vision_style_control/diagram,GPT-5.5 (High),1315.209593980103,4.182472161580118,2026-11-25
+arena,vision_style_control/diagram,GPT-5.5 Instant,1310.6798489660562,7.1523737967871,2026-11-25
+arena,vision_style_control/diagram,GPT-5.6 Luna (xHigh),1279.8598740875084,6.020963930945309,2026-11-25
+arena,vision_style_control/diagram,GPT-5.6 Sol (xHigh),1318.8140695178781,5.794664887431265,2026-11-25
+arena,vision_style_control/diagram,GPT-5.6 Terra (xHigh),1296.0876364694464,5.5479445512299215,2026-11-25
+arena,vision_style_control/diagram,GPT-6 Astra (Max),1314.7434558952264,7.8854808878418226,2026-11-25
+arena,vision_style_control/diagram,GPT-6 Luna (Max),1268.343635270854,7.136993173194601,2026-11-25
+arena,vision_style_control/diagram,GPT-6 Sol (Max),1297.0083919562035,7.8809820654631535,2026-11-25
+arena,vision_style_control/diagram,GPT-6.1 Sol (Max),1329.1316517370628,8.893481899408517,2026-11-25
+arena,vision_style_control/diagram,GPT-6.1 Terra (Max),1289.2067660470266,11.19303502943476,2026-11-25
+arena,vision_style_control/diagram,Gemini 2.5 Flash,1233.9955699947218,3.825198982789045,2026-11-25
+arena,vision_style_control/diagram,Gemini 2.5 Flash Preview (09-2025),1238.839038384202,9.59845601600002,2026-11-25
+arena,vision_style_control/diagram,Gemini 2.5 Pro,1267.6910920402743,3.6872104698927872,2026-11-25
+arena,vision_style_control/diagram,Gemini 3 Flash,1292.589020947871,3.613609679235264,2026-11-25
+arena,vision_style_control/diagram,Gemini 3 Flash (Minimal),1284.9559454369155,3.726186988191381,2026-11-25
+arena,vision_style_control/diagram,Gemini 3 Pro,1301.951708305977,6.016607073055805,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.1 Flash-Lite Preview,1252.0869877673542,4.30252693913795,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.1 Pro Preview,1309.6716818474504,3.48562164269119,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.5 Flash (High),1307.4350802615663,5.246319031976429,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.5 Flash (Medium),1311.8782770424882,5.231600720493384,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.5 Flash-Lite,1287.6831463566393,6.21496461283836,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.6 Flash (High),1312.359005587863,6.254605992081238,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.7 Flash (High),1320.9655960925045,7.84397658888121,2026-11-25
+arena,vision_style_control/diagram,Gemini 3.8 Flash (High),1336.3845566445993,6.363840838755133,2026-11-25
+arena,vision_style_control/diagram,Gemma 4 26B A4B,1261.4197383437686,4.49198746994884,2026-11-25
+arena,vision_style_control/diagram,Gemma 4 31B,1286.859176272551,3.795508527057058,2026-11-25
+arena,vision_style_control/diagram,Grok 4.1 Fast (Reasoning),1218.542280067716,5.628246233890926,2026-11-25
+arena,vision_style_control/diagram,"Grok 4.20 Beta (Reasoning, 0309)",1275.0227940409761,4.364909501545674,2026-11-25
+arena,vision_style_control/diagram,Grok 4.20 Multi-Agent Beta (0309),1267.599481559165,4.426394640774227,2026-11-25
+arena,vision_style_control/diagram,Grok 4.3,1267.227640867084,4.140105283261744,2026-11-25
+arena,vision_style_control/diagram,Grok 4.5,1307.9213114304055,5.413725975195144,2026-11-25
+arena,vision_style_control/diagram,Grok 4.6 (High),1296.4025091891917,6.794230778483181,2026-11-25
+arena,vision_style_control/diagram,Grok 4.7 (xHigh),1283.8815916822896,7.172575449000275,2026-11-25
+arena,vision_style_control/diagram,Inkling 2 Mini,1210.2628474102348,16.65975661464196,2026-11-25
+arena,vision_style_control/diagram,Inkling 2 Small,1272.8187913741508,15.994172246204139,2026-11-25
+arena,vision_style_control/diagram,Inkling-Small,1241.207946044088,6.568777583461722,2026-11-25
+arena,vision_style_control/diagram,Kimi K2.5 (Instant),1250.110018296081,9.6839849287271,2026-11-25
+arena,vision_style_control/diagram,Kimi K2.5 (Thinking),1280.6871262407733,4.052323025943588,2026-11-25
+arena,vision_style_control/diagram,Kimi K2.6,1293.4797867477253,5.226067861861928,2026-11-25
+arena,vision_style_control/diagram,MiMo-V2-Omni,1255.286831648018,6.209561667078642,2026-11-25
+arena,vision_style_control/diagram,MiMo-V2.5,1266.4209705759338,4.193347766646098,2026-11-25
+arena,vision_style_control/diagram,MiMo-V2.6-Flash,1269.1980944774969,6.403787530365435,2026-11-25
+arena,vision_style_control/diagram,MiMo-V2.6-Pro,1275.452396178002,14.061400679509992,2026-11-25
+arena,vision_style_control/diagram,MiniMax-M3,1259.9405562356815,4.618424180945305,2026-11-25
+arena,vision_style_control/diagram,Mistral Large 3,1231.6924907296957,6.434053476122086,2026-11-25
+arena,vision_style_control/diagram,Mistral Large 4,1270.5458247578113,9.968093448656173,2026-11-25
+arena,vision_style_control/diagram,Mistral Medium 3.5,1242.2828728646698,8.266792721753996,2026-11-25
+arena,vision_style_control/diagram,Muse Spark,1312.96886169603,7.815771028654752,2026-11-25
+arena,vision_style_control/diagram,Muse Spark 1.1,1305.3470543912651,5.45021575689939,2026-11-25
+arena,vision_style_control/diagram,Muse Spark 1.2 (xHigh),1314.6308510652425,13.40797059477639,2026-11-25
+arena,vision_style_control/diagram,Muse Spark 1.3 (Max),1326.3148991951316,6.590060978066669,2026-11-25
+arena,vision_style_control/diagram,Muse Spark 1.3 (xHigh),1316.0506953671165,6.3683308741552045,2026-11-25
+arena,vision_style_control/diagram,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1233.771022070803,7.509919161576335,2026-11-25
+arena,vision_style_control/diagram,Qwen-VL-Max (2025-08-13),1246.7975075005145,15.887302944020643,2026-11-25
+arena,vision_style_control/diagram,Qwen3-VL-235B-A22B-Instruct,1237.991231112411,5.947733600945941,2026-11-25
+arena,vision_style_control/diagram,Qwen3.5-122B-A10B,1243.8577873278919,5.524386389658691,2026-11-25
+arena,vision_style_control/diagram,Qwen3.5-27B,1239.866539920445,3.896095552662427,2026-11-25
+arena,vision_style_control/diagram,Qwen3.5-397B-A17B,1273.0765939165035,3.720525944205682,2026-11-25
+arena,vision_style_control/diagram,Qwen3.7-Plus,1288.152463892438,5.083045419673931,2026-11-25
+arena,vision_style_control/diagram,Qwen3.8-27B,1268.3558090097663,6.042238416871523,2026-11-25
+arena,vision_style_control/diagram,Qwen3.8-Max,1322.1432203361576,5.895982225587669,2026-11-25
+arena,vision_style_control/diagram,Step 5 Preview,1292.4499996972615,9.581666930019633,2026-11-25
+arena,vision_style_control/diagram,o3 (2025-04-16),1233.6297181347356,6.304256913217115,2026-11-25
+arena,vision_style_control/diagram,o4-mini (2025-04-16),1219.3098462126343,6.652467791503297,2026-11-25
+arena,vision_style_control/english,ChatGPT-4o Latest (20250326),1234.7377765436509,3.8707154547747606,2026-11-25
+arena,vision_style_control/english,Claude Fable 5 (High),1305.8900226892004,4.821859767963356,2026-11-25
+arena,vision_style_control/english,Claude Fable 5.1 (Max),1284.280270496537,6.493584778812832,2026-11-25
+arena,vision_style_control/english,Claude Fable 5.2 (Max),1299.6627242173734,13.422583267934348,2026-11-25
+arena,vision_style_control/english,Claude Opus 4 (20250514),1195.7099144589117,9.489320772850565,2026-11-25
+arena,vision_style_control/english,Claude Opus 4.6,1294.5927639297622,4.23574239539309,2026-11-25
+arena,vision_style_control/english,Claude Opus 4.6 (High),1301.0190824010213,4.42361250656512,2026-11-25
+arena,vision_style_control/english,Claude Opus 4.7,1301.569564651395,4.238993617535443,2026-11-25
+arena,vision_style_control/english,Claude Opus 4.7 (High),1301.3782204000504,4.388156111965531,2026-11-25
+arena,vision_style_control/english,Claude Opus 4.8,1281.0978611943167,4.631038090794776,2026-11-25
+arena,vision_style_control/english,Claude Opus 4.8 (High),1278.8201729702062,4.59785369790878,2026-11-25
+arena,vision_style_control/english,Claude Opus 5 (High),1276.4044502592947,4.637287345248092,2026-11-25
+arena,vision_style_control/english,Claude Opus 5.5 (High),1295.037125393235,7.5203988788018705,2026-11-25
+arena,vision_style_control/english,"Claude Sonnet 4 (Thinking 32K, 20250514)",1197.634600622584,12.81504132857158,2026-11-25
+arena,vision_style_control/english,Claude Sonnet 4.6,1282.0352531035335,4.1942232785654525,2026-11-25
+arena,vision_style_control/english,Claude Sonnet 5 (High),1261.1105246717582,4.826340899134259,2026-11-25
+arena,vision_style_control/english,Claude Sonnet 5.5 (xHigh),1253.4947444660918,7.625805284799624,2026-11-25
+arena,vision_style_control/english,DeepSeek-V4.1-Flash-20260910 (Max),1270.986986765519,8.796628735134147,2026-11-25
+arena,vision_style_control/english,Dola Seed 2.0 Pro,1277.7585488369239,5.450788662946361,2026-11-25
+arena,vision_style_control/english,ERNIE-5.0-Preview (1220),1215.6789848007343,9.142779312789957,2026-11-25
+arena,vision_style_control/english,GLM-5.3-Flash,1275.5559245366037,3.872689876929856,2026-11-25
+arena,vision_style_control/english,GPT-4.1 (2025-04-14),1206.8660206621464,4.6576602571580645,2026-11-25
+arena,vision_style_control/english,GPT-4.1 mini (2025-04-14),1207.634523875981,4.909041904469242,2026-11-25
+arena,vision_style_control/english,GPT-4.5 Preview (2025-02-27),1218.7193109526288,8.317955477604746,2026-11-25
+arena,vision_style_control/english,GPT-5 (High),1216.0448741337066,4.920105623893635,2026-11-25
+arena,vision_style_control/english,GPT-5 Chat,1220.6579807335263,5.022457292647156,2026-11-25
+arena,vision_style_control/english,GPT-5 mini (High),1194.992679750638,5.569873415052195,2026-11-25
+arena,vision_style_control/english,GPT-5.1,1233.4558729119867,5.569079818949736,2026-11-25
+arena,vision_style_control/english,GPT-5.1 (High),1250.7129774111531,5.771623329868926,2026-11-25
+arena,vision_style_control/english,GPT-5.2,1229.111909469093,4.422192057953923,2026-11-25
+arena,vision_style_control/english,GPT-5.2 (High),1238.4144377674106,4.439415029196193,2026-11-25
+arena,vision_style_control/english,GPT-5.2 Chat (20260210),1280.4286892414773,4.6840381183511335,2026-11-25
+arena,vision_style_control/english,GPT-5.4,1276.1978007254434,4.450848786040858,2026-11-25
+arena,vision_style_control/english,GPT-5.4 (High),1277.7912453675394,3.9786227173878235,2026-11-25
+arena,vision_style_control/english,GPT-5.4 mini (High),1247.1848066315922,4.224831469517489,2026-11-25
+arena,vision_style_control/english,GPT-5.4 nano (High),1203.0302506435487,4.315201981491824,2026-11-25
+arena,vision_style_control/english,GPT-5.5,1280.31941616385,4.004551880758028,2026-11-25
+arena,vision_style_control/english,GPT-5.5 (High),1282.0948120997127,4.035091917444565,2026-11-25
+arena,vision_style_control/english,GPT-5.5 Instant,1279.8016614425385,6.189605807155983,2026-11-25
+arena,vision_style_control/english,GPT-5.6 Luna (xHigh),1259.0775506433733,5.562173238798801,2026-11-25
+arena,vision_style_control/english,GPT-5.6 Sol (xHigh),1287.624975139699,5.363187485098172,2026-11-25
+arena,vision_style_control/english,GPT-5.6 Terra (xHigh),1265.950167871215,5.248322691383752,2026-11-25
+arena,vision_style_control/english,GPT-6 Astra (Max),1284.288607537202,6.959763510262143,2026-11-25
+arena,vision_style_control/english,GPT-6 Luna (Max),1231.5524506950994,6.5597605221779185,2026-11-25
+arena,vision_style_control/english,GPT-6 Sol (Max),1249.2055662532398,7.278866156292452,2026-11-25
+arena,vision_style_control/english,GPT-6.1 Sol (Max),1285.6748896897989,7.759827576706656,2026-11-25
+arena,vision_style_control/english,GPT-6.1 Terra (Max),1275.6207536829415,9.884156088682401,2026-11-25
+arena,vision_style_control/english,Gemini 2.5 Flash,1217.240424234719,3.244915201594963,2026-11-25
+arena,vision_style_control/english,Gemini 2.5 Flash Preview (09-2025),1238.3646856387409,7.2221859876494285,2026-11-25
+arena,vision_style_control/english,Gemini 2.5 Pro,1243.7824401320686,3.181206400004923,2026-11-25
+arena,vision_style_control/english,Gemini 3 Flash,1260.6587911353045,3.564488417084959,2026-11-25
+arena,vision_style_control/english,Gemini 3 Flash (Minimal),1251.6044205509206,3.641743236083963,2026-11-25
+arena,vision_style_control/english,Gemini 3 Pro,1274.6640269620689,5.294021999282923,2026-11-25
+arena,vision_style_control/english,Gemini 3.1 Flash-Lite Preview,1226.6723021718767,4.130062445259583,2026-11-25
+arena,vision_style_control/english,Gemini 3.1 Pro Preview,1271.4535364112437,3.49088825913935,2026-11-25
+arena,vision_style_control/english,Gemini 3.5 Flash (High),1276.3218414305697,4.902368128858709,2026-11-25
+arena,vision_style_control/english,Gemini 3.5 Flash (Medium),1273.0700932732607,4.88460691152046,2026-11-25
+arena,vision_style_control/english,Gemini 3.5 Flash-Lite,1266.360373699115,5.658711726589538,2026-11-25
+arena,vision_style_control/english,Gemini 3.6 Flash (High),1268.3174105670007,5.710479441380562,2026-11-25
+arena,vision_style_control/english,Gemini 3.7 Flash (High),1286.8556527215774,6.904039121773004,2026-11-25
+arena,vision_style_control/english,Gemini 3.8 Flash (High),1289.8514094265,5.8972217281846575,2026-11-25
+arena,vision_style_control/english,Gemma 4 26B A4B,1237.5427983846516,4.306376783872728,2026-11-25
+arena,vision_style_control/english,Gemma 4 31B,1258.0307733585469,3.805042595085492,2026-11-25
+arena,vision_style_control/english,Grok 4.1 Fast (Reasoning),1212.0814145486363,5.017328155621244,2026-11-25
+arena,vision_style_control/english,"Grok 4.20 Beta (Reasoning, 0309)",1255.5534167124206,4.204845609067851,2026-11-25
+arena,vision_style_control/english,Grok 4.20 Multi-Agent Beta (0309),1251.2366270296802,4.227311227666529,2026-11-25
+arena,vision_style_control/english,Grok 4.3,1246.4564872438182,4.04601723075264,2026-11-25
+arena,vision_style_control/english,Grok 4.5,1274.4708031754712,5.176139591296482,2026-11-25
+arena,vision_style_control/english,Grok 4.6 (High),1265.2986032446852,6.146662355253311,2026-11-25
+arena,vision_style_control/english,Grok 4.7 (xHigh),1245.9318405870067,6.452082831912361,2026-11-25
+arena,vision_style_control/english,Inkling 2 Small,1241.515448491041,14.254204026994328,2026-11-25
+arena,vision_style_control/english,Inkling-Small,1215.8940234659688,5.970307745216956,2026-11-25
+arena,vision_style_control/english,Kimi K2.5 (Instant),1237.2069450636698,8.357280363984918,2026-11-25
+arena,vision_style_control/english,Kimi K2.5 (Thinking),1255.6321244484238,3.917908029156458,2026-11-25
+arena,vision_style_control/english,Kimi K2.6,1267.3696894583238,4.776437743334163,2026-11-25
+arena,vision_style_control/english,MiMo-V2-Omni,1227.2372372742439,5.500072810225355,2026-11-25
+arena,vision_style_control/english,MiMo-V2.5,1240.6134509652884,4.0665870018324775,2026-11-25
+arena,vision_style_control/english,MiMo-V2.6-Flash,1261.0719677418042,6.055214429329912,2026-11-25
+arena,vision_style_control/english,MiMo-V2.6-Pro,1247.5805205043848,12.577389297258687,2026-11-25
+arena,vision_style_control/english,MiniMax-M3,1240.118812570605,4.483922437730063,2026-11-25
+arena,vision_style_control/english,Mistral Large 3,1206.6469752382732,5.832756005884743,2026-11-25
+arena,vision_style_control/english,Mistral Large 4,1244.2540198053716,8.982293539003427,2026-11-25
+arena,vision_style_control/english,Mistral Medium 3.5,1217.1629563260158,7.043020359476161,2026-11-25
+arena,vision_style_control/english,Muse Spark,1290.7289548986523,6.721247472338507,2026-11-25
+arena,vision_style_control/english,Muse Spark 1.1,1274.9262803889687,5.195437646744369,2026-11-25
+arena,vision_style_control/english,Muse Spark 1.2 (xHigh),1276.7881486112983,12.049788161663091,2026-11-25
+arena,vision_style_control/english,Muse Spark 1.3 (Max),1275.8711355214068,5.912686936315423,2026-11-25
+arena,vision_style_control/english,Muse Spark 1.3 (xHigh),1282.185604544918,5.901118327518206,2026-11-25
+arena,vision_style_control/english,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1231.538463275607,6.696127502890859,2026-11-25
+arena,vision_style_control/english,Qwen-VL-Max (2025-08-13),1196.4409058087708,8.452455625160258,2026-11-25
+arena,vision_style_control/english,Qwen3-VL-235B-A22B-Instruct,1220.9290637327645,5.062384374686217,2026-11-25
+arena,vision_style_control/english,Qwen3.5-122B-A10B,1229.1228793157318,4.9227052273629255,2026-11-25
+arena,vision_style_control/english,Qwen3.5-27B,1221.2243593169467,3.8196098270493994,2026-11-25
+arena,vision_style_control/english,Qwen3.5-397B-A17B,1250.0904337733357,3.7119164457154787,2026-11-25
+arena,vision_style_control/english,Qwen3.7-Plus,1262.2085910921876,4.877987143719257,2026-11-25
+arena,vision_style_control/english,Qwen3.8-27B,1246.6931855139846,5.680962001503076,2026-11-25
+arena,vision_style_control/english,Qwen3.8-Max,1288.1615525342752,5.471470161850035,2026-11-25
+arena,vision_style_control/english,Step 5 Preview,1255.784141206588,8.759574477242284,2026-11-25
+arena,vision_style_control/english,o3 (2025-04-16),1218.92527258998,4.448008606100685,2026-11-25
+arena,vision_style_control/english,o4-mini (2025-04-16),1200.5462954835812,4.769465479303247,2026-11-25
+arena,vision_style_control/entity_recognition,ChatGPT-4o Latest (20250326),1218.4293908486625,16.22422450249724,2026-11-25
+arena,vision_style_control/entity_recognition,Claude Opus 4.6,1234.0437051957092,20.212344153228003,2026-11-25
+arena,vision_style_control/entity_recognition,Claude Opus 4.6 (High),1234.2657154966453,23.837945156218243,2026-11-25
+arena,vision_style_control/entity_recognition,Claude Opus 4.7,1183.7812735012544,22.194173278917123,2026-11-25
+arena,vision_style_control/entity_recognition,Claude Opus 4.7 (High),1240.633801522077,20.965838487223916,2026-11-25
+arena,vision_style_control/entity_recognition,Claude Sonnet 4.6,1167.3049740590366,23.04432789808294,2026-11-25
+arena,vision_style_control/entity_recognition,GLM-5.3-Flash,1232.1442912751827,38.87772185892541,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-4.1 (2025-04-14),1184.6789096766292,16.557976469197612,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-4.1 mini (2025-04-14),1196.857019805928,17.240686112617652,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5 (High),1261.4188859449891,17.078062083188964,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5 Chat,1188.4625121320428,16.928720677419,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5 mini (High),1212.1942735555363,20.663534681830534,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.1,1187.8728872157135,22.169163351862164,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.1 (High),1228.3813803029088,25.268535791648986,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.2,1172.0277496922204,21.230742522495618,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.2 (High),1200.709722385752,21.510250639461592,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.2 Chat (20260210),1239.598239061245,25.066614582746233,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.4,1209.6942888543772,24.348828289319904,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.4 (High),1191.3330270470456,23.214239645887645,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.4 mini (High),1203.606803212765,20.79947262448105,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.4 nano (High),1115.824147322039,21.427496069141664,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.5,1214.8552113662097,25.589785804399295,2026-11-25
+arena,vision_style_control/entity_recognition,GPT-5.5 (High),1222.0006485172357,23.993204681647217,2026-11-25
+arena,vision_style_control/entity_recognition,Gemini 2.5 Flash,1221.9463646553008,12.375864754896346,2026-11-25
+arena,vision_style_control/entity_recognition,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1183.238404168794,16.652839501931428,2026-11-25
+arena,vision_style_control/entity_recognition,Gemini 2.5 Pro,1250.1606337507196,11.488804026989017,2026-11-25
+arena,vision_style_control/entity_recognition,Gemini 3 Flash,1290.8267871305147,15.166728874580992,2026-11-25
+arena,vision_style_control/entity_recognition,Gemini 3 Flash (Minimal),1273.49331783006,15.611187432733512,2026-11-25
+arena,vision_style_control/entity_recognition,Gemini 3 Pro,1290.4476603557737,18.55053559355947,2026-11-25
+arena,vision_style_control/entity_recognition,Gemini 3.1 Flash-Lite Preview,1269.2917368472959,17.25872186463869,2026-11-25
+arena,vision_style_control/entity_recognition,Gemini 3.1 Pro Preview,1281.4829466579458,14.706984073886213,2026-11-25
+arena,vision_style_control/entity_recognition,Gemma 3 27B IT,1170.8704162081863,17.800370197697212,2026-11-25
+arena,vision_style_control/entity_recognition,Gemma 4 26B A4B,1155.679541241647,18.20851217582901,2026-11-25
+arena,vision_style_control/entity_recognition,Gemma 4 31B,1197.509482586216,14.612492562114092,2026-11-25
+arena,vision_style_control/entity_recognition,Grok 4 (0709),1236.4615175894892,18.4450326086376,2026-11-25
+arena,vision_style_control/entity_recognition,Grok 4.1 Fast (Reasoning),1218.7143993941766,25.924141430060764,2026-11-25
+arena,vision_style_control/entity_recognition,"Grok 4.20 Beta (Reasoning, 0309)",1238.4741549461285,21.130773844911822,2026-11-25
+arena,vision_style_control/entity_recognition,Grok 4.20 Multi-Agent Beta (0309),1224.7030394825156,21.939444404028034,2026-11-25
+arena,vision_style_control/entity_recognition,Grok 4.3,1212.384489267688,22.452743371133128,2026-11-25
+arena,vision_style_control/entity_recognition,Kimi K2.5 (Thinking),1233.5030923903917,16.663440797180165,2026-11-25
+arena,vision_style_control/entity_recognition,MiMo-V2.5,1169.2199589901445,20.376622687372706,2026-11-25
+arena,vision_style_control/entity_recognition,MiniMax-M3,1160.8360284692124,25.780044244512382,2026-11-25
+arena,vision_style_control/entity_recognition,Mistral Medium 3 (2505),1125.4687339237873,20.907121702195607,2026-11-25
+arena,vision_style_control/entity_recognition,Mistral Medium 3.1 (2508),1129.3151964663334,16.407479386724596,2026-11-25
+arena,vision_style_control/entity_recognition,Mistral Small 3.1 24B Instruct (2503),1130.7813713503929,20.92574126195707,2026-11-25
+arena,vision_style_control/entity_recognition,Mistral Small 3.2 (2506),1134.6006647734134,21.3211183179343,2026-11-25
+arena,vision_style_control/entity_recognition,Qwen3-VL-235B-A22B-Instruct,1181.6130299084598,22.050799570853002,2026-11-25
+arena,vision_style_control/entity_recognition,Qwen3.5-27B,1146.3232040013404,21.034931177478065,2026-11-25
+arena,vision_style_control/entity_recognition,Qwen3.5-397B-A17B,1215.8724730274848,18.903438651532863,2026-11-25
+arena,vision_style_control/entity_recognition,o3 (2025-04-16),1231.7963612385176,16.18238832284751,2026-11-25
+arena,vision_style_control/entity_recognition,o4-mini (2025-04-16),1221.3351781200167,17.220386763063647,2026-11-25
+arena,vision_style_control/homework,ChatGPT-4o Latest (20250326),1245.1186607385594,6.837261395978901,2026-11-25
+arena,vision_style_control/homework,Claude 3.7 Sonnet (20250219),1229.2900818693874,19.023137249148046,2026-11-25
+arena,vision_style_control/homework,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1213.8991976557768,21.393924186404096,2026-11-25
+arena,vision_style_control/homework,Claude Fable 5 (High),1353.1892156250349,7.324879388905902,2026-11-25
+arena,vision_style_control/homework,Claude Fable 5.1 (Max),1325.5067258752672,8.913871544857917,2026-11-25
+arena,vision_style_control/homework,Claude Fable 5.2 (Max),1346.2740797015151,18.10720565386544,2026-11-25
+arena,vision_style_control/homework,Claude Opus 4 (20250514),1242.4297501772862,17.01602221392121,2026-11-25
+arena,vision_style_control/homework,Claude Opus 4.6,1311.762125924473,5.592005280305026,2026-11-25
+arena,vision_style_control/homework,Claude Opus 4.6 (High),1323.3191043126594,6.123993362966097,2026-11-25
+arena,vision_style_control/homework,Claude Opus 4.7,1325.3078152738933,5.535288292486542,2026-11-25
+arena,vision_style_control/homework,Claude Opus 4.7 (High),1331.3021697044917,5.940323022736909,2026-11-25
+arena,vision_style_control/homework,Claude Opus 4.8,1321.0315554122208,6.658640800611229,2026-11-25
+arena,vision_style_control/homework,Claude Opus 4.8 (High),1330.44667404103,6.91636013189263,2026-11-25
+arena,vision_style_control/homework,Claude Opus 5 (High),1321.0729655863402,6.814809550221131,2026-11-25
+arena,vision_style_control/homework,Claude Opus 5.5 (High),1344.937363389816,10.284357389784885,2026-11-25
+arena,vision_style_control/homework,Claude Sonnet 4 (20250514),1225.7378605488846,18.42514375703672,2026-11-25
+arena,vision_style_control/homework,Claude Sonnet 4.6,1302.4696703647387,5.495999963184309,2026-11-25
+arena,vision_style_control/homework,Claude Sonnet 5 (High),1304.3702002880111,7.774730403949267,2026-11-25
+arena,vision_style_control/homework,Claude Sonnet 5.5 (xHigh),1320.7551940661222,10.27224614359843,2026-11-25
+arena,vision_style_control/homework,DeepSeek-V4.1-Flash-20260910 (Max),1306.2318058860037,12.917131806871367,2026-11-25
+arena,vision_style_control/homework,Dola Seed 2.0 Pro,1275.9565237966322,7.333914374431766,2026-11-25
+arena,vision_style_control/homework,ERNIE-5.0-Preview (1220),1242.8951677270625,15.05449119545299,2026-11-25
+arena,vision_style_control/homework,GLM-5.3-Flash,1313.9824128114246,4.524460192185972,2026-11-25
+arena,vision_style_control/homework,GPT-4.1 (2025-04-14),1251.5326563217354,8.521769610580849,2026-11-25
+arena,vision_style_control/homework,GPT-4.1 mini (2025-04-14),1220.2847937424174,8.857259150651739,2026-11-25
+arena,vision_style_control/homework,GPT-5 (High),1258.2891373540378,8.493847374810388,2026-11-25
+arena,vision_style_control/homework,GPT-5 Chat,1274.5428473092636,8.673845406695118,2026-11-25
+arena,vision_style_control/homework,GPT-5 mini (High),1238.2215579687918,10.10558958305433,2026-11-25
+arena,vision_style_control/homework,GPT-5.1,1256.9167648396456,7.976243064678972,2026-11-25
+arena,vision_style_control/homework,GPT-5.1 (High),1285.4473312143837,8.572205687535675,2026-11-25
+arena,vision_style_control/homework,GPT-5.2,1264.1122691474459,5.874022797946876,2026-11-25
+arena,vision_style_control/homework,GPT-5.2 (High),1281.890086960983,5.962728548175046,2026-11-25
+arena,vision_style_control/homework,GPT-5.2 Chat (20260210),1292.8933228630067,6.370852932538214,2026-11-25
+arena,vision_style_control/homework,GPT-5.4,1302.875161597167,5.973742578846053,2026-11-25
+arena,vision_style_control/homework,GPT-5.4 (High),1329.3720092728834,5.167881745548911,2026-11-25
+arena,vision_style_control/homework,GPT-5.4 mini (High),1290.3578111140644,5.64817282411438,2026-11-25
+arena,vision_style_control/homework,GPT-5.4 nano (High),1232.9166856679756,5.761746219998978,2026-11-25
+arena,vision_style_control/homework,GPT-5.5,1329.4237986233136,5.35091170947844,2026-11-25
+arena,vision_style_control/homework,GPT-5.5 (High),1335.3592215126534,5.3675406793291005,2026-11-25
+arena,vision_style_control/homework,GPT-5.5 Instant,1277.2211831442391,9.480896346198909,2026-11-25
+arena,vision_style_control/homework,GPT-5.6 Luna (xHigh),1290.380382430605,9.216181323235075,2026-11-25
+arena,vision_style_control/homework,GPT-5.6 Sol (xHigh),1315.948290662257,8.38048625654501,2026-11-25
+arena,vision_style_control/homework,GPT-5.6 Terra (xHigh),1318.3013880814854,7.8682983358772525,2026-11-25
+arena,vision_style_control/homework,GPT-6 Astra (Max),1339.8083097183392,9.67480317429117,2026-11-25
+arena,vision_style_control/homework,GPT-6 Luna (Max),1279.3789523441474,8.808586365105604,2026-11-25
+arena,vision_style_control/homework,GPT-6 Sol (Max),1314.5985490889639,9.386256967257266,2026-11-25
+arena,vision_style_control/homework,GPT-6.1 Sol (Max),1340.3395110112472,10.564481528556906,2026-11-25
+arena,vision_style_control/homework,GPT-6.1 Terra (Max),1324.450201096857,13.44412861377537,2026-11-25
+arena,vision_style_control/homework,Gemini 2.5 Flash,1239.0702234117514,4.821036403984287,2026-11-25
+arena,vision_style_control/homework,Gemini 2.5 Flash Preview (09-2025),1270.1208804237356,11.975174478705444,2026-11-25
+arena,vision_style_control/homework,Gemini 2.5 Pro,1273.1846713857365,4.643854107502952,2026-11-25
+arena,vision_style_control/homework,Gemini 3 Flash,1308.6609116797047,4.52185317041346,2026-11-25
+arena,vision_style_control/homework,Gemini 3 Flash (Minimal),1296.761586617069,4.648318618029751,2026-11-25
+arena,vision_style_control/homework,Gemini 3 Pro,1307.7824158959552,7.384433299641181,2026-11-25
+arena,vision_style_control/homework,Gemini 3.1 Flash-Lite Preview,1271.1754363038517,5.203849191649548,2026-11-25
+arena,vision_style_control/homework,Gemini 3.1 Pro Preview,1311.5844601774916,4.2578552900416335,2026-11-25
+arena,vision_style_control/homework,Gemini 3.5 Flash (High),1306.8596436294777,7.218125379585315,2026-11-25
+arena,vision_style_control/homework,Gemini 3.5 Flash (Medium),1313.4339385490478,7.385311888329894,2026-11-25
+arena,vision_style_control/homework,Gemini 3.5 Flash-Lite,1288.8590639619233,8.699860982122695,2026-11-25
+arena,vision_style_control/homework,Gemini 3.6 Flash (High),1307.5745099873031,8.78368927405874,2026-11-25
+arena,vision_style_control/homework,Gemini 3.7 Flash (High),1315.304344336764,10.062358035448174,2026-11-25
+arena,vision_style_control/homework,Gemini 3.8 Flash (High),1338.612147018895,7.881874666759185,2026-11-25
+arena,vision_style_control/homework,Gemma 4 26B A4B,1284.1820065880422,5.373603901770707,2026-11-25
+arena,vision_style_control/homework,Gemma 4 31B,1304.6002105105001,4.344733149827629,2026-11-25
+arena,vision_style_control/homework,"Grok 4.20 Beta (Reasoning, 0309)",1265.6876790605752,5.458382505046371,2026-11-25
+arena,vision_style_control/homework,Grok 4.20 Multi-Agent Beta (0309),1274.099740761817,5.684533751362936,2026-11-25
+arena,vision_style_control/homework,Grok 4.3,1254.4334067789855,5.3199431202614855,2026-11-25
+arena,vision_style_control/homework,Grok 4.5,1305.1884601017784,8.038872519290814,2026-11-25
+arena,vision_style_control/homework,Grok 4.6 (High),1287.6475299373096,9.155269504114356,2026-11-25
+arena,vision_style_control/homework,Grok 4.7 (xHigh),1298.104109206636,8.688012678102524,2026-11-25
+arena,vision_style_control/homework,Hunyuan Vision 1.5 Thinking,1225.4278346871417,16.988949070236295,2026-11-25
+arena,vision_style_control/homework,Inkling 2 Mini,1221.8224685950522,19.090356852155086,2026-11-25
+arena,vision_style_control/homework,Inkling 2 Small,1285.489584249456,17.951664446722788,2026-11-25
+arena,vision_style_control/homework,Inkling-Small,1238.1297260055433,9.678059301602772,2026-11-25
+arena,vision_style_control/homework,Kimi K2.5 (Instant),1247.040561919634,12.060647976997124,2026-11-25
+arena,vision_style_control/homework,Kimi K2.5 (Thinking),1288.7406228190616,5.297089358913412,2026-11-25
+arena,vision_style_control/homework,Kimi K2.6,1302.7761794829298,6.670256363814501,2026-11-25
+arena,vision_style_control/homework,MiMo-V2-Omni,1246.8767596371908,7.90558511957004,2026-11-25
+arena,vision_style_control/homework,MiMo-V2.5,1253.2364360855586,5.13738115482042,2026-11-25
+arena,vision_style_control/homework,MiMo-V2.6-Flash,1280.0864024121427,7.9507735249592315,2026-11-25
+arena,vision_style_control/homework,MiMo-V2.6-Pro,1256.4703308860135,20.105701733636547,2026-11-25
+arena,vision_style_control/homework,MiniMax-M3,1257.941512705417,6.2125256717903845,2026-11-25
+arena,vision_style_control/homework,Mistral Large 4,1259.1606913539008,12.07296424103396,2026-11-25
+arena,vision_style_control/homework,Mistral Medium 3.5,1215.4039484717907,11.328817176288503,2026-11-25
+arena,vision_style_control/homework,Muse Spark,1298.6785561812342,9.941468331572878,2026-11-25
+arena,vision_style_control/homework,Muse Spark 1.1,1284.1045873511882,8.023074497452738,2026-11-25
+arena,vision_style_control/homework,Muse Spark 1.3 (Max),1304.4957078712405,8.021363369755827,2026-11-25
+arena,vision_style_control/homework,Muse Spark 1.3 (xHigh),1304.8591659374608,7.936159131576326,2026-11-25
+arena,vision_style_control/homework,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1240.5985188859254,9.287739011952452,2026-11-25
+arena,vision_style_control/homework,Qwen3-VL-235B-A22B-Instruct,1258.8996720488044,7.528528090260609,2026-11-25
+arena,vision_style_control/homework,Qwen3-VL-235B-A22B-Thinking,1226.9037554295012,16.523388431928755,2026-11-25
+arena,vision_style_control/homework,Qwen3.5-122B-A10B,1252.9388814719255,7.083525427256806,2026-11-25
+arena,vision_style_control/homework,Qwen3.5-27B,1240.8523437998188,5.0395662223855435,2026-11-25
+arena,vision_style_control/homework,Qwen3.5-397B-A17B,1287.2077692710104,4.8744187571143085,2026-11-25
+arena,vision_style_control/homework,Qwen3.7-Plus,1290.5103521126623,7.246937812118868,2026-11-25
+arena,vision_style_control/homework,Qwen3.8-27B,1280.4291296161348,7.907526835642715,2026-11-25
+arena,vision_style_control/homework,Qwen3.8-Max,1331.486434706048,8.883318546389077,2026-11-25
+arena,vision_style_control/homework,Step 5 Preview,1272.0598246571258,12.012128748788328,2026-11-25
+arena,vision_style_control/homework,o3 (2025-04-16),1249.2507029493722,7.718435626481448,2026-11-25
+arena,vision_style_control/homework,o4-mini (2025-04-16),1253.7057525041755,8.345288009813514,2026-11-25
+arena,vision_style_control/humor,ChatGPT-4o Latest (20250326),1224.4571597284844,11.598466697032343,2026-11-25
+arena,vision_style_control/humor,Claude Fable 5 (High),1332.7759294631824,12.636658788241272,2026-11-25
+arena,vision_style_control/humor,Claude Fable 5.1 (Max),1295.1480460444413,17.019663762123145,2026-11-25
+arena,vision_style_control/humor,Claude Opus 4.6,1294.8147267935387,10.009164718674384,2026-11-25
+arena,vision_style_control/humor,Claude Opus 4.6 (High),1297.749288050256,10.87796495423033,2026-11-25
+arena,vision_style_control/humor,Claude Opus 4.7,1292.4082007210018,9.95152978222756,2026-11-25
+arena,vision_style_control/humor,Claude Opus 4.7 (High),1294.3165818690627,10.728839700350107,2026-11-25
+arena,vision_style_control/humor,Claude Opus 4.8,1270.0180778827316,11.234250512110316,2026-11-25
+arena,vision_style_control/humor,Claude Opus 4.8 (High),1269.4470043505848,11.425952845850505,2026-11-25
+arena,vision_style_control/humor,Claude Opus 5 (High),1263.165186356467,9.98988437027339,2026-11-25
+arena,vision_style_control/humor,Claude Opus 5.5 (High),1268.0436107675264,18.15937113550838,2026-11-25
+arena,vision_style_control/humor,Claude Sonnet 4.6,1243.3376585882434,9.880972575333939,2026-11-25
+arena,vision_style_control/humor,Claude Sonnet 5 (High),1245.453093724439,12.107586498644205,2026-11-25
+arena,vision_style_control/humor,Claude Sonnet 5.5 (xHigh),1242.771839750718,18.67788931152896,2026-11-25
+arena,vision_style_control/humor,DeepSeek-V4.1-Flash-20260910 (Max),1258.2507478804878,22.25136337288866,2026-11-25
+arena,vision_style_control/humor,Dola Seed 2.0 Pro,1257.1612638400338,15.533137719590655,2026-11-25
+arena,vision_style_control/humor,ERNIE-5.0-Preview (1220),1153.9524154178794,22.28014777473814,2026-11-25
+arena,vision_style_control/humor,GLM-5.3-Flash,1265.4650996566265,8.028856274117054,2026-11-25
+arena,vision_style_control/humor,GPT-4.1 (2025-04-14),1181.842294950191,10.93619911464302,2026-11-25
+arena,vision_style_control/humor,GPT-4.1 mini (2025-04-14),1196.4841432070239,11.040279118141573,2026-11-25
+arena,vision_style_control/humor,GPT-5 (High),1202.4397121329873,11.40604471354355,2026-11-25
+arena,vision_style_control/humor,GPT-5 Chat,1198.607381264299,10.697662834440811,2026-11-25
+arena,vision_style_control/humor,GPT-5 mini (High),1182.6830591384646,12.378528792955459,2026-11-25
+arena,vision_style_control/humor,GPT-5.1,1265.0396145200157,16.418846940965587,2026-11-25
+arena,vision_style_control/humor,GPT-5.1 (High),1221.8599076122791,16.039546070776723,2026-11-25
+arena,vision_style_control/humor,GPT-5.2,1192.1842227017544,12.252299848545688,2026-11-25
+arena,vision_style_control/humor,GPT-5.2 (High),1218.5364473693048,12.235858455325427,2026-11-25
+arena,vision_style_control/humor,GPT-5.2 Chat (20260210),1237.6398554074422,13.384005420779864,2026-11-25
+arena,vision_style_control/humor,GPT-5.4,1248.6232262699282,10.8605712512186,2026-11-25
+arena,vision_style_control/humor,GPT-5.4 (High),1263.464290414257,9.178139579932452,2026-11-25
+arena,vision_style_control/humor,GPT-5.4 mini (High),1240.2776329583821,10.984356256650402,2026-11-25
+arena,vision_style_control/humor,GPT-5.4 nano (High),1157.472366298762,10.813718830156132,2026-11-25
+arena,vision_style_control/humor,GPT-5.5,1266.6819798812826,8.907005796866274,2026-11-25
+arena,vision_style_control/humor,GPT-5.5 (High),1288.787125742318,9.180985125877735,2026-11-25
+arena,vision_style_control/humor,GPT-5.5 Instant,1296.3365618391094,20.484863348881984,2026-11-25
+arena,vision_style_control/humor,GPT-5.6 Luna (xHigh),1197.2200320551838,13.847716237627333,2026-11-25
+arena,vision_style_control/humor,GPT-5.6 Sol (xHigh),1255.3412405615436,12.313937938822457,2026-11-25
+arena,vision_style_control/humor,GPT-5.6 Terra (xHigh),1243.7833399258343,12.798330690697538,2026-11-25
+arena,vision_style_control/humor,GPT-6 Astra (Max),1284.085707748488,18.223460987038422,2026-11-25
+arena,vision_style_control/humor,GPT-6 Luna (Max),1207.1918532941145,16.669235548566547,2026-11-25
+arena,vision_style_control/humor,GPT-6 Sol (Max),1202.942704056993,19.10265678623288,2026-11-25
+arena,vision_style_control/humor,GPT-6.1 Sol (Max),1275.6980449102634,19.284078956347077,2026-11-25
+arena,vision_style_control/humor,Gemini 2.0 Flash (001),1172.632531564867,21.343788512654715,2026-11-25
+arena,vision_style_control/humor,Gemini 2.5 Flash,1206.6824553240372,8.172668209826442,2026-11-25
+arena,vision_style_control/humor,Gemini 2.5 Flash Preview (09-2025),1215.1131246137306,19.1114162148303,2026-11-25
+arena,vision_style_control/humor,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1132.4160390388602,19.653856805549758,2026-11-25
+arena,vision_style_control/humor,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1189.029901549368,10.834858980534099,2026-11-25
+arena,vision_style_control/humor,Gemini 2.5 Pro,1246.4218251652105,7.940784254132226,2026-11-25
+arena,vision_style_control/humor,Gemini 3 Flash,1270.240814049574,8.226655374751514,2026-11-25
+arena,vision_style_control/humor,Gemini 3 Flash (Minimal),1264.2549062753988,8.394753490439163,2026-11-25
+arena,vision_style_control/humor,Gemini 3 Pro,1316.0065185596945,12.74501985030548,2026-11-25
+arena,vision_style_control/humor,Gemini 3.1 Flash-Lite Preview,1250.932836511852,9.977759555330202,2026-11-25
+arena,vision_style_control/humor,Gemini 3.1 Pro Preview,1301.4264620737968,7.159971645301061,2026-11-25
+arena,vision_style_control/humor,Gemini 3.5 Flash (High),1290.0831138066396,12.218839128264701,2026-11-25
+arena,vision_style_control/humor,Gemini 3.5 Flash (Medium),1299.0288543859233,12.663258453157331,2026-11-25
+arena,vision_style_control/humor,Gemini 3.5 Flash-Lite,1266.9120067311592,13.889421514192623,2026-11-25
+arena,vision_style_control/humor,Gemini 3.6 Flash (High),1266.6204923002433,13.946584086935863,2026-11-25
+arena,vision_style_control/humor,Gemini 3.7 Flash (High),1277.8232323521784,18.371189653577964,2026-11-25
+arena,vision_style_control/humor,Gemini 3.8 Flash (High),1275.4368943906447,14.798791052477814,2026-11-25
+arena,vision_style_control/humor,Gemma 3 27B IT,1152.9957124501425,12.742850038697451,2026-11-25
+arena,vision_style_control/humor,Gemma 4 26B A4B,1247.83908803782,9.96296716722872,2026-11-25
+arena,vision_style_control/humor,Gemma 4 31B,1258.723826504272,7.38529311770609,2026-11-25
+arena,vision_style_control/humor,Grok 4 (0709),1173.0260500415743,11.433474401066555,2026-11-25
+arena,vision_style_control/humor,Grok 4.1 Fast (Reasoning),1229.9046316035096,14.430137771342936,2026-11-25
+arena,vision_style_control/humor,"Grok 4.20 Beta (Reasoning, 0309)",1262.7884283764056,10.022563470729079,2026-11-25
+arena,vision_style_control/humor,Grok 4.20 Multi-Agent Beta (0309),1265.6511751029952,10.402927414283837,2026-11-25
+arena,vision_style_control/humor,Grok 4.3,1231.2870513090859,9.36226964318229,2026-11-25
+arena,vision_style_control/humor,Grok 4.5,1262.3158111569633,12.25119505560193,2026-11-25
+arena,vision_style_control/humor,Grok 4.6 (High),1270.1827716639186,15.340602150797565,2026-11-25
+arena,vision_style_control/humor,Grok 4.7 (xHigh),1227.9567585198677,16.408529460249312,2026-11-25
+arena,vision_style_control/humor,Inkling-Small,1163.5853846930363,14.311521281888881,2026-11-25
+arena,vision_style_control/humor,Kimi K2.5 (Instant),1209.1422475862569,23.287172489834315,2026-11-25
+arena,vision_style_control/humor,Kimi K2.5 (Thinking),1262.92770474182,9.350606650458031,2026-11-25
+arena,vision_style_control/humor,Kimi K2.6,1260.3568362875199,12.712079364322614,2026-11-25
+arena,vision_style_control/humor,MiMo-V2-Omni,1170.8536744321282,16.35781628911791,2026-11-25
+arena,vision_style_control/humor,MiMo-V2.5,1213.6105523181836,9.224340189567156,2026-11-25
+arena,vision_style_control/humor,MiMo-V2.6-Flash,1234.4271881560453,15.115123588445758,2026-11-25
+arena,vision_style_control/humor,MiniMax-M3,1212.146891727506,10.801637383193578,2026-11-25
+arena,vision_style_control/humor,Mistral Large 3,1187.6389740499017,13.96792452965694,2026-11-25
+arena,vision_style_control/humor,Mistral Large 4,1198.1245582139695,24.28881626678355,2026-11-25
+arena,vision_style_control/humor,Mistral Medium 3 (2505),1128.9994704018852,15.624444568272816,2026-11-25
+arena,vision_style_control/humor,Mistral Medium 3.1 (2508),1141.5297282586894,10.113079009622142,2026-11-25
+arena,vision_style_control/humor,Mistral Medium 3.5,1197.2026356858087,20.53468895759723,2026-11-25
+arena,vision_style_control/humor,Mistral Small 3.1 24B Instruct (2503),1119.7121283146166,12.185221666831639,2026-11-25
+arena,vision_style_control/humor,Mistral Small 3.2 (2506),1126.5816153820233,15.292601496142021,2026-11-25
+arena,vision_style_control/humor,Muse Spark,1323.0114069767956,20.480568564376693,2026-11-25
+arena,vision_style_control/humor,Muse Spark 1.1,1283.3612718001873,12.472612975520581,2026-11-25
+arena,vision_style_control/humor,Muse Spark 1.3 (Max),1262.2033339759569,14.76609200149768,2026-11-25
+arena,vision_style_control/humor,Muse Spark 1.3 (xHigh),1265.0108114206446,14.406784432716153,2026-11-25
+arena,vision_style_control/humor,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1176.2905363220598,17.26262846600142,2026-11-25
+arena,vision_style_control/humor,Qwen3-VL-235B-A22B-Instruct,1160.9993009629447,13.709596107454491,2026-11-25
+arena,vision_style_control/humor,Qwen3.5-122B-A10B,1220.37031849442,14.167581010452194,2026-11-25
+arena,vision_style_control/humor,Qwen3.5-27B,1196.6561051209906,8.779729562479355,2026-11-25
+arena,vision_style_control/humor,Qwen3.5-397B-A17B,1244.0599708695045,8.649783955031255,2026-11-25
+arena,vision_style_control/humor,Qwen3.7-Plus,1245.7157456165219,12.050107211888532,2026-11-25
+arena,vision_style_control/humor,Qwen3.8-27B,1210.2652957721937,13.37185685008512,2026-11-25
+arena,vision_style_control/humor,Qwen3.8-Max,1292.7519087272353,13.892751619146784,2026-11-25
+arena,vision_style_control/humor,Step 5 Preview,1189.3724176626006,22.54107272170001,2026-11-25
+arena,vision_style_control/humor,o3 (2025-04-16),1211.6208644361132,10.461648658468032,2026-11-25
+arena,vision_style_control/humor,o4-mini (2025-04-16),1193.647607866676,10.7628937116063,2026-11-25
+arena,vision_style_control/ocr,ChatGPT-4o Latest (20250326),1245.9653297447721,3.662414063057895,2026-11-25
+arena,vision_style_control/ocr,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1210.9999102610577,10.050866557096342,2026-11-25
+arena,vision_style_control/ocr,Claude Fable 5 (High),1326.5960242096266,3.6426326961273445,2026-11-25
+arena,vision_style_control/ocr,Claude Fable 5.1 (Max),1304.7212484025604,4.522401587056098,2026-11-25
+arena,vision_style_control/ocr,Claude Fable 5.2 (Max),1315.2623934967223,9.014516653383579,2026-11-25
+arena,vision_style_control/ocr,"Claude Opus 4 (Thinking 16K, 20250514)",1219.3382625537674,10.335885609709187,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 4.6,1311.33401247843,3.2221217573769954,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 4.6 (High),1312.665282406408,3.344055039634227,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 4.7,1314.6881694931267,3.234214050470474,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 4.7 (High),1310.909010996499,3.3720880666597086,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 4.8,1292.1413317213542,3.4100301719319055,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 4.8 (High),1299.0720184007496,3.39493945088184,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 5 (High),1299.5823365273031,3.4322680752024683,2026-11-25
+arena,vision_style_control/ocr,Claude Opus 5.5 (High),1308.7353974306147,5.084139445788382,2026-11-25
+arena,vision_style_control/ocr,"Claude Sonnet 4 (Thinking 32K, 20250514)",1216.6116000441953,11.034703674233372,2026-11-25
+arena,vision_style_control/ocr,Claude Sonnet 4.6,1290.5086236168886,3.148514569719695,2026-11-25
+arena,vision_style_control/ocr,Claude Sonnet 5 (High),1279.3455150351201,3.5594309238795017,2026-11-25
+arena,vision_style_control/ocr,Claude Sonnet 5.5 (xHigh),1283.8571263568733,5.178138773421535,2026-11-25
+arena,vision_style_control/ocr,DeepSeek-V4.1-Flash-20260910 (Max),1273.6616995748261,5.983218274325781,2026-11-25
+arena,vision_style_control/ocr,Dola Seed 2.0 Pro,1270.268579218851,4.082570702408187,2026-11-25
+arena,vision_style_control/ocr,ERNIE-5.0-Preview (1220),1229.5179564298287,7.269099932038875,2026-11-25
+arena,vision_style_control/ocr,GLM-5.3-Flash,1289.8970964755904,2.6273839058039905,2026-11-25
+arena,vision_style_control/ocr,GPT-4.1 (2025-04-14),1226.8837468137162,4.616905492804626,2026-11-25
+arena,vision_style_control/ocr,GPT-4.1 mini (2025-04-14),1207.0203891710266,4.900719966222796,2026-11-25
+arena,vision_style_control/ocr,GPT-5 (High),1233.3445350585907,4.563757990917406,2026-11-25
+arena,vision_style_control/ocr,GPT-5 Chat,1245.2474296940081,4.663778382637804,2026-11-25
+arena,vision_style_control/ocr,GPT-5 mini (High),1200.845631143291,5.406521876223367,2026-11-25
+arena,vision_style_control/ocr,GPT-5.1,1252.6988711697445,4.393190872291927,2026-11-25
+arena,vision_style_control/ocr,GPT-5.1 (High),1261.6121179595941,4.5302575657887925,2026-11-25
+arena,vision_style_control/ocr,GPT-5.2,1237.6215721849408,3.2088956560646786,2026-11-25
+arena,vision_style_control/ocr,GPT-5.2 (High),1260.0434043174832,3.2820894067225135,2026-11-25
+arena,vision_style_control/ocr,GPT-5.2 Chat (20260210),1287.839327510616,3.4808974896709888,2026-11-25
+arena,vision_style_control/ocr,GPT-5.4,1289.5404598121577,3.3880661972424218,2026-11-25
+arena,vision_style_control/ocr,GPT-5.4 (High),1296.261169875786,2.8691566623895515,2026-11-25
+arena,vision_style_control/ocr,GPT-5.4 mini (High),1262.5698923056202,3.2068068468809505,2026-11-25
+arena,vision_style_control/ocr,GPT-5.4 nano (High),1212.364959607677,3.267168858559676,2026-11-25
+arena,vision_style_control/ocr,GPT-5.5,1296.275764485717,2.898027488316989,2026-11-25
+arena,vision_style_control/ocr,GPT-5.5 (High),1298.2590037212808,2.927995503545487,2026-11-25
+arena,vision_style_control/ocr,GPT-5.5 Instant,1287.8030546298091,4.793892735378973,2026-11-25
+arena,vision_style_control/ocr,GPT-5.6 Luna (xHigh),1265.6275472191892,4.033079451099414,2026-11-25
+arena,vision_style_control/ocr,GPT-5.6 Sol (xHigh),1298.4041620523058,3.8799706928975124,2026-11-25
+arena,vision_style_control/ocr,GPT-5.6 Terra (xHigh),1277.9207115604618,3.7790658303348392,2026-11-25
+arena,vision_style_control/ocr,GPT-6 Astra (Max),1296.0460758805752,4.840756012256685,2026-11-25
+arena,vision_style_control/ocr,GPT-6 Luna (Max),1247.444188677267,4.541600163292969,2026-11-25
+arena,vision_style_control/ocr,GPT-6 Sol (Max),1278.797653583079,4.8975474335575155,2026-11-25
+arena,vision_style_control/ocr,GPT-6.1 Sol (Max),1298.0757515042455,5.320976135834599,2026-11-25
+arena,vision_style_control/ocr,GPT-6.1 Terra (Max),1278.445194466754,6.858635692033227,2026-11-25
+arena,vision_style_control/ocr,Gemini 2.5 Flash,1223.269479168828,2.57667819619102,2026-11-25
+arena,vision_style_control/ocr,Gemini 2.5 Flash Preview (09-2025),1238.1826524556411,6.083722694561008,2026-11-25
+arena,vision_style_control/ocr,Gemini 2.5 Pro,1258.904017055846,2.5109458121813666,2026-11-25
+arena,vision_style_control/ocr,Gemini 3 Flash,1284.450175192254,2.6141861852595736,2026-11-25
+arena,vision_style_control/ocr,Gemini 3 Flash (Minimal),1271.920290071785,2.680221352402302,2026-11-25
+arena,vision_style_control/ocr,Gemini 3 Pro,1302.2233325417546,4.2608602208349335,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.1 Flash-Lite Preview,1246.809080260923,2.9824035331895913,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.1 Pro Preview,1295.2840757166314,2.499338019910334,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.5 Flash (High),1289.7780912084777,3.5217018112027003,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.5 Flash (Medium),1297.6532994826912,3.5197056413772883,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.5 Flash-Lite,1280.2043771102976,4.060798231486786,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.6 Flash (High),1298.5601561749181,4.104644186764044,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.7 Flash (High),1307.296742257789,4.837331979251641,2026-11-25
+arena,vision_style_control/ocr,Gemini 3.8 Flash (High),1313.0932197359048,4.097226781469517,2026-11-25
+arena,vision_style_control/ocr,Gemma 4 26B A4B,1256.7366186656116,3.3333447580914988,2026-11-25
+arena,vision_style_control/ocr,Gemma 4 31B,1276.6130279566073,2.7974708679324194,2026-11-25
+arena,vision_style_control/ocr,"Grok 4.20 Beta (Reasoning, 0309)",1266.3568260880122,3.1368450948739754,2026-11-25
+arena,vision_style_control/ocr,Grok 4.20 Multi-Agent Beta (0309),1260.6302939550944,3.163392845509495,2026-11-25
+arena,vision_style_control/ocr,Grok 4.3,1250.9504513811191,2.935029693744048,2026-11-25
+arena,vision_style_control/ocr,Grok 4.5,1289.8760255375691,3.7073454003389923,2026-11-25
+arena,vision_style_control/ocr,Grok 4.6 (High),1275.4934604772695,4.404588239403533,2026-11-25
+arena,vision_style_control/ocr,Grok 4.7 (xHigh),1263.3926880888898,4.538430654096366,2026-11-25
+arena,vision_style_control/ocr,Inkling 2 Small,1243.6484223719872,9.31114753424712,2026-11-25
+arena,vision_style_control/ocr,Inkling-Small,1221.7569437433167,4.257897516300332,2026-11-25
+arena,vision_style_control/ocr,Kimi K2.5 (Instant),1243.6623125995486,6.265440251645336,2026-11-25
+arena,vision_style_control/ocr,Kimi K2.5 (Thinking),1266.3297704444296,2.9132627242527365,2026-11-25
+arena,vision_style_control/ocr,Kimi K2.6,1279.6568446197662,3.6424264472852235,2026-11-25
+arena,vision_style_control/ocr,MiMo-V2-Omni,1230.429245294752,4.0609484400941565,2026-11-25
+arena,vision_style_control/ocr,MiMo-V2.5,1247.5238378462273,2.935688639416809,2026-11-25
+arena,vision_style_control/ocr,MiMo-V2.6-Flash,1263.5526872029163,4.177423655273939,2026-11-25
+arena,vision_style_control/ocr,MiMo-V2.6-Pro,1258.4555286516331,8.873154013142145,2026-11-25
+arena,vision_style_control/ocr,MiniMax-M3,1243.2745598359509,3.238326876556719,2026-11-25
+arena,vision_style_control/ocr,Mistral Large 3,1213.0748135719582,4.1849657632641355,2026-11-25
+arena,vision_style_control/ocr,Mistral Large 4,1250.4032174490117,6.222648444163636,2026-11-25
+arena,vision_style_control/ocr,Mistral Medium 3.5,1213.833150194985,5.397495894378585,2026-11-25
+arena,vision_style_control/ocr,Muse Spark,1302.922840523397,5.0826674785804355,2026-11-25
+arena,vision_style_control/ocr,Muse Spark 1.1,1293.1973294276709,3.6943876796864776,2026-11-25
+arena,vision_style_control/ocr,Muse Spark 1.2 (xHigh),1305.8308621934457,8.669645319400379,2026-11-25
+arena,vision_style_control/ocr,Muse Spark 1.3 (Max),1305.5724133087733,4.1322118069646825,2026-11-25
+arena,vision_style_control/ocr,Muse Spark 1.3 (xHigh),1301.0619347692254,4.060293754590749,2026-11-25
+arena,vision_style_control/ocr,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1224.1534729163695,4.755985071794004,2026-11-25
+arena,vision_style_control/ocr,Qwen-VL-Max (2025-08-13),1213.1359597131068,9.186847769198167,2026-11-25
+arena,vision_style_control/ocr,Qwen3-VL-235B-A22B-Instruct,1226.8421354861296,4.071119359586092,2026-11-25
+arena,vision_style_control/ocr,Qwen3-VL-235B-A22B-Thinking,1199.8328988105195,8.239358112047753,2026-11-25
+arena,vision_style_control/ocr,Qwen3.5-122B-A10B,1238.145275824058,3.6703297559315082,2026-11-25
+arena,vision_style_control/ocr,Qwen3.5-27B,1226.4430636391207,2.7211750363208314,2026-11-25
+arena,vision_style_control/ocr,Qwen3.5-397B-A17B,1259.7609771127622,2.6101203219934863,2026-11-25
+arena,vision_style_control/ocr,Qwen3.7-Plus,1279.949493163534,3.471987610809223,2026-11-25
+arena,vision_style_control/ocr,Qwen3.8-27B,1263.0194725700017,3.860235750439979,2026-11-25
+arena,vision_style_control/ocr,Qwen3.8-Max,1313.456434367774,3.8368767891141693,2026-11-25
+arena,vision_style_control/ocr,Step 5 Preview,1266.4060647050655,5.8614092151691,2026-11-25
+arena,vision_style_control/ocr,o3 (2025-04-16),1226.462866270799,4.285668764432546,2026-11-25
+arena,vision_style_control/ocr,o4-mini (2025-04-16),1211.6679688509812,4.65184556794791,2026-11-25
+arena,vision_style_control/overall,ChatGPT-4o Latest (20250326),1238.1167685158562,2.8137970732534634,2026-11-25
+arena,vision_style_control/overall,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1193.3605731392242,7.927473088767614,2026-11-25
+arena,vision_style_control/overall,Claude Fable 5 (High),1309.3484020492801,3.5015608071314452,2026-11-25
+arena,vision_style_control/overall,Claude Fable 5.1 (Max),1288.6574863191827,4.09045401066585,2026-11-25
+arena,vision_style_control/overall,Claude Fable 5.2 (Max),1302.1286591728203,7.654563828982321,2026-11-25
+arena,vision_style_control/overall,"Claude Opus 4 (Thinking 16K, 20250514)",1208.082478250366,8.202117437401704,2026-11-25
+arena,vision_style_control/overall,Claude Opus 4.6,1292.7903400581367,3.1689298400020998,2026-11-25
+arena,vision_style_control/overall,Claude Opus 4.6 (High),1298.093314679984,3.2332532344391476,2026-11-25
+arena,vision_style_control/overall,Claude Opus 4.7,1298.8613999548006,3.1864661041941056,2026-11-25
+arena,vision_style_control/overall,Claude Opus 4.7 (High),1297.8822590931445,3.312205079655843,2026-11-25
+arena,vision_style_control/overall,Claude Opus 4.8,1277.9044504922535,3.28189692146139,2026-11-25
+arena,vision_style_control/overall,Claude Opus 4.8 (High),1285.1220237952548,3.263504287040943,2026-11-25
+arena,vision_style_control/overall,Claude Opus 5 (High),1284.8179154731774,3.2907428121969744,2026-11-25
+arena,vision_style_control/overall,Claude Opus 5.5 (High),1292.2281805645362,4.551432937835889,2026-11-25
+arena,vision_style_control/overall,"Claude Sonnet 4 (Thinking 32K, 20250514)",1206.92720389713,8.65367024623712,2026-11-25
+arena,vision_style_control/overall,Claude Sonnet 4.6,1274.7352533393923,3.08332742445157,2026-11-25
+arena,vision_style_control/overall,Claude Sonnet 5 (High),1261.046352767636,3.4059677890264095,2026-11-25
+arena,vision_style_control/overall,Claude Sonnet 5.5 (xHigh),1263.5114825526384,4.644232632722726,2026-11-25
+arena,vision_style_control/overall,DeepSeek-V4.1-Flash-20260910 (Max),1262.1272538923818,5.187167802816652,2026-11-25
+arena,vision_style_control/overall,Dola Seed 2.0 Pro,1256.1967017498632,3.675189340700348,2026-11-25
+arena,vision_style_control/overall,ERNIE-5.0-Preview (1220),1218.715757724348,5.71311008986427,2026-11-25
+arena,vision_style_control/overall,GLM-5.3-Flash,1273.8208942520341,2.683174230847443,2026-11-25
+arena,vision_style_control/overall,GPT-4.1 (2025-04-14),1213.958890299858,3.425184279945669,2026-11-25
+arena,vision_style_control/overall,GPT-4.1 mini (2025-04-14),1201.1647503328518,3.844474449410812,2026-11-25
+arena,vision_style_control/overall,GPT-4.5 Preview (2025-02-27),1225.6906569904345,5.982101497831225,2026-11-25
+arena,vision_style_control/overall,GPT-5 (High),1211.7339835923624,3.5943596552638666,2026-11-25
+arena,vision_style_control/overall,GPT-5 Chat,1225.5084493941854,3.604413898222688,2026-11-25
+arena,vision_style_control/overall,GPT-5.1,1240.2853206752457,3.8385045026104208,2026-11-25
+arena,vision_style_control/overall,GPT-5.1 (High),1250.9877353813495,3.9818967856971845,2026-11-25
+arena,vision_style_control/overall,GPT-5.2,1227.815137117072,3.014998148588273,2026-11-25
+arena,vision_style_control/overall,GPT-5.2 (High),1242.7627410758632,3.0648670659512827,2026-11-25
+arena,vision_style_control/overall,GPT-5.2 Chat (20260210),1277.6157801772856,3.284853714594345,2026-11-25
+arena,vision_style_control/overall,GPT-5.4,1277.384017596627,3.2759042778563376,2026-11-25
+arena,vision_style_control/overall,GPT-5.4 (High),1281.5020974447962,2.8581078054278164,2026-11-25
+arena,vision_style_control/overall,GPT-5.4 mini (High),1249.8417096410249,3.125837044356962,2026-11-25
+arena,vision_style_control/overall,GPT-5.4 nano (High),1198.5001701001393,3.192980598063565,2026-11-25
+arena,vision_style_control/overall,GPT-5.5,1284.7339732137966,2.862548907949517,2026-11-25
+arena,vision_style_control/overall,GPT-5.5 (High),1283.7451210591812,2.895832793194934,2026-11-25
+arena,vision_style_control/overall,GPT-5.5 Instant,1277.796215821601,4.421425814772257,2026-11-25
+arena,vision_style_control/overall,GPT-5.6 Luna (xHigh),1255.591802214089,3.7467372015547493,2026-11-25
+arena,vision_style_control/overall,GPT-5.6 Sol (xHigh),1287.618746014955,3.643896409957218,2026-11-25
+arena,vision_style_control/overall,GPT-5.6 Terra (xHigh),1266.578490599189,3.561322880486911,2026-11-25
+arena,vision_style_control/overall,GPT-6 Astra (Max),1280.1540749891387,4.314961617935797,2026-11-25
+arena,vision_style_control/overall,GPT-6 Luna (Max),1235.3971521121184,4.1424600212096445,2026-11-25
+arena,vision_style_control/overall,GPT-6 Sol (Max),1257.755557416499,4.4450562630034405,2026-11-25
+arena,vision_style_control/overall,GPT-6.1 Sol (Max),1289.1043863792534,4.772655124199854,2026-11-25
+arena,vision_style_control/overall,GPT-6.1 Terra (Max),1265.716382697869,5.997836081332262,2026-11-25
+arena,vision_style_control/overall,Gemini 2.5 Flash,1215.7790163067111,2.3120577804072164,2026-11-25
+arena,vision_style_control/overall,Gemini 2.5 Flash Preview (09-2025),1228.7974320615745,5.0240515463769375,2026-11-25
+arena,vision_style_control/overall,Gemini 2.5 Pro,1247.4276691324335,2.295440111622008,2026-11-25
+arena,vision_style_control/overall,Gemini 3 Flash,1272.0063911416642,2.61243178797474,2026-11-25
+arena,vision_style_control/overall,Gemini 3 Flash (Minimal),1259.916961157388,2.666574607118194,2026-11-25
+arena,vision_style_control/overall,Gemini 3 Pro,1289.05288239822,3.7661207040541136,2026-11-25
+arena,vision_style_control/overall,Gemini 3.1 Flash-Lite Preview,1234.247567008052,2.88854283579087,2026-11-25
+arena,vision_style_control/overall,Gemini 3.1 Pro Preview,1280.2613520849573,2.5369432955196958,2026-11-25
+arena,vision_style_control/overall,Gemini 3.5 Flash (High),1280.4742962713121,3.3728009547760442,2026-11-25
+arena,vision_style_control/overall,Gemini 3.5 Flash (Medium),1281.7297057166888,3.3544599094634764,2026-11-25
+arena,vision_style_control/overall,Gemini 3.5 Flash-Lite,1265.8629021575703,3.799028394140392,2026-11-25
+arena,vision_style_control/overall,Gemini 3.6 Flash (High),1279.8911032457154,3.8307452720364754,2026-11-25
+arena,vision_style_control/overall,Gemini 3.7 Flash (High),1294.3118187245964,4.349228246933285,2026-11-25
+arena,vision_style_control/overall,Gemini 3.8 Flash (High),1291.8435798757182,3.7481743595729045,2026-11-25
+arena,vision_style_control/overall,Gemma 4 26B A4B,1240.9983518846557,3.2538286340605294,2026-11-25
+arena,vision_style_control/overall,Gemma 4 31B,1264.510161221628,2.781830519729645,2026-11-25
+arena,vision_style_control/overall,Grok 4.1 Fast (Reasoning),1196.5131661445976,3.4927425704558006,2026-11-25
+arena,vision_style_control/overall,"Grok 4.20 Beta (Reasoning, 0309)",1255.4966361472493,3.0618481479894872,2026-11-25
+arena,vision_style_control/overall,Grok 4.20 Multi-Agent Beta (0309),1250.8707995189197,3.0773238558874616,2026-11-25
+arena,vision_style_control/overall,Grok 4.3,1241.064125889966,2.888994016895052,2026-11-25
+arena,vision_style_control/overall,Grok 4.5,1280.2377423955927,3.4828371475037896,2026-11-25
+arena,vision_style_control/overall,Grok 4.6 (High),1263.8621835599401,4.022920909568484,2026-11-25
+arena,vision_style_control/overall,Grok 4.7 (xHigh),1249.3568323378827,4.081133059743043,2026-11-25
+arena,vision_style_control/overall,Inkling 2 Small,1222.3615568400928,8.02221429270618,2026-11-25
+arena,vision_style_control/overall,Inkling-Small,1207.7469434668456,3.998569344213075,2026-11-25
+arena,vision_style_control/overall,Kimi K2.5 (Instant),1235.476188911406,5.464998618043521,2026-11-25
+arena,vision_style_control/overall,Kimi K2.5 (Thinking),1252.5645950572316,2.855623768997893,2026-11-25
+arena,vision_style_control/overall,Kimi K2.6,1264.507154548835,3.4358534234329174,2026-11-25
+arena,vision_style_control/overall,MiMo-V2-Omni,1215.9218319525066,3.7277656448205394,2026-11-25
+arena,vision_style_control/overall,MiMo-V2.5,1233.676632811032,2.9321201045554655,2026-11-25
+arena,vision_style_control/overall,MiMo-V2.6-Flash,1246.2354272180528,3.8519589538961965,2026-11-25
+arena,vision_style_control/overall,MiMo-V2.6-Pro,1246.8553323853585,7.501151326934461,2026-11-25
+arena,vision_style_control/overall,MiniMax-M3,1230.8429160522583,3.1679537732000482,2026-11-25
+arena,vision_style_control/overall,Mistral Large 3,1199.5554035300513,3.86046508869248,2026-11-25
+arena,vision_style_control/overall,Mistral Large 4,1232.2186400848104,5.398536666701969,2026-11-25
+arena,vision_style_control/overall,Mistral Medium 3.5,1198.5238368366238,4.875328528324454,2026-11-25
+arena,vision_style_control/overall,Muse Spark,1294.1776423452552,4.61499286210912,2026-11-25
+arena,vision_style_control/overall,Muse Spark 1.1,1278.706916776443,3.4779033459253883,2026-11-25
+arena,vision_style_control/overall,Muse Spark 1.2 (xHigh),1292.7648668350184,7.336343057475887,2026-11-25
+arena,vision_style_control/overall,Muse Spark 1.3 (Max),1287.0091866171397,3.76986263398215,2026-11-25
+arena,vision_style_control/overall,Muse Spark 1.3 (xHigh),1289.979889874537,3.71409601865422,2026-11-25
+arena,vision_style_control/overall,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1209.4647544597242,4.283539242338144,2026-11-25
+arena,vision_style_control/overall,Qwen3-VL-235B-A22B-Instruct,1214.1561496773702,3.5595913857049157,2026-11-25
+arena,vision_style_control/overall,Qwen3.5-122B-A10B,1225.4092211572906,3.415211562381102,2026-11-25
+arena,vision_style_control/overall,Qwen3.5-27B,1215.0064693752015,2.7373131035346887,2026-11-25
+arena,vision_style_control/overall,Qwen3.5-397B-A17B,1245.2340703298296,2.6284059423221375,2026-11-25
+arena,vision_style_control/overall,Qwen3.7-Plus,1261.9784819248184,3.31772573276562,2026-11-25
+arena,vision_style_control/overall,Qwen3.8-27B,1246.9175243712284,3.5755373016819916,2026-11-25
+arena,vision_style_control/overall,Qwen3.8-Max,1294.5826012917819,3.6242999906595026,2026-11-25
+arena,vision_style_control/overall,Step 5 Preview,1246.5149167820946,5.139156981683337,2026-11-25
+arena,vision_style_control/overall,o1 (2024-12-17),1193.2323137111744,5.514630782365703,2026-11-25
+arena,vision_style_control/overall,o3 (2025-04-16),1216.3143850918552,3.3590709496433173,2026-11-25
+arena,vision_style_control/overall,o4-mini (2025-04-16),1201.6083378816663,3.645189877133422,2026-11-25
 arena,webdev/image_to_webdev,Claude Fable 5 (High),1620.157536623462,4.427301748468756,2026-11-19
 arena,webdev/image_to_webdev,Claude Fable 5.1 (Max),1722.6894861773885,5.79449222727295,2026-11-19
 arena,webdev/image_to_webdev,Claude Opus 4.6,1537.709055532553,4.673778639442897,2026-11-19
@@ -4478,6 +4478,7 @@ epoch,chess_puzzles,grok-4.5_high,0.35,0.047937248544110224,2026-10-13
 epoch,chess_puzzles,grok-4.6_high,0.33,0.04725815626252608,2026-10-13
 epoch,chess_puzzles,grok-4.6_xhigh,0.33,0.04725815626252608,2026-10-13
 epoch,chess_puzzles,grok-4.7_xhigh,0.41,0.04943110704237103,2026-10-13
+epoch,chess_puzzles,inkling-2-mini_xhigh,0.39,0.04902071300001973,2026-11-25
 epoch,chess_puzzles,kimi-k2.6,0.2,0.04020151261036849,2026-10-13
 epoch,chess_puzzles,kimi-k2.7-code,0.14,0.0348735088019777,2026-10-13
 epoch,chess_puzzles,kimi-k3.1-pro-together_max,0.45,0.05,2026-11-06
@@ -5314,6 +5315,7 @@ epoch,gpqa_diamond,grok-4.5_high,0.9343434343434344,0.014340395485738813,2026-07
 epoch,gpqa_diamond,grok-4.6_high,0.9400252525252525,0.014480018812911388,2026-08-12
 epoch,gpqa_diamond,grok-4.6_xhigh,0.9318181818181818,0.015204299687218694,2026-08-14
 epoch,gpqa_diamond,grok-4.7_xhigh,0.92739898989899,0.015505824295534454,2026-09-22
+epoch,gpqa_diamond,inkling-2-mini_xhigh,0.8680555555555556,0.020018371035584865,2026-11-25
 epoch,gpqa_diamond,inkling-small_xhigh,0.88510101010101,0.019100012831823398,2026-08-14
 epoch,gpqa_diamond,kimi-k2-thinking-turbo,0.8421717171717171,0.020879845731985747,2025-11-11
 epoch,gpqa_diamond,kimi-k2.6,0.9078282828282829,0.0171745162866666,2026-05-01
@@ -5457,6 +5459,7 @@ epoch,mirrorcode,muse-spark-1.3_max,0.5444444444444444,0.10846044638639055,2026-
 epoch,mirrorcode,muse-wonder-1.0_max,0.45555555555555555,0.10599324460188285,2026-10-14
 epoch,mirrorcode,qwen3.8-max-0902_xhigh,0.4777777777777778,0.10269730869601149,2026-10-21
 epoch,mirrorcode,qwen3.8-max_xhigh,0.5222222222222223,0.10894718232315695,2026-10-21
+epoch,mirrorcode,qwen4-max_xhigh,0.4777777777777778,0.11253061507788,2026-11-21
 epoch,mystery_game_puzzles,MiniMax-M3,0.07,0.02564323999762428,2026-08-27
 epoch,mystery_game_puzzles,MiniMax-M3_none,0.08,0.027265992434429075,2026-08-27
 epoch,mystery_game_puzzles,Qwen3-235B-A22B-Thinking-2507,0.09,0.028762349126466143,2026-08-27
@@ -5845,6 +5848,7 @@ epoch,otis_mock_aime_2024_2025,grok-4.5_high,0.9777777777777777,0.01274314586569
 epoch,otis_mock_aime_2024_2025,grok-4.6_high,0.9777777777777777,0.00996275330534286,2026-08-12
 epoch,otis_mock_aime_2024_2025,grok-4.6_xhigh,0.9916666666666667,0.004700633956814717,2026-08-14
 epoch,otis_mock_aime_2024_2025,grok-4.7_xhigh,0.9805555555555555,0.014299486306926387,2026-09-22
+epoch,otis_mock_aime_2024_2025,inkling-2-mini_xhigh,0.925,0.03356924097137049,2026-11-25
 epoch,otis_mock_aime_2024_2025,inkling-small_xhigh,0.9,0.03964807305493795,2026-08-14
 epoch,otis_mock_aime_2024_2025,kimi-k2-thinking-turbo,0.8305555555555556,0.048192643258048534,2025-11-13
 epoch,otis_mock_aime_2024_2025,kimi-k2.6,0.9611111111111111,0.023777636174410793,2026-05-02
@@ -6010,6 +6014,7 @@ epoch,simpleqa_verified,grok-4.5_high,0.483,0.015810153729833274,2026-08-27
 epoch,simpleqa_verified,grok-4.6_high,0.493,0.01581774956184353,2026-08-27
 epoch,simpleqa_verified,grok-4.6_xhigh,0.489,0.015815471195292575,2026-08-27
 epoch,simpleqa_verified,grok-4.7_xhigh,0.56,0.015704987954361718,2026-09-22
+epoch,simpleqa_verified,inkling-2-mini_xhigh,0.09,0.009054390204866477,2026-11-25
 epoch,simpleqa_verified,inkling-small_xhigh,0.191,0.012436787112179482,2026-08-27
 epoch,simpleqa_verified,kimi-k2.5,0.343,0.015019206922357007,2026-08-27
 epoch,simpleqa_verified,kimi-k2.6,0.349,0.015080663991563052,2026-08-10

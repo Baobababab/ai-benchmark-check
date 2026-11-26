@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-11-25. Do not edit by hand. Newest LMArena score: 2026-11-23. Newest Epoch result: 2026-11-23.
+Written by `fetch.py` on 2026-11-26. Do not edit by hand. Newest LMArena score: 2026-11-25. Newest Epoch result: 2026-11-25.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -49,7 +49,7 @@ How to read it:
 | 2026-10-26 | GPT-6.1 Terra | OpenAI | 2.00 | yes | yes |  |
 | 2026-10-23 | Kimi K3.1 Pro | Moonshot | 4.00 | yes | yes |  |
 | 2026-10-19 | MiniMax-M3.1-Flash | MiniMax | 0.26 | yes | no |  |
-| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.43 | no | yes |  |
+| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.47 | no | yes |  |
 | 2026-10-15 | NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4) | Nvidia | 0.28 | yes | no |  |
 | 2026-10-15 | Muse Spark Open | Meta AI | 2.00 | yes | yes |  |
 | 2026-10-13 | Gemini 4 Argon | Google DeepMind | 4.00 | yes | yes |  |
@@ -65,7 +65,7 @@ How to read it:
 | Google DeepMind | Gemini 4 Carbon | 169.7 ECI +/-3.3 | 4.00 |
 | Meta AI | Muse Wonder | 161.7 ECI +/-2.5 | 8.00 |
 | Moonshot | Kimi K3.1 Pro | 161.2 ECI +/-2.4 | 4.00 |
-| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.4 ECI +/-2.4 | 0.43 |
+| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.4 ECI +/-2.4 | 0.47 |
 | xAI | Grok 4.6 | 157.8 ECI +/-2.0 | 3.00 |
 | Alibaba | Qwen 3.8 Max | 157.6 ECI +/-2.2 | 3.00 |
 | Z.ai (Zhipu AI) | GLM-5.3 | 157.1 ECI +/-2.2 | 2.15 |
@@ -129,11 +129,11 @@ How to read it:
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | Claude Fable 5.2 (Max) | 1327 Elo +/-22 | Anthropic | 16.00 |  |
-| 2 | Claude Fable 5 (High) | 1326 Elo +/-7 | Anthropic | 20.00 |  |
-| 3 | Gemini 3.8 Flash (High) | 1315 Elo +/-8 | Google DeepMind | 1.50 |  |
-| 4 | Claude Opus 4.7 | 1314 Elo +/-6 | Anthropic | 10.00 |  |
-| 5 | Qwen3.8-Max | 1313 Elo +/-8 | Alibaba | 3.00 |  |
+| 1 | Claude Fable 5 (High) | 1327 Elo +/-7 | Anthropic | 20.00 |  |
+| 2 | Claude Fable 5.2 (Max) | 1315 Elo +/-18 | Anthropic | 16.00 |  |
+| 3 | Claude Opus 4.7 | 1315 Elo +/-6 | Anthropic | 10.00 |  |
+| 4 | Qwen3.8-Max | 1313 Elo +/-8 | Alibaba | 3.00 |  |
+| 5 | Gemini 3.8 Flash (High) | 1313 Elo +/-8 | Google DeepMind | 1.50 |  |
 
 ### Web search answers (human preference): `search/overall`
 
