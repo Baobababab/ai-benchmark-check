@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-11-26. Do not edit by hand. Newest LMArena score: 2026-11-25. Newest Epoch result: 2026-11-25.
+Written by `fetch.py` on 2026-11-27. Do not edit by hand. Newest LMArena score: 2026-11-25. Newest Epoch result: 2026-11-25.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -68,7 +68,7 @@ How to read it:
 | DeepSeek | DeepSeek V4.1 Flash 1017 | 159.4 ECI +/-2.4 | 0.47 |
 | xAI | Grok 4.6 | 157.8 ECI +/-2.0 | 3.00 |
 | Alibaba | Qwen 3.8 Max | 157.6 ECI +/-2.2 | 3.00 |
-| Z.ai (Zhipu AI) | GLM-5.3 | 157.1 ECI +/-2.2 | 2.15 |
+| Z.ai (Zhipu AI) | GLM-5.3 | 157.1 ECI +/-2.2 | 2.11 |
 | Mistral AI | Mistral Large 4 | 154.6 ECI +/-2.8 | 1.05 |
 | Reflection | Beam 1.0 | 150.8 ECI +/-2.3 | 0.75 |
 | Thinking Machines | Inkling-Small | 150.8 ECI +/-1.8 | 0.64 |
