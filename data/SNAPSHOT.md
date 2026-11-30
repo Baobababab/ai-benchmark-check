@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-11-29. Do not edit by hand. Newest LMArena score: 2026-11-25. Newest Epoch result: 2026-11-25.
+Written by `fetch.py` on 2026-11-30. Do not edit by hand. Newest LMArena score: 2026-11-25. Newest Epoch result: 2026-11-30.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -177,7 +177,7 @@ Near the ceiling: the top models are hard to tell apart on this benchmark.
 | 2 | GPT-6 Astra (max) | 93.7% +/-2.8 | OpenAI | 20.00 |  |
 | 3 | GPT-6.1 Sol (max) | 93.7% +/-2.8 | OpenAI | 4.00 |  |
 | 4 | GPT-6.2 Astra (max) | 92.6% +/-3.0 | OpenAI | 16.00 |  |
-| 5 | Claude Opus 5.5 (max) | 91.2% +/-3.3 | Anthropic | 8.00 |  |
+| 5 | GPT-6.2 Sol (max) | 92.6% +/-3.0 | OpenAI | 4.00 |  |
 
 ### Competition maths (correctness): `otis_mock_aime_2024_2025`
 
