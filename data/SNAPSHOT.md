@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-04. Do not edit by hand. Newest LMArena score: 2026-12-02. Newest Epoch result: 2026-12-02.
+Written by `fetch.py` on 2026-12-05. Do not edit by hand. Newest LMArena score: 2026-12-04. Newest Epoch result: 2026-12-03.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -31,10 +31,11 @@ How to read it:
 
 ## Newest models (released in the last 60 days, date from models.dev)
 
-25 models qualify, the 20 newest are shown.
+23 models qualify, the 20 newest are shown.
 
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | Qwen4-35B-A3B | Alibaba | 0.14 | yes | no |  |
 | 2026-12-01 | Ergo | Amazon | 1.50 | yes | no |  |
 | 2026-11-23 | GLM-5.4 (Max) | Z.ai (Zhipu AI) | 2.15 | yes | no |  |
 | 2026-11-20 | Inkling 2 Mini | Thinking Machines | 0.13 | yes | yes |  |
@@ -51,10 +52,9 @@ How to read it:
 | 2026-10-26 | GPT-6.1 Terra | OpenAI | 2.00 | yes | yes |  |
 | 2026-10-23 | Kimi K3.1 Pro | Moonshot | 4.00 | yes | yes |  |
 | 2026-10-19 | MiniMax-M3.1-Flash | MiniMax | 0.26 | yes | no |  |
-| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.47 | no | yes |  |
+| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.46 | no | yes |  |
 | 2026-10-15 | NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4) | Nvidia | 0.28 | yes | no |  |
 | 2026-10-15 | Muse Spark Open | Meta AI | 2.00 | yes | yes |  |
-| 2026-10-13 | Gemini 4 Argon | Google DeepMind | 8.00 | yes | yes |  |
 
 ## Best model of each lab (by ECI, top 12 labs)
 
@@ -66,7 +66,7 @@ How to read it:
 | Meta AI | Muse Wonder | 161.7 ECI +/-2.3 | 8.00 |
 | Moonshot | Kimi K3.1 Pro | 160.9 ECI +/-2.3 | 4.00 |
 | Alibaba | Qwen4-Max | 159.8 ECI +/-2.4 | 2.25 |
-| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.2 ECI +/-2.3 | 0.47 |
+| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.2 ECI +/-2.3 | 0.46 |
 | xAI | Grok 4.6 | 157.6 ECI +/-2.0 | 3.00 |
 | Z.ai (Zhipu AI) | GLM-5.3 | 156.9 ECI +/-2.2 | 2.15 |
 | Mistral AI | Mistral Large 4 | 154.5 ECI +/-2.7 | 1.05 |
@@ -119,10 +119,10 @@ How to read it:
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | Claude Fable 5.2 (xHigh) | 1880 Elo +/-18 | Anthropic | 16.00 |  |
-| 2 | Claude Opus 5.5 (Max) | 1869 Elo +/-13 | Anthropic | 8.00 |  |
-| 3 | Claude Sonnet 5.5 (xHigh) | 1820 Elo +/-11 | Anthropic | 4.00 |  |
-| 4 | Gemini 4 Neon (xHigh) | 1792 Elo +/-14 | Google DeepMind | 6.00 |  |
+| 1 | Claude Fable 5.2 (xHigh) | 1883 Elo +/-18 | Anthropic | 16.00 |  |
+| 2 | Claude Opus 5.5 (Max) | 1870 Elo +/-13 | Anthropic | 8.00 |  |
+| 3 | Claude Sonnet 5.5 (xHigh) | 1821 Elo +/-11 | Anthropic | 4.00 |  |
+| 4 | Gemini 4 Neon (xHigh) | 1794 Elo +/-14 | Google DeepMind | 6.00 |  |
 | 5 | Claude Fable 5.1 (Max) | 1789 Elo +/-9 | Anthropic | 20.00 |  |
 
 ### Reading images (human preference): `vision_style_control/ocr`
