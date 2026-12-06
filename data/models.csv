@@ -18,7 +18,7 @@ aionlabsaion35mini,0.875,1.75,False,2026-09-23,,,
 aionrpllama318b,0.8,1.6,True,2025-02-04,,,
 amazonergo10,1,3,True,2026-12-01,,,
 amazonnova2litev10,0.33,2.75,False,2025-12-02,,,
-amazonnovaexperimentalchat,,,,,Amazon,,amazon-nova-experimental-chat (26-02-10)
+amazonnovaexperimentalchat,,,,,Amazon,,amazon-nova-experimental-chat (26-01-10)
 amazonnovalite,0.3,2.5,False,2025-12-02,Amazon,API access,
 amazonnovalitev10,0.06,0.24,False,2024-12-03,,,
 amazonnovamicro,0.035,0.14,False,2024-12-03,Amazon,API access,
@@ -331,7 +331,7 @@ deepresearchpreview042026,2,12,False,2026-04-21,,,
 deepseek32,0.5,1.6,True,2025-12-01,,,
 deepseek41flash1017,0.15,0.6,True,2026-10-17,,,
 deepseek4flash,0.14,0.28,True,2026-04-24,,,
-deepseekchat,0.2574,1.0287,True,2025-12-01,,,
+deepseekchat,0.32,0.89,True,2025-12-01,,,
 deepseekchatv30324,0.25,1,True,2025-03-24,,,
 deepseekchatv31,0.25,0.95,True,2025-08-21,,,
 deepseekcoder33b,,,True,,DeepSeek,Open weights (restricted use),DeepSeek Coder 33B
@@ -366,7 +366,7 @@ deepseekv31,0.25,0.95,True,2025-08-21,DeepSeek,Open weights (unrestricted),DeepS
 deepseekv31terminus,0.27,1,True,2025-08-02,DeepSeek,Open weights (unrestricted),DeepSeek-V3.1-Terminus (Thinking)
 deepseekv31terminusthinking,0.34,1.24,True,2024-01-01,,,
 deepseekv31thinking,0.2,0.7,True,2025-08-21,,,
-deepseekv32,0.293,0.4395,True,2025-12-01,DeepSeek,Open weights (unrestricted),DeepSeek-V3.2
+deepseekv32,0.28,0.42,True,2025-12-01,DeepSeek,Open weights (unrestricted),DeepSeek-V3.2
 deepseekv32251201,0.28985507,0.43478261,True,2025-12-01,,,
 deepseekv32exp,0.27,0.41,True,2024-01-01,DeepSeek,Open weights (unrestricted),DeepSeek-V3.2-Exp
 deepseekv32expthinking,0.28985507,0.43478261,True,2024-01-01,,,
@@ -400,7 +400,7 @@ deepseekv41flash1017uncensoredthinking,0.33,1.32,True,2026-10-27,,,
 deepseekv41flash260910,0.15,0.6,True,2026-09-10,,,
 deepseekv41flash261017,0.15,0.6,True,2026-10-17,,,
 deepseekv41flash552b,0.280375,1.1215,True,2026-09-10,,,
-deepseekv41flashabliterated,0.27,0.95,True,2026-10-17,,,
+deepseekv41flashabliterated,0.297,1.045,False,2026-10-17,,,
 deepseekv41flashcyber,0.3,1,False,2026-10-29,,,
 deepseekv41flasheconomy261017,0.12,0.48,True,2026-10-17,,,
 deepseekv41flasheu,0.5,1.5,True,2026-09-10,,,
@@ -510,6 +510,7 @@ efficient,0.325,1.95,False,,,,
 ember1,3,15,False,2026-09-22,,,
 ergo,1,3,True,2026-12-01,Amazon,,Ergo
 ergo10,1,3,True,2026-12-01,,,
+ergo10abliterated,2,6,False,2026-12-05,,,
 ergo10us,1.1,3.3,True,2026-12-01,,,
 ergotee,0.85,2.65,True,2026-12-01,,,
 ernie4521ba3bthinking,0.07,0.28,False,2025-03-16,,,
@@ -581,7 +582,7 @@ gemini25flasheu,0.3,2.5,False,2025-06-17,,,
 gemini25flashimage,0.3,2.5,False,2025-10-02,,,
 gemini25flashlite,0.1,0.4,False,2025-07-22,,,Gemini 2.5 Flash-Lite (Jun 2025)
 gemini25flashliteeu,0.1,0.4,False,2025-07-22,,,
-gemini25flashlitepreview,,,,,Google DeepMind,,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)"
+gemini25flashlitepreview,,,,,Google DeepMind,,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)"
 gemini25flashlitepreview092025,0.1,0.4,False,2025-09-26,,,
 gemini25flashnothink,0.3,2.5,False,2025-06-17,,,
 gemini25flashpreview,,,,,Google DeepMind,,Gemini 2.5 Flash Preview (09-2025)
@@ -689,6 +690,7 @@ gemma426ba4bitmoonlight,0.12,0.38,True,2026-07-29,,,
 gemma426ba4bitmusica,0.12,0.38,True,2026-07-29,,,
 gemma426ba4bitopusdistill,0.12,0.38,True,2026-07-29,,,
 gemma426ba4bitshadowsiren,0.12,0.38,True,2026-07-29,,,
+gemma426ba4bittee,0.04,0.15,True,2026-04-02,,,
 gemma426ba4bitthinking,0.0675,0.225,True,2026-04-02,,,
 gemma426ba4bmeromero,0.12,0.38,True,2026-07-29,,,
 gemma426ba4bmeromerothinking,0.12,0.38,True,2026-07-29,,,
@@ -885,9 +887,7 @@ googlegemma431bit,0.12,0.36,True,2026-04-02,,,
 googlegemma4e2b,0.04,0.08,True,2026-04-02,,,
 gpt35turbo,0.5,1.5,False,2023-03-01,OpenAI,API access,GPT-3.5 Turbo (Jan 2024)
 gpt35turbo0125,0.5,1.5,False,2024-01-25,,,
-gpt35turbo0613,1,2,False,2024-01-25,,,
 gpt35turbo1106,1,2,False,2023-11-06,,,
-gpt35turbo16k,3,4,False,2023-08-28,,,
 gpt35turboinstruct,1.5,2,False,2023-09-20,OpenAI,API access,
 gpt35turboraw,0.45,1.4,False,2023-03-01,,,
 gpt4,30,60,False,2023-11-06,OpenAI,API access,GPT-4 (Mar 2023)
@@ -1048,7 +1048,7 @@ gptoss120bcs,0.3535,0.7576,True,2025-08-05,,,
 gptoss120bmaas,0.09,0.36,True,2025-08-05,,,
 gptoss120bpeft131072,0.33,0.84,True,2025-08-05,,,
 gptoss120bultra,0.2,0.95,True,2025-08-05,,,
-gptoss20b,0.07,0.2,True,2025-08-05,OpenAI,Open weights (unrestricted),gpt-oss-20b
+gptoss20b,0.05,0.2,True,2025-08-05,OpenAI,Open weights (unrestricted),gpt-oss-20b
 gptosssafeguard120b,0.15,0.6,True,2025-10-29,,,
 gptosssafeguard20b,0.08,0.23,True,2025-10-29,,,
 gptrealtime15,4,16,False,2026-02-23,,,
@@ -1076,7 +1076,7 @@ grok3mini,0.3,0.5,False,2024-06-01,xAI,API access,Grok-3 mini
 grok3minibeta,,,,,,,
 grok4,3,15,False,2024-07-09,xAI,API access,Grok 4
 grok40709,2.85,14.25,False,,xAI,,
-grok41,2,10,False,2025-11-18,xAI,API access,Grok 4.1 (Thinking)
+grok41,2,10,False,2025-11-18,xAI,API access,Grok 4.1
 grok41fast,0.2,0.5,False,2025-11-19,xAI,API access,Grok 4.1 Fast (Search)
 grok41fastnonreasoning,0.2,0.5,False,2025-06-27,,,
 grok41fastreasoning,0.2,0.5,False,2025-06-27,,,
@@ -1149,6 +1149,7 @@ inkling,1,4.05,True,2026-07-15,Thinking Machines,Open weights (unrestricted),Ink
 inkling256k,1.87,4.68,True,2026-07-15,,,
 inkling2mini,0.075,0.3,True,2026-11-20,Thinking Machines,Open weights (unrestricted),Inkling 2 Mini
 inkling2minipeft262144,0.15,0.5,True,2026-11-20,,,
+inkling2minitee,0.025,0.1,True,2026-11-20,,,
 inkling2miniuncensored,0.1429,0.7143,True,2026-11-20,,,
 inkling2miniuncensoredtee,0.1,0.4,True,2026-11-20,,,
 inkling2small,0.3,1,True,2026-11-05,Thinking Machines,Open weights (unrestricted),Inkling 2 Small
@@ -1205,7 +1206,7 @@ kimik2thinkingturbo,,,,,,,
 kimik3,3,15,True,2026-07-16,Moonshot,Open weights (non-commercial),Kimi K3
 kimik31pro,2,10,True,2026-10-23,Moonshot,Open weights (restricted use),Kimi K3.1 Pro
 kimik31pro261024,1.94631,10.18071,True,2026-10-23,,,
-kimik31proabliterated,4,15,False,2026-11-16,,,
+kimik31proabliterated,5,28,False,2026-11-16,,,
 kimik31proeu,2,10,True,2026-10-23,,,
 kimik31proflex,1.3,6.5,True,2026-10-23,,,
 kimik31prohighspeed,4,20,True,2026-10-23,,,
@@ -1214,6 +1215,7 @@ kimik31propeft262144,6,25,True,2026-10-23,,,
 kimik31proprime,4,20,False,2026-10-23,,,
 kimik31protogether,,,,,,,
 kimik31prouncensored,2.6,12.5,False,2026-12-05,,,
+kimik31prouncensorednonzdr,1.8,12,False,2026-12-06,,,
 kimik3apac,3,15,True,2026-07-16,,,
 kimik3eu,3,15,True,2026-07-16,,,
 kimik3fast,4.5,22.5,True,2026-07-16,,,
@@ -1252,8 +1254,6 @@ ling30flashfin,0.075,0.22,True,2026-08-27,,,
 ling30flashsante,0.075,0.22,False,2026-09-04,,,
 ling30flashthinking,0.075,0.22,True,2026-07-23,,,
 ling30flashvl,0.06,0.18,True,2026-09-10,,,
-ling30tiny,0.015,0.045,True,2026-08-07,,,
-ling30tinythinking,0.015,0.045,True,2026-08-07,,,
 ling31flash,0.3,0.9,True,2026-09-29,,,
 ling31flash1019,0.3,0.9,True,2026-10-30,,,
 ling31flashabliterated,0.29,0.99,False,2026-12-02,,,
@@ -1425,10 +1425,10 @@ mistral7bv01,,,True,,Mistral AI,Open weights (unrestricted),Mistral 7B v0.1
 mistralcodeagentlatest,0.4,2,True,2026-06-02,,,
 mistralcodelatest,0.3,0.9,False,2026-06-02,,,
 mistraldevstral2123b,0.4,2,True,2025-12-09,,,
-mistrallarge,2.006,6.001,False,2024-02-26,Mistral AI,API access,Mistral Large
+mistrallarge,2.116,6.348,False,2024-02-26,Mistral AI,API access,Mistral Large
 mistrallarge2,2,6,True,2024-07-24,Mistral AI,Open weights (non-commercial),Mistral Large 2 (Jul 2024)
 mistrallarge2402,4.284,12.952,False,2025-05-26,,,
-mistrallarge2407,2,6,True,2024-07-24,,,
+mistrallarge2407,2.116,6.348,True,2024-07-24,,,
 mistrallarge2411,2,6,True,2024-11-18,,,
 mistrallarge2512,0.5,1.5,True,2025-12-02,,,
 mistrallarge3,0.5,1.5,True,2025-12-02,Mistral AI,Open weights (unrestricted),Mistral Large 3
@@ -1439,7 +1439,7 @@ mistrallarge40oss,,,,,,,
 mistrallarge41ta52b,0.7,2.1,True,2026-10-05,,,
 mistrallarge4eu,0.68,2.09,True,2026-10-05,,,
 mistrallarge4preview,,,True,,Mistral AI,Open weights (restricted use),Mistral Large 4 Preview
-mistrallargelatest,2,6,True,2024-11-01,,,
+mistrallargelatest,0.7,2.1,True,2024-11-01,,,
 mistralmagistralsmall2509,0.5,1.5,True,2025-09-18,,,
 mistralmedium2505,0.4,2,False,2025-05-07,Mistral AI,,
 mistralmedium2604,1.5,7.5,True,2026-04-28,,,
@@ -1457,7 +1457,7 @@ mistralmistrallarge3675binstruct,0.5,1.5,True,2025-12-02,,,
 mistralnemo,0.165,0.17,True,2024-07-18,Mistral AI,Open weights (unrestricted),Mistral NeMo
 mistralnemoinstruct2407,0.0514,0.082,True,2024-07-18,,,
 mistralpixtrallarge2502v10,2,6,False,2025-04-08,,,
-mistralsaba,0.2,0.6,False,2025-02-17,Mistral AI,API access,
+mistralsaba,0.2116,0.6348,False,2025-02-17,Mistral AI,API access,
 mistralsmall,0.15,0.6,False,2024-09-17,,,
 mistralsmall24binstruct2501,0.05,0.08,True,2025-01-30,,,
 mistralsmall2501,,,,,,,
@@ -1482,7 +1482,7 @@ mistralsmalllatest,0.15,0.6,True,2026-03-16,,,
 mistralvoxtralmini3b2507,0.04,0.04,True,2025-07-15,,,
 mistralvoxtralsmall24b2507,0.1,0.3,True,2025-07-15,,,
 mixtral8x22b,,,True,,Mistral AI,Open weights (unrestricted),Mixtral 8x22B
-mixtral8x22binstruct,2.116,6.348,True,2024-04-17,,,
+mixtral8x22binstruct,2.2,6.6,True,2024-04-17,,,
 mixtral8x22binstructv01,2,6,True,2024-04-17,,,
 mixtral8x7b,,,True,,Mistral AI,Open weights (unrestricted),Mixtral 8x7B
 mixtral8x7binstructv01,0.488,0.758,True,2023-12-11,,,
@@ -1680,6 +1680,7 @@ openmixtral8x7b,,,,,,,
 openpangu20flash,0.11994,0.23988,True,2026-06-30,,,
 openpangu20pro,0.47976,2.17391,True,2026-07-31,,,
 openqwen38flashnext,1.42,2.85,True,2026-08-27,,,
+orcacyberergo10,1.5,4.5,False,2026-12-03,,,
 orcacyberflash10,0.8,1.6,False,2026-11-09,,,
 orcacyberflash10thinking,0.8,1.6,False,2026-11-09,,,
 orcacyberglm53,3,5,False,2026-11-18,,,
@@ -1857,7 +1858,7 @@ qwen3827bqueen,0.25,1.5,True,2026-09-09,,,
 qwen3827bswift,0.1,0.6,True,2026-10-05,,,
 qwen3827bsynthia,0.1,0.6,True,2026-10-05,,,
 qwen3827btee,0.039,1.25,True,2026-08-14,,,
-qwen3827bthinking,0.15,0.7,True,2026-08-14,,,
+qwen3827bthinking,0.0234,0.75,True,2026-08-14,,,
 qwen3827buncensored,1,3,True,2026-07-29,,,
 qwen3827buncensoredfast,1,3,False,2026-10-16,,,
 qwen3827buncensoredfp8,0.039,1.25,True,2026-12-01,,,
@@ -1917,7 +1918,8 @@ qwen3vlplus,0.144,1.434,False,2025-09-23,,,
 qwen435ba3b,0.06,0.36,True,2026-12-04,Alibaba,,Qwen4-35B-A3B
 qwen435ba3babliterated,0.2,1.2,True,2026-12-05,,,
 qwen435ba3bfast,0.12,0.72,True,2026-12-04,,,
-qwen435ba3buncensored,0.1,0.6,True,2026-12-04,,,
+qwen435ba3btee,0.04,0.25,True,2026-12-04,,,
+qwen435ba3buncensored,0.1886,0.9714,True,2026-12-04,,,
 qwen4max,1.5,4.5,False,2026-11-16,Alibaba,API access,Qwen4-Max
 qwen4maxthinking,1.413,4.24,False,2026-11-16,,,
 qwen7b,,,True,,Alibaba,Open weights (restricted use),Qwen-7B
