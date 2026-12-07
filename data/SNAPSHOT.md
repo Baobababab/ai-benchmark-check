@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-06. Do not edit by hand. Newest LMArena score: 2026-12-04. Newest Epoch result: 2026-12-03.
+Written by `fetch.py` on 2026-12-07. Do not edit by hand. Newest LMArena score: 2026-12-04. Newest Epoch result: 2026-12-03.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -35,7 +35,7 @@ How to read it:
 
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Qwen4-35B-A3B | Alibaba | 0.14 | yes | no |  |
+| 2026-12-04 | Qwen4-35B-A3B | Alibaba | 0.13 | yes | no |  |
 | 2026-12-01 | Ergo | Amazon | 1.50 | yes | no |  |
 | 2026-11-23 | GLM-5.4 (Max) | Z.ai (Zhipu AI) | 2.15 | yes | no |  |
 | 2026-11-20 | Inkling 2 Mini | Thinking Machines | 0.13 | yes | yes |  |
@@ -45,6 +45,7 @@ How to read it:
 | 2026-11-16 | Qwen4-Max | Alibaba | 2.25 | yes | yes |  |
 | 2026-11-12 | Gemini 4 Hydrogen | Google DeepMind | 3.00 | yes | yes |  |
 | 2026-11-10 | Gemini 4 Carbon | Google DeepMind | 8.00 | yes | yes |  |
+| 2026-11-10 | Ernie 5.5 Flash Preview | Baidu | 0.49 | yes | no |  |
 | 2026-11-09 | Muse Ember | Meta AI | 0.20 | yes | yes |  |
 | 2026-11-09 | Claude Fable 5.2 | Anthropic | 16.00 | yes | yes |  |
 | 2026-11-05 | Inkling 2 Small | Thinking Machines | 0.47 | yes | no |  |
@@ -54,7 +55,6 @@ How to read it:
 | 2026-10-19 | MiniMax-M3.1-Flash | MiniMax | 0.26 | yes | no |  |
 | 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.46 | no | yes |  |
 | 2026-10-15 | NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4) | Nvidia | 0.28 | yes | no |  |
-| 2026-10-15 | Muse Spark Open | Meta AI | 2.00 | yes | yes |  |
 
 ## Best model of each lab (by ECI, top 12 labs)
 
