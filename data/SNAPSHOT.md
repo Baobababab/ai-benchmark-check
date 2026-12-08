@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-07. Do not edit by hand. Newest LMArena score: 2026-12-04. Newest Epoch result: 2026-12-03.
+Written by `fetch.py` on 2026-12-08. Do not edit by hand. Newest LMArena score: 2026-12-04. Newest Epoch result: 2026-12-03.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
