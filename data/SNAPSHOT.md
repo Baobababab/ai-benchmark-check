@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-09. Do not edit by hand. Newest LMArena score: 2026-12-08. Newest Epoch result: 2026-12-08.
+Written by `fetch.py` on 2026-12-10. Do not edit by hand. Newest LMArena score: 2026-12-08. Newest Epoch result: 2026-12-08.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -54,7 +54,7 @@ How to read it:
 | 2026-10-26 | GPT-6.1 Terra | OpenAI | 2.00 | yes | yes |  |
 | 2026-10-23 | Kimi K3.1 Pro | Moonshot | 4.00 | yes | yes |  |
 | 2026-10-19 | MiniMax-M3.1-Flash | MiniMax | 0.26 | yes | no |  |
-| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.46 | no | yes |  |
+| 2026-10-17 | DeepSeek V4.1 Flash 1017 | DeepSeek | 0.47 | no | yes |  |
 
 ## Best model of each lab (by ECI, top 12 labs)
 
@@ -66,7 +66,7 @@ How to read it:
 | Meta AI | Muse Wonder | 161.7 ECI +/-2.3 | 8.00 |
 | Moonshot | Kimi K3.1 Pro | 160.9 ECI +/-2.3 | 4.00 |
 | Alibaba | Qwen4-Max | 159.8 ECI +/-2.4 | 2.25 |
-| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.2 ECI +/-2.3 | 0.46 |
+| DeepSeek | DeepSeek V4.1 Flash 1017 | 159.2 ECI +/-2.3 | 0.47 |
 | xAI | Grok 4.6 | 157.6 ECI +/-2.0 | 3.00 |
 | Z.ai (Zhipu AI) | GLM-5.3 | 156.9 ECI +/-2.2 | 2.15 |
 | Mistral AI | Mistral Large 4 | 154.5 ECI +/-2.7 | 1.05 |
