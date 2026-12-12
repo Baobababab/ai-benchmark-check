@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-11. Do not edit by hand. Newest LMArena score: 2026-12-10. Newest Epoch result: 2026-12-11.
+Written by `fetch.py` on 2026-12-12. Do not edit by hand. Newest LMArena score: 2026-12-10. Newest Epoch result: 2026-12-11.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -31,7 +31,7 @@ How to read it:
 
 ## Newest models (released in the last 60 days, date from models.dev)
 
-25 models qualify, the 20 newest are shown.
+24 models qualify, the 20 newest are shown.
 
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ How to read it:
 | Meta AI | Muse Wonder | 161.6 ECI +/-2.3 | 8.00 |
 | Moonshot | Kimi K3.1 Pro | 160.9 ECI +/-2.3 | 4.00 |
 | Alibaba | Qwen4-Max | 159.8 ECI +/-2.3 | 2.25 |
-| DeepSeek | DeepSeek V4.1 Flash 1017 | 158.8 ECI +/-2.2 | 0.46 |
+| DeepSeek | DeepSeek V4.1 Flash 1017 | 158.8 ECI +/-2.2 | 0.47 |
 | Thinking Machines | Inkling 2 Small | 158.8 ECI +/-2.6 | 0.47 |
 | Amazon | Amazon Ergo | 157.8 ECI +/-2.4 | n/a |
 | xAI | Grok 4.6 | 157.8 ECI +/-2.0 | 3.00 |
