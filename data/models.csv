@@ -780,7 +780,7 @@ glm46v,0.3,0.9,True,2025-12-08,Z.ai (Zhipu AI),,GLM-4.6V
 glm46vflash,0.0218,0.2184,True,2025-12-08,,,
 glm46vflashx,0.04,0.4,False,2025-12-08,,,
 glm46voriginal,0.3,0.9,True,2025-12-08,,,
-glm47,0.44819,2.09153,True,2025-12-22,Z.ai (Zhipu AI),Open weights (unrestricted),GLM-4.7
+glm47,0.6,2.2,True,2025-12-22,Z.ai (Zhipu AI),Open weights (unrestricted),GLM-4.7
 glm47flash,0.07,0.4,True,2026-01-19,,,
 glm47flashthinking,0.0605,0.4,True,2026-01-19,,,
 glm47flashx,0.07,0.4,True,2026-01-19,,,
@@ -1106,7 +1106,7 @@ grok3mini,0.3,0.5,False,2024-06-01,xAI,API access,Grok-3 mini
 grok3minibeta,,,,,,,
 grok4,3,15,False,2024-07-09,xAI,API access,Grok 4
 grok40709,2.85,14.25,False,,xAI,,
-grok41,2,10,False,2025-11-18,xAI,API access,Grok 4.1 (Thinking)
+grok41,2,10,False,2025-11-18,xAI,API access,Grok 4.1
 grok41fast,0.2,0.5,False,2025-11-19,xAI,API access,Grok 4.1 Fast (Search)
 grok41fastnonreasoning,0.2,0.5,False,2025-06-27,,,
 grok41fastreasoning,0.2,0.5,False,2025-06-27,,,
@@ -1403,7 +1403,7 @@ mimov25thinking,0.422,2.11,True,2026-04-22,,,
 mimov26flash,0.14,0.28,True,2026-09-22,Xiaomi Corp,Open weights (unrestricted),MiMo-V2.6-Flash
 mimov26flashabliterated,0.5,1.5,True,2026-09-25,,,
 mimov26flashmopd,0.5,1,True,2026-09-27,,,
-mimov26flashrl,0.3,0.27,True,2026-09-22,,,
+mimov26flashrl,0.14,0.28,True,2026-09-22,,,
 mimov26flashuncensored,0.5,1.5,True,2026-09-25,,,
 mimov26flashuncensoredthinking,0.5,1.5,True,2026-09-26,,,
 mimov26pro,0.435,0.87,True,2026-09-22,Xiaomi Corp,Open weights (unrestricted),MiMo-V2.6-Pro
@@ -1935,7 +1935,7 @@ qwen3reranker06b,0.01,0.01,True,2025-06-05,,,
 qwen3reranker4b,0.12,0.12,True,2026-02-01,,,
 qwen3vl,0.1,0.15,True,2026-02-23,,,
 qwen3vl235ba22b,0.53,2.66,True,2025-09-23,,,
-qwen3vl235ba22binstruct,0.3,1.5,True,2025-09-23,Alibaba,,Qwen3-VL-235B-A22B-Instruct
+qwen3vl235ba22binstruct,0.2,0.88,True,2025-09-23,Alibaba,,Qwen3-VL-235B-A22B-Instruct
 qwen3vl235ba22binstructfp8,1.76,2.05,True,2025-09-23,,,
 qwen3vl235ba22binstructoriginal,0.3,1.9,True,2025-09-23,,,
 qwen3vl235ba22bthinking,0.4,4,True,2025-09-23,Alibaba,,Qwen3-VL-235B-A22B-Thinking
@@ -1952,7 +1952,7 @@ qwen435ba3b,0.057,0.339,True,2026-12-04,Alibaba,,Qwen4-35B-A3B
 qwen435ba3babliterated,0.2,1.2,True,2026-12-05,,,
 qwen435ba3bfast,0.12,0.72,True,2026-12-04,,,
 qwen435ba3bpeft262144,0.12,0.96,True,2026-12-04,,,
-qwen435ba3btee,0.039,0.29,True,2026-12-04,,,
+qwen435ba3btee,0.029,0.175,True,2026-12-04,,,
 qwen435ba3buncensored,0.099,0.594,True,2026-12-04,,,
 qwen4abliterated,0.25,1.5,False,2026-12-07,,,
 qwen4max,1.5,4.5,False,2026-11-16,Alibaba,API access,Qwen4-Max

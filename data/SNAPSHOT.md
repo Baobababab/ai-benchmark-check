@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-12. Do not edit by hand. Newest LMArena score: 2026-12-10. Newest Epoch result: 2026-12-11.
+Written by `fetch.py` on 2026-12-13. Do not edit by hand. Newest LMArena score: 2026-12-10. Newest Epoch result: 2026-12-11.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -31,7 +31,7 @@ How to read it:
 
 ## Newest models (released in the last 60 days, date from models.dev)
 
-24 models qualify, the 20 newest are shown.
+23 models qualify, the 20 newest are shown.
 
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
