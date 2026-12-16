@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-14. Do not edit by hand. Newest LMArena score: 2026-12-13. Newest Epoch result: 2026-12-11.
+Written by `fetch.py` on 2026-12-16. Do not edit by hand. Newest LMArena score: 2026-12-13. Newest Epoch result: 2026-12-14.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -13,29 +13,29 @@ How to read it:
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | Claude Fable 5.2 | 172.3 ECI +/-3.3 | Anthropic | 16.00 |  |
-| 2 | GPT-6.2 Astra | 170.8 ECI +/-3.3 | OpenAI | 16.00 |  |
-| 3 | Gemini 4 Neon | 170.8 ECI +/-3.3 | Google DeepMind | 6.00 |  |
-| 4 | GPT-6 Astra | 168.5 ECI +/-2.8 | OpenAI | 20.00 |  |
-| 5 | Gemini 4 Carbon | 168.4 ECI +/-3.0 | Google DeepMind | 8.00 |  |
-| 6 | GPT-6.1 Sol | 168.0 ECI +/-2.9 | OpenAI | 4.00 |  |
-| 7 | Claude Opus 5.5 | 167.9 ECI +/-2.8 | Anthropic | 8.00 |  |
-| 8 | GPT-6.2 Sol | 167.6 ECI +/-2.9 | OpenAI | 4.00 |  |
-| 9 | GPT-6.1 Terra | 166.8 ECI +/-2.9 | OpenAI | 2.00 |  |
-| 10 | Claude Fable 5.1 | 166.4 ECI +/-2.6 | Anthropic | 20.00 |  |
-| 11 | Gemini 4 Hydrogen | 166.1 ECI +/-2.8 | Google DeepMind | 3.00 |  |
-| 12 | Gemini 4 Argon | 165.9 ECI +/-2.6 | Google DeepMind | 8.00 |  |
-| 13 | Claude Sonnet 5.5 | 165.9 ECI +/-2.6 | Anthropic | 4.00 |  |
-| 14 | Claude Opus 5 | 164.2 ECI +/-2.4 | Anthropic | 10.00 |  |
-| 15 | Claude Fable 5 | 163.8 ECI +/-2.4 | Anthropic | 20.00 |  |
+| 1 | GPT-6.3 Astra | 174.9 ECI +/-4.2 | OpenAI | 16.00 |  |
+| 2 | Claude Fable 5.2 | 172.3 ECI +/-3.3 | Anthropic | 16.00 |  |
+| 3 | GPT-6.2 Astra | 170.6 ECI +/-3.2 | OpenAI | 16.00 |  |
+| 4 | Gemini 4 Neon | 170.4 ECI +/-3.2 | Google DeepMind | 6.00 |  |
+| 5 | GPT-6 Astra | 168.3 ECI +/-2.8 | OpenAI | 20.00 |  |
+| 6 | Gemini 4 Carbon | 168.3 ECI +/-2.9 | Google DeepMind | 8.00 |  |
+| 7 | GPT-6.1 Sol | 167.9 ECI +/-2.8 | OpenAI | 4.00 |  |
+| 8 | Claude Opus 5.5 | 167.8 ECI +/-2.8 | Anthropic | 8.00 |  |
+| 9 | GPT-6.2 Sol | 167.5 ECI +/-2.9 | OpenAI | 4.00 |  |
+| 10 | GPT-6.1 Terra | 166.7 ECI +/-2.8 | OpenAI | 2.00 |  |
+| 11 | Claude Fable 5.1 | 166.3 ECI +/-2.6 | Anthropic | 20.00 |  |
+| 12 | Gemini 4 Hydrogen | 165.9 ECI +/-2.8 | Google DeepMind | 3.00 |  |
+| 13 | Claude Sonnet 5.5 | 165.8 ECI +/-2.7 | Anthropic | 4.00 |  |
+| 14 | Gemini 4 Argon | 165.8 ECI +/-2.6 | Google DeepMind | 8.00 |  |
+| 15 | Claude Opus 5 | 164.1 ECI +/-2.4 | Anthropic | 10.00 |  |
 
 ## Newest models (released in the last 60 days, date from models.dev)
 
-24 models qualify, the 20 newest are shown.
+22 models qualify, the 20 newest are shown.
 
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | GPT-6.3 Astra (Max) | OpenAI | 16.00 | yes | no |  |
+| 2026-12-11 | GPT-6.3 Astra | OpenAI | 16.00 | yes | yes |  |
 | 2026-12-08 | Muse Ember 1.1 | Meta AI | 0.14 | yes | yes |  |
 | 2026-12-04 | Qwen4-35B-A3B | Alibaba | 0.13 | yes | yes |  |
 | 2026-12-03 | MiniMax-M4 | MiniMax | 1.38 | yes | no |  |
@@ -60,18 +60,18 @@ How to read it:
 
 | Lab | Model | ECI | Price $/M |
 |---|---|---|---|
+| OpenAI | GPT-6.3 Astra | 174.9 ECI +/-4.2 | 16.00 |
 | Anthropic | Claude Fable 5.2 | 172.3 ECI +/-3.3 | 16.00 |
-| OpenAI | GPT-6.2 Astra | 170.8 ECI +/-3.3 | 16.00 |
-| Google DeepMind | Gemini 4 Neon | 170.8 ECI +/-3.3 | 6.00 |
-| Meta AI | Muse Wonder | 161.6 ECI +/-2.3 | 8.00 |
-| Moonshot | Kimi K3.1 Pro | 160.9 ECI +/-2.3 | 4.00 |
-| Alibaba | Qwen4-Max | 159.8 ECI +/-2.3 | 2.25 |
+| Google DeepMind | Gemini 4 Neon | 170.4 ECI +/-3.2 | 6.00 |
+| Meta AI | Muse Wonder | 161.5 ECI +/-2.2 | 8.00 |
+| Moonshot | Kimi K3.1 Pro | 160.8 ECI +/-2.2 | 4.00 |
+| Tencent | Tencent Hy4 | 160.3 ECI +/-2.5 | n/a |
+| Alibaba | Qwen4-Max | 159.7 ECI +/-2.2 | 2.25 |
+| Thinking Machines | Inkling 2 Small | 158.8 ECI +/-2.5 | 0.47 |
 | DeepSeek | DeepSeek V4.1 Flash 1017 | 158.8 ECI +/-2.2 | 0.47 |
-| Thinking Machines | Inkling 2 Small | 158.8 ECI +/-2.6 | 0.47 |
-| Amazon | Amazon Ergo | 157.8 ECI +/-2.4 | n/a |
-| xAI | Grok 4.6 | 157.8 ECI +/-2.0 | 3.00 |
-| Z.ai (Zhipu AI) | GLM-5.3 | 157.0 ECI +/-2.0 | 2.15 |
-| Mistral AI | Mistral Large 4 | 154.9 ECI +/-2.5 | 1.05 |
+| Amazon | Amazon Ergo | 157.7 ECI +/-2.4 | n/a |
+| xAI | Grok 4.6 | 157.7 ECI +/-1.9 | 3.00 |
+| Z.ai (Zhipu AI) | GLM-5.3 | 156.9 ECI +/-2.0 | 2.11 |
 
 ## Key benchmarks, top 5 each
 
@@ -141,7 +141,7 @@ How to read it:
 |---|---|---|---|---|---|
 | 1 | Amazon-Web-Search-Agent | 1266 Elo +/-15 | Amazon | n/a |  |
 | 2 | Qwen3.8-Max | 1261 Elo +/-11 | Alibaba | 3.00 |  |
-| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 8.48 |  |
+| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 9.10 |  |
 | 4 | Claude Opus 4.6 (Search) | 1252 Elo +/-5 | Anthropic | 10.00 |  |
 | 5 | GPT-5.5 (Search) | 1246 Elo +/-5 | OpenAI | 11.25 |  |
 
@@ -164,7 +164,7 @@ Near the ceiling: the top models are hard to tell apart on this benchmark.
 | 1 | GPT-6.2 Astra (max) | 96.8% +/-2.4 | OpenAI | 16.00 |  |
 | 2 | Gemini 4 Hydrogen (xhigh) | 96.8% +/-2.3 | Google DeepMind | 3.00 |  |
 | 3 | Gemini 4 Carbon (high) | 96.5% +/-2.4 | Google DeepMind | 8.00 |  |
-| 4 | GPT-6.3 Astra (Max) (max) | 96.5% +/-2.4 | OpenAI | 16.00 |  |
+| 4 | GPT-6.3 Astra (max) | 96.5% +/-2.4 | OpenAI | 16.00 |  |
 | 5 | Gemini 4 Argon (high) | 96.4% +/-2.3 | Google DeepMind | 8.00 |  |
 
 ### Maths (correctness): `frontiermath_tiers_1_3_v2`
@@ -174,10 +174,10 @@ Near the ceiling: the top models are hard to tell apart on this benchmark.
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
 | 1 | Claude Fable 5.2 (max) | 95.1% +/-2.5 | Anthropic | 16.00 |  |
-| 2 | GPT-6 Astra (max) | 93.7% +/-2.8 | OpenAI | 20.00 |  |
-| 3 | GPT-6.1 Sol (max) | 93.7% +/-2.8 | OpenAI | 4.00 |  |
-| 4 | GPT-6.2 Astra (max) | 92.6% +/-3.0 | OpenAI | 16.00 |  |
-| 5 | GPT-6.2 Sol (max) | 92.6% +/-3.0 | OpenAI | 4.00 |  |
+| 2 | GPT-6.3 Astra (max) | 94.4% +/-2.7 | OpenAI | 16.00 |  |
+| 3 | GPT-6 Astra (max) | 93.7% +/-2.8 | OpenAI | 20.00 |  |
+| 4 | GPT-6.1 Sol (max) | 93.7% +/-2.8 | OpenAI | 4.00 |  |
+| 5 | GPT-6.2 Astra (max) | 92.6% +/-3.0 | OpenAI | 16.00 |  |
 
 ### Competition maths (correctness): `otis_mock_aime_2024_2025`
 
@@ -198,7 +198,7 @@ Near the ceiling: the top models are hard to tell apart on this benchmark.
 | 1 | Claude Fable 5.2 (max) | 94.0% +/-1.5 | Anthropic | 16.00 |  |
 | 2 | GPT-6.2 Astra (max) | 78.5% +/-2.5 | OpenAI | 16.00 |  |
 | 3 | Gemini 4 Carbon (high) | 77.7% +/-2.6 | Google DeepMind | 8.00 |  |
-| 4 | GPT-6.3 Astra (Max) (max) | 76.4% +/-2.6 | OpenAI | 16.00 |  |
+| 4 | GPT-6.3 Astra (max) | 76.4% +/-2.6 | OpenAI | 16.00 |  |
 | 5 | Gemini 4 Argon (high) | 76.0% +/-2.6 | Google DeepMind | 8.00 |  |
 
 ## All benchmarks (ask `python recommend.py <name> --top 20` for any of them)
