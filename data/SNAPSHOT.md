@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-16. Do not edit by hand. Newest LMArena score: 2026-12-15. Newest Epoch result: 2026-12-14.
+Written by `fetch.py` on 2026-12-17. Do not edit by hand. Newest LMArena score: 2026-12-15. Newest Epoch result: 2026-12-15.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -13,21 +13,21 @@ How to read it:
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | GPT-6.3 Astra | 174.9 ECI +/-4.2 | OpenAI | 16.00 |  |
-| 2 | Claude Fable 5.2 | 172.3 ECI +/-3.3 | Anthropic | 16.00 |  |
-| 3 | GPT-6.2 Astra | 170.6 ECI +/-3.2 | OpenAI | 16.00 |  |
-| 4 | Gemini 4 Neon | 170.4 ECI +/-3.2 | Google DeepMind | 6.00 |  |
-| 5 | GPT-6 Astra | 168.3 ECI +/-2.8 | OpenAI | 20.00 |  |
-| 6 | Gemini 4 Carbon | 168.3 ECI +/-2.9 | Google DeepMind | 8.00 |  |
-| 7 | GPT-6.1 Sol | 167.9 ECI +/-2.8 | OpenAI | 4.00 |  |
-| 8 | Claude Opus 5.5 | 167.8 ECI +/-2.8 | Anthropic | 8.00 |  |
-| 9 | GPT-6.2 Sol | 167.5 ECI +/-2.9 | OpenAI | 4.00 |  |
-| 10 | GPT-6.1 Terra | 166.7 ECI +/-2.8 | OpenAI | 2.00 |  |
-| 11 | Claude Fable 5.1 | 166.3 ECI +/-2.6 | Anthropic | 20.00 |  |
-| 12 | Gemini 4 Hydrogen | 165.9 ECI +/-2.8 | Google DeepMind | 3.00 |  |
-| 13 | Claude Sonnet 5.5 | 165.8 ECI +/-2.7 | Anthropic | 4.00 |  |
-| 14 | Gemini 4 Argon | 165.8 ECI +/-2.6 | Google DeepMind | 8.00 |  |
-| 15 | Claude Opus 5 | 164.1 ECI +/-2.4 | Anthropic | 10.00 |  |
+| 1 | GPT-6.3 Astra | 175.1 ECI +/-4.3 | OpenAI | 16.00 |  |
+| 2 | Claude Fable 5.2 | 172.1 ECI +/-3.3 | Anthropic | 16.00 |  |
+| 3 | GPT-6.2 Astra | 170.5 ECI +/-3.2 | OpenAI | 16.00 |  |
+| 4 | Gemini 4 Neon | 170.5 ECI +/-3.3 | Google DeepMind | 6.00 |  |
+| 5 | GPT-6 Astra | 168.7 ECI +/-2.9 | OpenAI | 20.00 |  |
+| 6 | Gemini 4 Carbon | 168.6 ECI +/-3.0 | Google DeepMind | 8.00 |  |
+| 7 | GPT-6.2 Sol | 168.2 ECI +/-3.0 | OpenAI | 4.00 |  |
+| 8 | GPT-6.1 Sol | 167.9 ECI +/-2.8 | OpenAI | 4.00 |  |
+| 9 | Claude Opus 5.5 | 167.8 ECI +/-2.8 | Anthropic | 8.00 |  |
+| 10 | GPT-6.1 Terra | 166.8 ECI +/-2.8 | OpenAI | 2.00 |  |
+| 11 | Gemini 4 Argon | 166.1 ECI +/-2.6 | Google DeepMind | 8.00 |  |
+| 12 | Claude Fable 5.1 | 166.1 ECI +/-2.6 | Anthropic | 20.00 |  |
+| 13 | Claude Sonnet 5.5 | 165.7 ECI +/-2.7 | Anthropic | 4.00 |  |
+| 14 | Gemini 4 Hydrogen | 165.6 ECI +/-2.7 | Google DeepMind | 3.00 |  |
+| 15 | Claude Opus 5 | 164.1 ECI +/-2.5 | Anthropic | 10.00 |  |
 
 ## Newest models (released in the last 60 days, date from models.dev)
 
@@ -40,6 +40,7 @@ How to read it:
 | 2026-12-04 | Qwen4-35B-A3B | Alibaba | 0.13 | yes | yes |  |
 | 2026-12-03 | MiniMax-M4 | MiniMax | 1.38 | yes | no |  |
 | 2026-12-01 | Ergo | Amazon | 1.50 | yes | no |  |
+| 2026-12-01 | Amazon Ergo | Amazon | 1.51 | no | yes |  |
 | 2026-11-23 | GLM-5.4 | Z.ai (Zhipu AI) | 2.15 | yes | yes |  |
 | 2026-11-20 | Inkling 2 Mini | Thinking Machines | 0.13 | yes | yes |  |
 | 2026-11-18 | Gemini 4 Neon | Google DeepMind | 6.00 | yes | yes |  |
@@ -54,24 +55,23 @@ How to read it:
 | 2026-11-09 | Claude Fable 5.2 | Anthropic | 16.00 | yes | yes |  |
 | 2026-11-05 | Inkling 2 Small | Thinking Machines | 0.47 | yes | yes |  |
 | 2026-11-04 | Hy4 | Tencent | 1.25 | yes | no |  |
-| 2026-10-26 | GPT-6.1 Terra | OpenAI | 2.00 | yes | yes |  |
 
 ## Best model of each lab (by ECI, top 12 labs)
 
 | Lab | Model | ECI | Price $/M |
 |---|---|---|---|
-| OpenAI | GPT-6.3 Astra | 174.9 ECI +/-4.2 | 16.00 |
-| Anthropic | Claude Fable 5.2 | 172.3 ECI +/-3.3 | 16.00 |
-| Google DeepMind | Gemini 4 Neon | 170.4 ECI +/-3.2 | 6.00 |
-| Meta AI | Muse Wonder | 161.5 ECI +/-2.2 | 8.00 |
-| Moonshot | Kimi K3.1 Pro | 160.8 ECI +/-2.2 | 4.00 |
-| Tencent | Tencent Hy4 | 160.3 ECI +/-2.5 | n/a |
-| Alibaba | Qwen4-Max | 159.7 ECI +/-2.2 | 2.25 |
-| Thinking Machines | Inkling 2 Small | 158.8 ECI +/-2.5 | 0.47 |
-| DeepSeek | DeepSeek V4.1 Flash 1017 | 158.8 ECI +/-2.2 | 0.47 |
-| Amazon | Amazon Ergo | 157.7 ECI +/-2.4 | n/a |
-| xAI | Grok 4.6 | 157.7 ECI +/-1.9 | 3.00 |
-| Z.ai (Zhipu AI) | GLM-5.3 | 156.9 ECI +/-2.0 | 2.11 |
+| OpenAI | GPT-6.3 Astra | 175.1 ECI +/-4.3 | 16.00 |
+| Anthropic | Claude Fable 5.2 | 172.1 ECI +/-3.3 | 16.00 |
+| Google DeepMind | Gemini 4 Neon | 170.5 ECI +/-3.3 | 6.00 |
+| Meta AI | Muse Wonder | 161.3 ECI +/-2.2 | 8.00 |
+| Moonshot | Kimi K3.1 Pro | 160.9 ECI +/-2.2 | 4.00 |
+| Tencent | Tencent Hy4 | 160.6 ECI +/-2.5 | n/a |
+| Alibaba | Qwen4-Max | 159.8 ECI +/-2.2 | 2.25 |
+| DeepSeek | DeepSeek V4.1 Flash 1017 | 158.9 ECI +/-2.2 | 0.47 |
+| Thinking Machines | Inkling 2 Small | 158.9 ECI +/-2.5 | 0.47 |
+| Amazon | Amazon Ergo | 157.7 ECI +/-2.4 | 1.51 |
+| xAI | Grok 4.6 | 157.7 ECI +/-2.0 | 3.00 |
+| Z.ai (Zhipu AI) | GLM-5.3 | 157.0 ECI +/-2.0 | 2.11 |
 
 ## Key benchmarks, top 5 each
 
@@ -141,7 +141,7 @@ How to read it:
 |---|---|---|---|---|---|
 | 1 | Amazon-Web-Search-Agent | 1266 Elo +/-15 | Amazon | n/a |  |
 | 2 | Qwen3.8-Max | 1261 Elo +/-11 | Alibaba | 3.00 |  |
-| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 9.10 |  |
+| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 9.56 |  |
 | 4 | Claude Opus 4.6 (Search) | 1252 Elo +/-5 | Anthropic | 10.00 |  |
 | 5 | GPT-5.5 (Search) | 1246 Elo +/-5 | OpenAI | 11.25 |  |
 
