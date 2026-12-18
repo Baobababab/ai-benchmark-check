@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-17. Do not edit by hand. Newest LMArena score: 2026-12-15. Newest Epoch result: 2026-12-15.
+Written by `fetch.py` on 2026-12-18. Do not edit by hand. Newest LMArena score: 2026-12-15. Newest Epoch result: 2026-12-16.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -71,7 +71,7 @@ How to read it:
 | Thinking Machines | Inkling 2 Small | 158.9 ECI +/-2.5 | 0.47 |
 | Amazon | Amazon Ergo | 157.7 ECI +/-2.4 | 1.51 |
 | xAI | Grok 4.6 | 157.7 ECI +/-2.0 | 3.00 |
-| Z.ai (Zhipu AI) | GLM-5.3 | 157.0 ECI +/-2.0 | 2.11 |
+| Z.ai (Zhipu AI) | GLM-5.3 | 157.0 ECI +/-2.0 | 2.15 |
 
 ## Key benchmarks, top 5 each
 

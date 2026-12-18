@@ -6174,6 +6174,7 @@ epoch,spireclimb,gpt-6.1-sol_max,0.23833333333333334,0.03653377199465138,2026-11
 epoch,spireclimb,gpt-6.1-terra_max,0.22333333333333333,0.03386031744341088,2026-11-04
 epoch,spireclimb,gpt-6.2-astra_max,0.41333333333333333,0.04226185076557612,2026-11-06
 epoch,spireclimb,gpt-6.2-sol_max,0.19833333333333333,0.034660974637534946,2026-11-27
+epoch,spireclimb,gpt-6.3-astra_max,0.6616666666666666,0.04117378352716042,2026-12-16
 epoch,spireclimb,kimi-k3.1-pro-together_max,0.0,0.0,2026-11-13
 epoch,spireclimb,muse-ember-1.0_max,0.0,0.0,2026-11-19
 epoch,spireclimb,qwen4-max_xhigh,0.0,0.0,2026-11-23
