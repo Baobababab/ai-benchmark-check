@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-19. Do not edit by hand. Newest LMArena score: 2026-12-18. Newest Epoch result: 2026-12-18.
+Written by `fetch.py` on 2026-12-20. Do not edit by hand. Newest LMArena score: 2026-12-18. Newest Epoch result: 2026-12-18.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -38,7 +38,7 @@ How to read it:
 | 2026-12-18 | Gemini Helium (xHigh) | Google DeepMind | 3.00 | yes | no |  |
 | 2026-12-11 | GPT-6.3 Astra | OpenAI | 16.00 | yes | yes |  |
 | 2026-12-08 | Muse Ember 1.1 | Meta AI | 0.14 | yes | yes |  |
-| 2026-12-04 | Qwen4-35B-A3B | Alibaba | 0.13 | yes | yes |  |
+| 2026-12-04 | Qwen4-35B-A3B | Alibaba | 0.14 | yes | yes |  |
 | 2026-12-03 | MiniMax-M4 | MiniMax | 1.38 | yes | no |  |
 | 2026-12-01 | Ergo | Amazon | 1.50 | yes | no |  |
 | 2026-12-01 | Amazon Ergo | Amazon | 1.51 | no | yes |  |
@@ -141,7 +141,7 @@ How to read it:
 |---|---|---|---|---|---|
 | 1 | Amazon-Web-Search-Agent | 1266 Elo +/-15 | Amazon | n/a |  |
 | 2 | Qwen3.8-Max | 1261 Elo +/-11 | Alibaba | 3.00 |  |
-| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 9.56 |  |
+| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 8.74 |  |
 | 4 | Claude Opus 4.6 (Search) | 1252 Elo +/-5 | Anthropic | 10.00 |  |
 | 5 | GPT-5.5 (Search) | 1246 Elo +/-5 | OpenAI | 11.25 |  |
 
