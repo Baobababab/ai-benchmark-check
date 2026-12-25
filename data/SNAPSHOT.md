@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-24. Do not edit by hand. Newest LMArena score: 2026-12-23. Newest Epoch result: 2026-12-22.
+Written by `fetch.py` on 2026-12-25. Do not edit by hand. Newest LMArena score: 2026-12-24. Newest Epoch result: 2026-12-22.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -36,7 +36,7 @@ How to read it:
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
 | 2026-12-22 | Kimi K3.2 Flash (Max) | Moonshot | 0.52 | yes | no |  |
-| 2026-12-21 | Claude Sonnet 5.6 | Anthropic | 4.00 | no | yes |  |
+| 2026-12-21 | Claude Sonnet 5.6 | Anthropic | 4.00 | yes | yes |  |
 | 2026-12-21 | Claude Opus 5.6 | Anthropic | 8.00 | yes | yes |  |
 | 2026-12-18 | Muse Glimmer 1.5 | Meta AI | 0.52 | no | yes |  |
 | 2026-12-18 | Gemini Helium | Google DeepMind | 3.00 | yes | yes |  |
@@ -80,36 +80,36 @@ How to read it:
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
 | 1 | GPT-6.3 Astra (Max) | 1552 Elo +/-10 | OpenAI | 16.00 |  |
-| 2 | Gemini 4 Carbon (High) | 1528 Elo +/-6 | Google DeepMind | 8.00 |  |
+| 2 | Gemini 4 Carbon (High) | 1529 Elo +/-6 | Google DeepMind | 8.00 |  |
 | 3 | Gemini 4 Argon (High) | 1523 Elo +/-5 | Google DeepMind | 8.00 |  |
-| 4 | Gemini 4 Neon (xHigh) | 1517 Elo +/-6 | Google DeepMind | 6.00 |  |
-| 5 | Muse Wonder (Max) | 1513 Elo +/-5 | Meta AI | 8.00 |  |
+| 4 | Gemini 4 Neon (xHigh) | 1518 Elo +/-6 | Google DeepMind | 6.00 |  |
+| 5 | Muse Wonder (Max) | 1515 Elo +/-5 | Meta AI | 8.00 |  |
 
 ### Coding (human preference): `text_style_control/coding`
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | GPT-6.3 Astra (Max) | 1586 Elo +/-22 | OpenAI | 16.00 |  |
+| 1 | GPT-6.3 Astra (Max) | 1584 Elo +/-22 | OpenAI | 16.00 |  |
 | 2 | Gemini 4 Argon (High) | 1558 Elo +/-8 | Google DeepMind | 8.00 |  |
-| 3 | Gemini 4 Carbon (High) | 1557 Elo +/-12 | Google DeepMind | 8.00 |  |
-| 4 | Gemini 4 Neon (xHigh) | 1554 Elo +/-11 | Google DeepMind | 6.00 |  |
-| 5 | Muse Wonder (Max) | 1552 Elo +/-9 | Meta AI | 8.00 |  |
+| 3 | Gemini 4 Carbon (High) | 1558 Elo +/-12 | Google DeepMind | 8.00 |  |
+| 4 | Gemini 4 Neon (xHigh) | 1553 Elo +/-11 | Google DeepMind | 6.00 |  |
+| 5 | Muse Wonder (Max) | 1551 Elo +/-9 | Meta AI | 8.00 |  |
 
 ### Hard prompts (human preference): `text_style_control/hard_prompts`
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | GPT-6.3 Astra (Max) | 1572 Elo +/-12 | OpenAI | 16.00 |  |
-| 2 | Gemini 4 Carbon (High) | 1553 Elo +/-8 | Google DeepMind | 8.00 |  |
+| 1 | GPT-6.3 Astra (Max) | 1571 Elo +/-12 | OpenAI | 16.00 |  |
+| 2 | Gemini 4 Carbon (High) | 1554 Elo +/-8 | Google DeepMind | 8.00 |  |
 | 3 | Gemini 4 Argon (High) | 1548 Elo +/-5 | Google DeepMind | 8.00 |  |
 | 4 | Gemini 4 Neon (xHigh) | 1543 Elo +/-7 | Google DeepMind | 6.00 |  |
-| 5 | Muse Wonder (Max) | 1533 Elo +/-6 | Meta AI | 8.00 |  |
+| 5 | Muse Wonder (Max) | 1534 Elo +/-6 | Meta AI | 8.00 |  |
 
 ### Following instructions (human preference): `text_style_control/instruction_following`
 
 | # | Model | Score | Lab | Price $/M | Note |
 |---|---|---|---|---|---|
-| 1 | Gemini 4 Carbon (High) | 1537 Elo +/-10 | Google DeepMind | 8.00 |  |
+| 1 | Gemini 4 Carbon (High) | 1538 Elo +/-10 | Google DeepMind | 8.00 |  |
 | 2 | GPT-6.3 Astra (Max) | 1534 Elo +/-16 | OpenAI | 16.00 |  |
 | 3 | Gemini 4 Argon (High) | 1529 Elo +/-7 | Google DeepMind | 8.00 |  |
 | 4 | Gemini 4 Neon (xHigh) | 1519 Elo +/-9 | Google DeepMind | 6.00 |  |
