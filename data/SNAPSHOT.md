@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-25. Do not edit by hand. Newest LMArena score: 2026-12-24. Newest Epoch result: 2026-12-22.
+Written by `fetch.py` on 2026-12-26. Do not edit by hand. Newest LMArena score: 2026-12-24. Newest Epoch result: 2026-12-22.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -31,7 +31,7 @@ How to read it:
 
 ## Newest models (released in the last 60 days, date from models.dev)
 
-29 models qualify, the 20 newest are shown.
+28 models qualify, the 20 newest are shown.
 
 | Released | Model | Lab | Price $/M | On LMArena | In ECI | Note |
 |---|---|---|---|---|---|---|
@@ -68,7 +68,7 @@ How to read it:
 | Tencent | Tencent Hy4 | 160.3 ECI +/-2.4 | n/a |
 | Mistral AI | Mistral 5 Flash Preview | 160.1 ECI +/-2.5 | n/a |
 | Alibaba | Qwen4-Max | 159.6 ECI +/-2.4 | 2.25 |
-| DeepSeek | DeepSeek V4.1 Flash 1017 | 158.8 ECI +/-2.2 | 0.42 |
+| DeepSeek | DeepSeek V4.1 Flash 1017 | 158.8 ECI +/-2.2 | 0.39 |
 | Thinking Machines | Inkling 2 Small | 158.5 ECI +/-2.7 | 0.47 |
 | xAI | Grok 4.6 | 157.6 ECI +/-2.1 | 3.00 |
 | Z.ai (Zhipu AI) | GLM-5.4 | 157.5 ECI +/-2.3 | 2.15 |
