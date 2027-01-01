@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2026-12-31. Do not edit by hand. Newest LMArena score: 2026-12-29. Newest Epoch result: 2026-12-29.
+Written by `fetch.py` on 2027-01-01. Do not edit by hand. Newest LMArena score: 2026-12-29. Newest Epoch result: 2026-12-29.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -133,7 +133,7 @@ How to read it:
 | 2 | Claude Fable 5 (High) | 1326 Elo +/-7 | Anthropic | 20.00 |  |
 | 3 | Muse Wonder (Max) | 1319 Elo +/-9 | Meta AI | 8.00 |  |
 | 4 | Claude Fable 5.2 (Max) | 1317 Elo +/-12 | Anthropic | 16.00 |  |
-| 5 | Gemini 3.8 Flash (High) | 1315 Elo +/-7 | Google DeepMind | 1.50 |  |
+| 5 | Gemini 3.8 Flash (High) | 1315 Elo +/-7 | Google DeepMind | 1.58 |  |
 
 ### Web search answers (human preference): `search/overall`
 
