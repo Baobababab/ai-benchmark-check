@@ -1,6 +1,6 @@
 # Model data snapshot
 
-Written by `fetch.py` on 2027-01-01. Do not edit by hand. Newest LMArena score: 2026-12-29. Newest Epoch result: 2026-12-29.
+Written by `fetch.py` on 2027-01-02. Do not edit by hand. Newest LMArena score: 2026-12-29. Newest Epoch result: 2026-12-29.
 
 How to read it:
 - LMArena scores are human preference (Elo). They do not measure correctness.
@@ -133,7 +133,7 @@ How to read it:
 | 2 | Claude Fable 5 (High) | 1326 Elo +/-7 | Anthropic | 20.00 |  |
 | 3 | Muse Wonder (Max) | 1319 Elo +/-9 | Meta AI | 8.00 |  |
 | 4 | Claude Fable 5.2 (Max) | 1317 Elo +/-12 | Anthropic | 16.00 |  |
-| 5 | Gemini 3.8 Flash (High) | 1315 Elo +/-7 | Google DeepMind | 1.58 |  |
+| 5 | Gemini 3.8 Flash (High) | 1315 Elo +/-7 | Google DeepMind | 2.10 |  |
 
 ### Web search answers (human preference): `search/overall`
 
@@ -141,7 +141,7 @@ How to read it:
 |---|---|---|---|---|---|
 | 1 | Amazon-Web-Search-Agent | 1266 Elo +/-15 | Amazon | n/a |  |
 | 2 | Qwen3.8-Max | 1261 Elo +/-11 | Alibaba | 3.00 |  |
-| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 8.74 |  |
+| 3 | GPT-5.6 Sol (xHigh) | 1256 Elo +/-6 | OpenAI | 11.25 |  |
 | 4 | Claude Opus 4.6 (Search) | 1252 Elo +/-5 | Anthropic | 10.00 |  |
 | 5 | GPT-5.5 (Search) | 1246 Elo +/-5 | OpenAI | 11.25 |  |
 
